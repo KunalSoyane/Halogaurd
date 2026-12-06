@@ -63,7 +63,7 @@ def test_shim_aliasing_identity_isinstance_mock_find_spec_and_attrs() -> None:
 
 def test_shim_cli_forwards_version_with_stderr_deprecation() -> None:
     _ensure_shim_on_path()
-    env = {"PYTHONPATH": f"{SHIM_SRC};{Path(__file__).resolve().parents[2] / 'src'}"}
+    env = {"PYTHONPATH": f"{SHIM_SRC}{os.pathsep}{Path(__file__).resolve().parents[2] / 'src'}"}
     import os
 
     full_env = {**os.environ, **env}
