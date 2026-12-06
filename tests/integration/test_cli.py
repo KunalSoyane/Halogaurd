@@ -9,7 +9,7 @@ import pytest
 
 def run_cli(*args: str) -> subprocess.CompletedProcess:
     return subprocess.run(
-        [sys.executable, "-m", "haloguard", *args],
+        [sys.executable, "-m", "halogaurd", *args],
         capture_output=True,
         text=True,
         timeout=300,
@@ -76,7 +76,7 @@ def test_check_consistency_mode_no_context() -> None:
 def test_version_exit_0() -> None:
     proc = run_cli("version")
     assert proc.returncode == 0, proc.stderr
-    assert "haloguard" in proc.stdout
+    assert "halogaurd" in proc.stdout
 
 
 @pytest.mark.integration

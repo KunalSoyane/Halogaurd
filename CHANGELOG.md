@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-06
+
+### Renamed
+- Package, import path, CLI command, and `python -m` entry point renamed from `haloguard` to `halogaurd`. `haloguard` remains published as a compatibility shim (`dependencies = ["halogaurd==0.2.1"]`) emitting a `DeprecationWarning`.
+
+### Breaking
+- Logger name changed from `haloguard` to `halogaurd`.
+
+### Added
+- Env-var alias: `HALOGAURD_MODEL_DIR` (takes precedence) alongside `HALOGUARD_MODEL_DIR`.
+- Legacy model cache fallback: `ensure_model()` reuses checksum-verified artifacts in `user_cache_dir("haloguard")` before falling back to `user_cache_dir("halogaurd")`.
+- CI `shim` job and two-stage `publish.yml` (`publish-halogaurd` followed by `publish-shim` after PyPI visibility check).
+
 ## [0.2.0] - 2026-12-06
 
 ### Added

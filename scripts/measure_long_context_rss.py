@@ -19,7 +19,7 @@ sentences = [
 context = " ".join(sentences)
 response = "This is a factual statement about section 45 of the documented material."
 
-from haloguard import Firewall
+from halogaurd import Firewall
 
 t0 = time.perf_counter()
 fw = Firewall(mode="entailment")

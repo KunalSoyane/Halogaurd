@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import re
 
-from haloguard.scorers.base import BaseScorer, SubScore
-from haloguard.scorers.entailment import _load_session, predict_nli
+from halogaurd.scorers.base import BaseScorer, SubScore
+from halogaurd.scorers.entailment import _load_session, predict_nli
 
 MAX_SENTENCES = 6
 

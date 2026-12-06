@@ -7,7 +7,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
-from haloguard import Firewall
+from halogaurd import Firewall
 
 DATA_DIR = Path(__file__).parent.parent / "tests" / "golden_dataset"
 TUNING_PAIRS = [json.loads(l) for l in (DATA_DIR / "tuning_pairs.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]

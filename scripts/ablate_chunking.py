@@ -12,8 +12,8 @@ import psutil
 # Ensure src is on sys.path
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
-from haloguard import Firewall
-from haloguard.scorers import entailment
+from halogaurd import Firewall
+from halogaurd.scorers import entailment
 
 DATA_DIR = Path(__file__).parent.parent / "tests" / "golden_dataset"
 TUNING_PAIRS = [json.loads(l) for l in (DATA_DIR / "tuning_pairs.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]

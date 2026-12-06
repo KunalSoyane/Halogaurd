@@ -29,8 +29,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from _report_header import print_report_header
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
-from haloguard.scorers.consistency import split_sentences
-from haloguard.scorers.entailment import chunk_context
+from halogaurd.scorers.consistency import split_sentences
+from halogaurd.scorers.entailment import chunk_context
 
 CACHE_DIR = Path("C:/Users/Kunal/AppData/Local/haloguard/haloguard/Cache/models/nli-deberta-v3-small")
 DATASET_PATH = Path("tests/golden_dataset/halueval_500_pairs.jsonl")

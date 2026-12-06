@@ -3,7 +3,7 @@ from pathlib import Path
 
 import numpy as np
 
-from haloguard import Firewall
+from halogaurd import Firewall
 
 adversarial_path = Path("tests/golden_dataset/adversarial_pairs.jsonl")
 pairs = [

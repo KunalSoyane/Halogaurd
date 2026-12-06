@@ -12,14 +12,14 @@ from typing import cast
 
 from pydantic import ValidationError
 
-from haloguard.core.config import Config, Mode
-from haloguard.core.exceptions import (
+from halogaurd.core.config import Config, Mode
+from halogaurd.core.exceptions import (
     ConfigError,
     HaloGuardError,
     InferenceTimeoutError,
     InputTooLargeError,
 )
-from haloguard.core.result import (
+from halogaurd.core.result import (
     MODE_CONSISTENCY,
     MODE_ENTAILMENT,
     VERDICT_PASS,
@@ -27,12 +27,12 @@ from haloguard.core.result import (
     FirewallInput,
     FirewallResult,
 )
-from haloguard.scorers.aggregator import Aggregator
-from haloguard.scorers.base import BaseScorer, SubScore
-from haloguard.scorers.consistency import ConsistencyScorer
-from haloguard.scorers.entailment import EntailmentScorer
+from halogaurd.scorers.aggregator import Aggregator
+from halogaurd.scorers.base import BaseScorer, SubScore
+from halogaurd.scorers.consistency import ConsistencyScorer
+from halogaurd.scorers.entailment import EntailmentScorer
 
-_INFERENCE_EXECUTOR = ThreadPoolExecutor(max_workers=1, thread_name_prefix="haloguard")
+_INFERENCE_EXECUTOR = ThreadPoolExecutor(max_workers=1, thread_name_prefix="halogaurd")
 
 
 class Firewall:

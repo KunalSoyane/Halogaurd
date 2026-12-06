@@ -8,7 +8,7 @@ import onnxruntime as ort
 
 # Ensure local src is in path
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
-from haloguard import Firewall
+from halogaurd import Firewall
 
 
 def main():

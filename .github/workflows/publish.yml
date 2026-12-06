@@ -16,14 +16,39 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - name: Build wheel and sdist
+      - name: Consistency check (tag == main == shim == shim pinned dep)
+        run: |
+          python - <<'EOF'
+          import tomllib
+          from pathlib import Path
+
+          tag_ver = "${{ github.ref_name }}".lstrip("v")
+          main_meta = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))["project"]
+          shim_meta = tomllib.loads(Path("shim/pyproject.toml").read_text(encoding="utf-8"))["project"]
+
+          main_ver = main_meta["version"]
+          shim_ver = shim_meta["version"]
+          expected_dep = f"halogaurd=={tag_ver}"
+
+          assert main_meta["name"] == "halogaurd", main_meta["name"]
+          assert shim_meta["name"] == "haloguard", shim_meta["name"]
+          assert tag_ver == main_ver == shim_ver, (tag_ver, main_ver, shim_ver)
+          assert expected_dep in shim_meta["dependencies"], shim_meta["dependencies"]
+          print(f"Consistency check passed for v{tag_ver}")
+          EOF
+      - name: Build halogaurd and haloguard shim
         run: |
           pip install build
-          python -m build
+          python -m build --outdir dist-main .
+          python -m build --outdir dist-shim ./shim
       - uses: actions/upload-artifact@v7
         with:
-          name: dist
-          path: dist/
+          name: dist-main
+          path: dist-main/
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist-shim
+          path: dist-shim/
 
   test:
     runs-on: ubuntu-latest
@@ -37,7 +62,7 @@ jobs:
           pip install -e ".[dev]"
           pytest tests -v
 
-  publish:
+  publish-halogaurd:
     needs: [build, test]
     runs-on: ubuntu-latest
     environment: pypi
@@ -47,13 +72,54 @@ jobs:
     steps:
       - uses: actions/download-artifact@v8
         with:
-          name: dist
-          path: dist/
-      - name: Publish to PyPI (trusted publishing)
+          name: dist-main
+          path: dist-main/
+      - name: Publish halogaurd to PyPI (trusted publishing)
         uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist-main/
+
+  publish-shim:
+    needs: [publish-halogaurd]
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - name: Wait for halogaurd==V on PyPI (max 10 min)
+        run: |
+          python - <<'EOF'
+          import time, urllib.request, urllib.error
+
+          version = "${{ github.ref_name }}".lstrip("v")
+          url = f"https://pypi.org/pypi/halogaurd/{version}/json"
+          deadline = time.monotonic() + 600
+          while time.monotonic() < deadline:
+              try:
+                  with urllib.request.urlopen(url, timeout=10) as resp:
+                      if resp.status == 200:
+                          print(f"Found {url}")
+                          raise SystemExit(0)
+              except urllib.error.HTTPError as exc:
+                  if exc.code != 404:
+                      raise
+              except Exception:
+                  pass
+              time.sleep(10)
+          raise SystemExit(f"Timed out waiting for {url} after 600s")
+          EOF
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist-shim
+          path: dist-shim/
+      - name: Publish haloguard shim to PyPI (trusted publishing)
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist-shim/
 
   github-release:
-    needs: [publish]
+    needs: [publish-halogaurd, publish-shim]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -61,7 +127,11 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with:
-          name: dist
+          name: dist-main
+          path: dist/
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist-shim
           path: dist/
       - name: Extract changelog section for this version
         id: changelog

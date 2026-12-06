@@ -6,10 +6,10 @@ from pathlib import Path
 
 import pytest
 
-from haloguard.core.exceptions import ModelLoadError
-from haloguard.models import ensure_model
-from haloguard.models.loader import model_dir
-from haloguard.models.registry import ARTIFACT_SHA256
+from halogaurd.core.exceptions import ModelLoadError
+from halogaurd.models import ensure_model
+from halogaurd.models.loader import model_dir
+from halogaurd.models.registry import ARTIFACT_SHA256
 
 
 def test_model_dir_env_override(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
@@ -21,7 +21,7 @@ def test_missing_artifacts_raise(monkeypatch: pytest.MonkeyPatch, tmp_path: Path
     monkeypatch.setenv("HALOGUARD_MODEL_DIR", str(tmp_path))
 
     # Force the registry to act as if no HF repo is pinned, triggering local export error
-    monkeypatch.setattr("haloguard.models.registry.HF_REPO", None)
+    monkeypatch.setattr("halogaurd.models.registry.HF_REPO", None)
 
     with pytest.raises(ModelLoadError, match="export_onnx"):
         ensure_model()
@@ -97,3 +97,64 @@ def test_local_manifest_tampered_file_raises(
 
     with pytest.raises(ModelLoadError, match="checksum mismatch"):
         ensure_model()
+
+
+def test_halogaurd_env_wins_over_legacy(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    new_dir = tmp_path / "new"
+    old_dir = tmp_path / "old"
+    monkeypatch.setenv("HALOGAURD_MODEL_DIR", str(new_dir))
+    monkeypatch.setenv("HALOGUARD_MODEL_DIR", str(old_dir))
+    assert model_dir() == new_dir
+
+
+def test_legacy_cache_dir_used_without_download(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    monkeypatch.delenv("HALOGAURD_MODEL_DIR", raising=False)
+    monkeypatch.delenv("HALOGUARD_MODEL_DIR", raising=False)
+    monkeypatch.setattr("platformdirs.user_cache_dir", lambda app: str(tmp_path / app))
+
+    from halogaurd.models import registry
+
+    legacy_dir = tmp_path / "haloguard" / registry.CACHE_SUBDIR
+    legacy_dir.mkdir(parents=True)
+    fake_shas: dict[str, str] = {}
+    for name in ARTIFACT_SHA256:
+        data = f"verified-{name}".encode()
+        (legacy_dir / name).write_bytes(data)
+        fake_shas[name] = hashlib.sha256(data).hexdigest()
+
+    monkeypatch.setattr(registry, "ARTIFACT_SHA256", fake_shas)
+    monkeypatch.setattr(
+        "halogaurd.models.loader._download",
+        lambda _d: pytest.fail("should not download when legacy cache has verified artifacts"),
+    )
+
+    result = ensure_model()
+    assert result.model.parent == legacy_dir
+
+
+def test_tampered_legacy_cache_raises(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    monkeypatch.delenv("HALOGAURD_MODEL_DIR", raising=False)
+    monkeypatch.delenv("HALOGUARD_MODEL_DIR", raising=False)
+    monkeypatch.setattr("platformdirs.user_cache_dir", lambda app: str(tmp_path / app))
+
+    from halogaurd.models import registry
+
+    legacy_dir = tmp_path / "haloguard" / registry.CACHE_SUBDIR
+    legacy_dir.mkdir(parents=True)
+    for name in ARTIFACT_SHA256:
+        (legacy_dir / name).write_bytes(b"tampered-legacy")
+
+    with pytest.raises(ModelLoadError, match="checksum mismatch"):
+        ensure_model()
+
+
+def test_logger_name_is_halogaurd() -> None:
+    from halogaurd.models import loader
+
+    assert loader.logger.name == "halogaurd"

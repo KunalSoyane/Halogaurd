@@ -12,8 +12,8 @@ from __future__ import annotations
 
 from typing import Any
 
-from haloguard.core.firewall import Firewall
-from haloguard.core.result import FirewallResult
+from halogaurd.core.firewall import Firewall
+from halogaurd.core.result import FirewallResult
 
 
 def context_from_source_nodes(source_nodes: Any) -> str:

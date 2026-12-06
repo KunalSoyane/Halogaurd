@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pytest
 
-from haloguard import Firewall
+from halogaurd import Firewall
 
 DATASET_DIR = Path(__file__).parent.parent / "golden_dataset"
 HELD_OUT_PATH = DATASET_DIR / "held_out_pairs.jsonl"
@@ -142,7 +142,7 @@ def test_gated_held_out_recall_and_agreement() -> None:
 
 def test_pinned_registry_artifact_manifest_and_pin() -> None:
     """Verifies that registry.py's pinned artifact matches the intended release commit and sha256."""
-    from haloguard.models.registry import ARTIFACT_SHA256, HF_REPO, HF_REVISION
+    from halogaurd.models.registry import ARTIFACT_SHA256, HF_REPO, HF_REVISION
 
     assert HF_REPO == "KunalSoyane/haloguard-deberta-onnx"
     assert HF_REVISION == "a7d7ad44cc2e99ae026ae5c25dc8e7657f6cb60d"

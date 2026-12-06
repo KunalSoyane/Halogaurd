@@ -19,9 +19,11 @@ jobs:
       - name: Install
         run: pip install -e ".[dev]"
       - name: Ruff
-        run: ruff check src tests scripts
+        run: ruff check src tests scripts shim
       - name: Mypy
-        run: mypy
+        run: |
+          mypy
+          mypy shim/src
       - name: pip-audit
         run: pip-audit
 
@@ -53,7 +55,28 @@ jobs:
         run: |
           python -m venv /tmp/smoke
           /tmp/smoke/bin/pip install .
-          /tmp/smoke/bin/haloguard version
+          /tmp/smoke/bin/halogaurd version
+
+  shim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Build main and shim wheels
+        run: |
+          pip install build pytest
+          python -m build --wheel --outdir /tmp/wheels .
+          python -m build --wheel --outdir /tmp/wheels ./shim
+      - name: Install shim from local wheels and run shim tests + CLI checks
+        run: |
+          python -m venv /tmp/shim-venv
+          /tmp/shim-venv/bin/pip install --no-index --find-links /tmp/wheels haloguard pytest
+          /tmp/shim-venv/bin/pytest tests/unit/test_shim.py -v
+          /tmp/shim-venv/bin/halogaurd version
+          /tmp/shim-venv/bin/haloguard version
+          /tmp/shim-venv/bin/python -m haloguard version
 
   gate-tests:
     runs-on: ubuntu-latest
@@ -70,6 +93,6 @@ jobs:
           python scripts/export_onnx.py --out /tmp/local_model --gather-int8
       - name: Run gate tests with --runxfail against local artifact
         env:
-          HALOGUARD_MODEL_DIR: /tmp/local_model
+          HALOGAURD_MODEL_DIR: /tmp/local_model
         run: |
           pytest tests/integration/test_quantization_regression.py --runxfail -v

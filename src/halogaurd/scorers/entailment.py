@@ -7,10 +7,10 @@ from collections.abc import Sequence
 from functools import lru_cache
 from typing import Any
 
-from haloguard.core.exceptions import ConfigError, ModelLoadError
-from haloguard.models import ensure_model
-from haloguard.models.registry import MAX_SEQUENCE_LENGTH
-from haloguard.scorers.base import BaseScorer, SubScore
+from halogaurd.core.exceptions import ConfigError, ModelLoadError
+from halogaurd.models import ensure_model
+from halogaurd.models.registry import MAX_SEQUENCE_LENGTH
+from halogaurd.scorers.base import BaseScorer, SubScore
 
 _PAD_TOKEN_ID = 0
 CHUNK_TOKEN_THRESHOLD = 450
@@ -42,7 +42,7 @@ def _softmax(values: Sequence[float]) -> list[float]:
 
 def chunk_context(text: str, window: int = 3, step: int = 2) -> list[str]:
     """Split long context into overlapping sentence windows."""
-    from haloguard.scorers.consistency import split_sentences
+    from halogaurd.scorers.consistency import split_sentences
 
     sentences = split_sentences(text)
     if len(sentences) <= window:

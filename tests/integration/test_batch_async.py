@@ -4,7 +4,7 @@ import asyncio
 
 import pytest
 
-from haloguard import Firewall, FirewallInput
+from halogaurd import Firewall, FirewallInput
 
 
 @pytest.mark.integration

@@ -4,9 +4,9 @@ from uuid import uuid4
 
 import pytest
 
-from haloguard import Firewall, HaloGuardError
-from haloguard.integrations.llamaindex_handler import HaloGuardQueryHook, guard_query_engine
-from haloguard.integrations.raw_wrappers import guarded_call
+from halogaurd import Firewall, HaloGuardError
+from halogaurd.integrations.llamaindex_handler import HaloGuardQueryHook, guard_query_engine
+from halogaurd.integrations.raw_wrappers import guarded_call
 
 CONTEXT = "The Eiffel Tower is located in Paris and was completed in 1889."
 FAITHFUL = "The Eiffel Tower is in Paris."
@@ -16,7 +16,7 @@ HALLUCINATED = "The Eiffel Tower was completed in 1923 and is located in Lyon."
 @pytest.mark.integration
 def test_langchain_handler_records_and_blocks() -> None:
     lc = pytest.importorskip("langchain_core")
-    from haloguard.integrations.langchain_handler import HaloGuardCallbackHandler
+    from halogaurd.integrations.langchain_handler import HaloGuardCallbackHandler
 
     generations = lc.outputs.Generation
     handler = HaloGuardCallbackHandler(firewall=Firewall(), context_provider=lambda _text: CONTEXT)

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from haloguard import Firewall
+from halogaurd import Firewall
 
 
 @pytest.mark.integration

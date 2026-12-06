@@ -3,8 +3,8 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "haloguard"
-version = "0.2.0"
+name = "halogaurd"
+version = "0.2.1"
 description = "Local-first hallucination firewall for LLM applications"
 readme = "README.md"
 license = "MIT"
@@ -43,7 +43,7 @@ dev = [
 ]
 
 [project.scripts]
-haloguard = "haloguard.cli.commands:app"
+halogaurd = "halogaurd.cli.commands:app"
 
 [project.urls]
 Homepage = "https://github.com/KunalSoyane/Halogaurd"
@@ -51,7 +51,7 @@ Issues = "https://github.com/KunalSoyane/Halogaurd/issues"
 Changelog = "https://github.com/KunalSoyane/Halogaurd/blob/main/CHANGELOG.md"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/haloguard"]
+packages = ["src/halogaurd"]
 
 [tool.hatch.build.targets.sdist]
 exclude = [
@@ -61,6 +61,7 @@ exclude = [
     ".venv*",
     "scratch",
     "reports",
+    "shim",
     "tmp_*",
     "uv.lock",
     "tests/golden_dataset/halueval_*.jsonl",
@@ -74,7 +75,7 @@ markers = [
 ]
 
 [tool.ruff]
-src = ["src", "tests", "scripts"]
+src = ["src", "tests", "scripts", "shim/src"]
 line-length = 100
 
 [tool.ruff.lint]
@@ -90,7 +91,7 @@ extend-immutable-calls = ["typer.Option", "typer.Argument"]
 [tool.mypy]
 python_version = "3.12"
 mypy_path = "src"
-packages = ["haloguard"]
+packages = ["halogaurd"]
 warn_unused_ignores = true
 check_untyped_defs = true
 ignore_missing_imports = true

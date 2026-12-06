@@ -15,7 +15,7 @@ def load_pairs(path: Path) -> list[dict]:
 
 
 def run_eval(pairs: list[dict]) -> list[dict]:
-    from haloguard import Firewall
+    from halogaurd import Firewall
 
     fw = Firewall(mode="entailment")  # all pairs have context
 

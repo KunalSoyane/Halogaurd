@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from haloguard.scorers.consistency import split_sentences
+from halogaurd.scorers.consistency import split_sentences
 
 
 def test_split_basic() -> None:

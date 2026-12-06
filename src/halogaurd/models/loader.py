@@ -4,12 +4,15 @@ from __future__ import annotations
 
 import hashlib
 import json
+import logging
 import os
 from dataclasses import dataclass
 from pathlib import Path
 
-from haloguard.core.exceptions import ModelLoadError
-from haloguard.models import registry
+from halogaurd.core.exceptions import ModelLoadError
+from halogaurd.models import registry
+
+logger = logging.getLogger("halogaurd")
 
 
 @dataclass(frozen=True)
@@ -19,13 +22,21 @@ class ModelPaths:
     config: Path
 
 
+def _env_model_dir() -> str | None:
+    return os.environ.get("HALOGAURD_MODEL_DIR") or os.environ.get("HALOGUARD_MODEL_DIR")
+
+
 def model_dir() -> Path:
-    override = os.environ.get("HALOGUARD_MODEL_DIR")
+    override = _env_model_dir()
     if override:
         return Path(override)
     from platformdirs import user_cache_dir
 
-    return Path(user_cache_dir("haloguard")) / registry.CACHE_SUBDIR
+    legacy = Path(user_cache_dir("haloguard")) / registry.CACHE_SUBDIR
+    if all((legacy / name).is_file() for name in registry.ARTIFACT_SHA256):
+        logger.debug("using legacy model cache directory: %s", legacy)
+        return legacy
+    return Path(user_cache_dir("halogaurd")) / registry.CACHE_SUBDIR
 
 
 def _sha256(path: Path) -> str:
@@ -94,7 +105,7 @@ def ensure_model() -> ModelPaths:
     # Determine the expected checksums: local manifest takes priority when
     # HALOGUARD_MODEL_DIR points to a directory with a manifest.json (e.g. a
     # freshly-built artifact in CI), otherwise fall back to the pinned registry.
-    local_manifest = _load_manifest(directory) if os.environ.get("HALOGUARD_MODEL_DIR") else None
+    local_manifest = _load_manifest(directory) if _env_model_dir() else None
     expected_sums: dict[str, str] = (
         local_manifest if local_manifest is not None else registry.ARTIFACT_SHA256
     )

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "haloguard"
+version = "0.2.1"
+description = "Renamed to halogaurd; compatibility shim"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Kunal Soyane" }]
+dependencies = ["halogaurd==0.2.1"]
+
+[project.optional-dependencies]
+export = ["halogaurd[export]==0.2.1"]
+langchain = ["halogaurd[langchain]==0.2.1"]
+
+[project.scripts]
+haloguard = "haloguard._cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/haloguard"]

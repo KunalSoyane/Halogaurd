@@ -7,7 +7,7 @@ import onnxruntime as ort
 from onnxruntime.quantization import QuantType, quantize_dynamic
 from tokenizers import Tokenizer
 
-from haloguard.models.loader import model_dir
+from halogaurd.models.loader import model_dir
 
 d = model_dir()
 fp32_p = d / "model.onnx"

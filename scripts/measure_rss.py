@@ -24,7 +24,7 @@ baseline = _rss_mb()
 print(f"baseline_rss_mb: {baseline:.1f}", flush=True)
 
 # Now import and load the model
-from haloguard import Firewall  # noqa: E402
+from halogaurd import Firewall  # noqa: E402
 
 fw = Firewall(mode="entailment")
 fw._scorers["entailment"].ensure_loaded()

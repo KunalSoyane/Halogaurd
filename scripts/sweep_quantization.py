@@ -19,7 +19,7 @@ from onnxruntime.quantization import QuantType, quantize_dynamic, quantize_stati
 from onnxruntime.quantization.calibrate import CalibrationDataReader
 from tokenizers import Tokenizer
 
-from haloguard.models.loader import model_dir
+from halogaurd.models.loader import model_dir
 
 CACHE_DIR = model_dir()
 FP32_PATH = CACHE_DIR / "model.onnx"

@@ -31,7 +31,7 @@ def _load_jsonl(path: Path) -> list[dict]:
 
 
 def evaluate(pairs: list[dict], model_tag: str) -> dict:
-    from haloguard import Firewall
+    from halogaurd import Firewall
     fw = Firewall(mode="entailment")
     correct = 0
     latencies: list[float] = []

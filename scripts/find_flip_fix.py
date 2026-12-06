@@ -8,7 +8,7 @@ import onnxruntime as ort
 from onnxruntime.quantization import QuantType, quantize_static
 from tokenizers import Tokenizer
 
-from haloguard.models.loader import model_dir
+from halogaurd.models.loader import model_dir
 
 d = model_dir()
 tok = Tokenizer.from_file(str(d / "tokenizer.json"))

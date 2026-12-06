@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from haloguard import Firewall
+from halogaurd import Firewall
 
 GOLDEN = Path(__file__).parent.parent / "golden_dataset" / "labeled_pairs.jsonl"
 

@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import pytest
 
-from haloguard.scorers.aggregator import Aggregator
-from haloguard.scorers.base import SubScore
+from halogaurd.scorers.aggregator import Aggregator
+from halogaurd.scorers.base import SubScore
 
 
 def _sub(name: str, risk: float) -> SubScore:

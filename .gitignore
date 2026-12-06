@@ -3,6 +3,8 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+dist-main/
+dist-shim/
 .venv/
 .venv*/
 venv/
@@ -16,6 +18,8 @@ scratch/
 HaloGuard_System_Architecture.docx
 *.data
 dist/
+dist-main/
+dist-shim/
 tmp_fresh_gather/
 tmp_*/
 uv.lock

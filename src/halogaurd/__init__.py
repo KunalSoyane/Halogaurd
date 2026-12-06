@@ -4,19 +4,19 @@ from __future__ import annotations
 
 from importlib.metadata import PackageNotFoundError, version
 
-from haloguard.core.config import Config
-from haloguard.core.exceptions import (
+from halogaurd.core.config import Config
+from halogaurd.core.exceptions import (
     ConfigError,
     HaloGuardError,
     InferenceTimeoutError,
     InputTooLargeError,
     ModelLoadError,
 )
-from haloguard.core.firewall import Firewall
-from haloguard.core.result import FirewallInput, FirewallResult
+from halogaurd.core.firewall import Firewall
+from halogaurd.core.result import FirewallInput, FirewallResult
 
 try:
-    __version__ = version("haloguard")
+    __version__ = version("halogaurd")
 except PackageNotFoundError:
     __version__ = "unknown"
 

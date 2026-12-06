@@ -26,7 +26,7 @@ DATASET_DIR = Path(__file__).parent.parent / "tests" / "golden_dataset"
 HELD_OUT_PATH = DATASET_DIR / "held_out_pairs.jsonl"
 ADVERSARIAL_PATH = DATASET_DIR / "adversarial_pairs.jsonl"
 
-from haloguard.models.loader import model_dir
+from halogaurd.models.loader import model_dir
 
 CACHE_DIR = model_dir()
 FP32_ONNX_PATH = CACHE_DIR / "model.onnx"

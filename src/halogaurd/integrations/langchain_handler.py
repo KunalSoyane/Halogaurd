@@ -9,9 +9,9 @@ from collections.abc import Callable
 from typing import Any
 from uuid import UUID
 
-from haloguard.core.exceptions import HaloGuardError
-from haloguard.core.firewall import Firewall
-from haloguard.core.result import VERDICT_BLOCK, FirewallResult
+from halogaurd.core.exceptions import HaloGuardError
+from halogaurd.core.firewall import Firewall
+from halogaurd.core.result import VERDICT_BLOCK, FirewallResult
 
 try:
     from langchain_core.callbacks import BaseCallbackHandler

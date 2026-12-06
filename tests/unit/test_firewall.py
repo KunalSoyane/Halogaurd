@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from haloguard import ConfigError, Firewall, InputTooLargeError
+from halogaurd import ConfigError, Firewall, InputTooLargeError
 
 
 def test_input_too_large() -> None:

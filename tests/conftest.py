@@ -5,7 +5,7 @@ import pytest
 
 def _model_available() -> bool:
     try:
-        from haloguard.models.loader import ensure_model
+        from halogaurd.models.loader import ensure_model
 
         ensure_model()
         return True

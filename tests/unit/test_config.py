@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from haloguard import ConfigError, Firewall
+from halogaurd import ConfigError, Firewall
 
 
 def test_defaults() -> None:

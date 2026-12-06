@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 
-from haloguard.core.result import VERDICT_BLOCK, VERDICT_FLAG, VERDICT_PASS
-from haloguard.scorers.base import SubScore
+from halogaurd.core.result import VERDICT_BLOCK, VERDICT_FLAG, VERDICT_PASS
+from halogaurd.scorers.base import SubScore
 
 
 class Aggregator:

@@ -1,12 +1,10 @@
-[![PyPI version](https://img.shields.io/badge/pypi-v0.2.0-orange.svg)](https://pypi.org/project/haloguard/)
+[![PyPI version](https://img.shields.io/pypi/v/halogaurd.svg)](https://pypi.org/project/halogaurd/)
 
-[![Python](https://img.shields.io/pypi/pyversions/haloguard.svg)](https://pypi.org/project/haloguard/)
+[![Python](https://img.shields.io/pypi/pyversions/halogaurd.svg)](https://pypi.org/project/halogaurd/)
 
-# HaloGuard
+# Halogaurd
 
-
-
-A local-first hallucination firewall for LLM applications. HaloGuard sits between an
+A local-first hallucination firewall for LLM applications. Halogaurd sits between an
 
 LLM and the application consuming its output, scoring every response for hallucination
 
@@ -38,13 +36,11 @@ Mode is selected automatically by input shape (`auto`), or set explicitly.
 
 ## Install
 
-
-
 ```bash
-
-pip install haloguard
-
+pip install halogaurd
 ```
+
+> Formerly `haloguard`; `pip install haloguard` still works (compatibility shim).
 
 
 
@@ -56,13 +52,13 @@ Isolated subprocess RSS and peak working set (`psutil` `peak_wset` on Windows 11
 
 > **Note on the shipped v0.1.5 artifact**: the current release uses a static uint8 QDQ artifact (`359 QuantizeLinear`, `467 DequantizeLinear`, `0 DynamicQuantizeLinear`, `0 MatMulInteger`; sha256=`7807b34fa3fc...`) whose verdicts vary by `onnxruntime` version: **74.19% recall** (115/155, 85.00% acc) on the 300-pair held-out set under `onnxruntime==1.32.0`, vs **72.90% recall** (113/155, 84.00% acc) under `onnxruntime==1.29.0` (and 78.71% / 122/155 under `onnxruntime==1.20.0`). Both `FP32-ORT` (98.33% acc, 100% recall) and `Gather-INT8` (98.67% acc, 100% recall) are invariant across ORT 1.29.0 and 1.32.0 (and Gather-INT8 passes all 3 gate tests at ORT 1.20.0).
 
-To rebuild a local ONNX artifact and load it via `HALOGUARD_MODEL_DIR` (requires a git checkout, as `scripts/` is not included in the wheel; verified unconditionally against `manifest.json`):
+To rebuild a local ONNX artifact and load it via `HALOGAURD_MODEL_DIR` (requires a git checkout, as `scripts/` is not included in the wheel; verified unconditionally against `manifest.json`; `HALOGUARD_MODEL_DIR` is also accepted):
 
 ```bash
 git clone https://github.com/KunalSoyane/Halogaurd.git && cd Halogaurd
 pip install ".[export]"
 python scripts/export_onnx.py --gather-int8 --out ./local_model   # writes model_quantized.onnx + manifest.json
-export HALOGUARD_MODEL_DIR=./local_model                           # PowerShell: $env:HALOGUARD_MODEL_DIR="./local_model"
+export HALOGAURD_MODEL_DIR=./local_model                           # PowerShell: $env:HALOGAURD_MODEL_DIR="./local_model"
 ```
 
 
@@ -73,7 +69,7 @@ export HALOGUARD_MODEL_DIR=./local_model                           # PowerShell:
 
 ```python
 
-from haloguard import Firewall
+from halogaurd import Firewall
 
 
 
@@ -123,13 +119,13 @@ Every check returns a `FirewallResult`. Also available: `acheck()` (async),
 
 ```bash
 
-haloguard check --prompt "..." --response "..."                 # consistency mode
+halogaurd check --prompt "..." --response "..."                 # consistency mode
 
-haloguard check --prompt "..." --response "..." --context FILE  # entailment mode
+halogaurd check --prompt "..." --response "..." --context FILE  # entailment mode
 
-haloguard check ... --json                                      # machine-readable
+halogaurd check ... --json                                      # machine-readable
 
-haloguard version
+halogaurd version
 
 ```
 
@@ -145,9 +141,9 @@ Exit codes: `0` PASS / `1` FLAG / `4` BLOCK / `3` internal error (incl. UNKNOWN)
 
 ```python
 
-# LangChain:  pip install "haloguard[langchain]"
+# LangChain:  pip install "halogaurd[langchain]"
 
-from haloguard.integrations.langchain_handler import HaloGuardCallbackHandler
+from halogaurd.integrations.langchain_handler import HaloGuardCallbackHandler
 
 
 
@@ -157,7 +153,7 @@ handler = HaloGuardCallbackHandler(context_provider=lambda _text: retrieved_cont
 
 # LlamaIndex-style query responses (duck-typed, no hard dependency)
 
-from haloguard.integrations.llamaindex_handler import HaloGuardQueryHook
+from halogaurd.integrations.llamaindex_handler import HaloGuardQueryHook
 
 
 
@@ -167,7 +163,7 @@ result = HaloGuardQueryHook().check_response(query_response)
 
 # Any client SDK: adapt to generate(prompt) -> str, then score
 
-from haloguard.integrations.raw_wrappers import guarded_call, openai_generate
+from halogaurd.integrations.raw_wrappers import guarded_call, openai_generate
 
 
 
@@ -241,6 +237,15 @@ patterns in controlled settings. Do not interpret their recall/accuracy numbers 
 
 
 
+## Migration from `haloguard`
+
+- **Package & imports:** Replace `pip install haloguard` with `pip install halogaurd` and `from haloguard ...` with `from halogaurd ...` (public class names such as `HaloGuardError`, `HaloGuardCallbackHandler`, and `HaloGuardQueryHook` are unchanged). `haloguard` remains published as a deprecation shim.
+- **CLI & module:** Use `halogaurd check` / `halogaurd version` or `python -m halogaurd`. `haloguard` / `python -m haloguard` forwards with a one-line deprecation notice on stderr.
+- **Env var:** Prefer `HALOGAURD_MODEL_DIR` (`HALOGUARD_MODEL_DIR` is still accepted as a fallback).
+- **Model cache:** New installs cache under `platformdirs.user_cache_dir("halogaurd")`; existing checksum-verified artifacts in `user_cache_dir("haloguard")` are reused automatically without re-downloading.
+- **Logger:** The Python logger name is now `"halogaurd"`.
+- **Extras:** Use `halogaurd[export]`, `halogaurd[langchain]`, `halogaurd[llamaindex]`, `halogaurd[dev]`.
+
 ## Development
 
 
@@ -249,17 +254,17 @@ patterns in controlled settings. Do not interpret their recall/accuracy numbers 
 
 pip install -e ".[dev]"
 
-pytest tests -v        # unit tests + integration tests (uses HALOGUARD_MODEL_DIR or cached/HF model)
+pytest tests -v        # unit tests + integration tests (uses HALOGAURD_MODEL_DIR or cached/HF model)
 
-ruff check src tests scripts
+ruff check src tests scripts shim
 
-mypy
+mypy && mypy shim/src
 
 ```
 
 
 
-Integration tests run real inference against `tests/golden_dataset/` (`labeled_pairs.jsonl`, `held_out_pairs.jsonl`, `adversarial_pairs.jsonl`). Gated quantization tests in `tests/integration/test_quantization_regression.py` are marked `xfail(strict=True)` until the Hugging Face registry pin updates; run with `--runxfail` against a local Gather-INT8 export via `HALOGUARD_MODEL_DIR`.
+Integration tests run real inference against `tests/golden_dataset/` (`labeled_pairs.jsonl`, `held_out_pairs.jsonl`, `adversarial_pairs.jsonl`). Gated quantization tests in `tests/integration/test_quantization_regression.py` are marked `xfail(strict=True)` until the Hugging Face registry pin updates; run with `--runxfail` against a local Gather-INT8 export via `HALOGAURD_MODEL_DIR`.
 
 
 

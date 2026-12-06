@@ -1,4 +1,4 @@
-from haloguard import Firewall
+from halogaurd import Firewall
 
 fw = Firewall()
 

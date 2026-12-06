@@ -24,7 +24,7 @@ def wilson_ci(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
 
 
 def eval_int8(pairs: list[dict]) -> dict:
-    from haloguard import Firewall
+    from halogaurd import Firewall
     fw = Firewall(mode="entailment")
     correct = 0
     tp = fp = fn = tn = 0

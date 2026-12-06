@@ -9,9 +9,9 @@ from __future__ import annotations
 from collections.abc import Callable
 from typing import Any
 
-from haloguard.core.exceptions import HaloGuardError
-from haloguard.core.firewall import Firewall
-from haloguard.core.result import VERDICT_BLOCK, FirewallResult
+from halogaurd.core.exceptions import HaloGuardError
+from halogaurd.core.firewall import Firewall
+from halogaurd.core.result import VERDICT_BLOCK, FirewallResult
 
 
 def guarded_call(

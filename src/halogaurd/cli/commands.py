@@ -8,16 +8,16 @@ from pathlib import Path
 
 import typer
 
-from haloguard import __version__
-from haloguard.core.exceptions import HaloGuardError
-from haloguard.core.firewall import Firewall
-from haloguard.core.result import (
+from halogaurd import __version__
+from halogaurd.core.exceptions import HaloGuardError
+from halogaurd.core.firewall import Firewall
+from halogaurd.core.result import (
     VERDICT_BLOCK,
     VERDICT_FLAG,
     VERDICT_PASS,
     VERDICT_UNKNOWN,
 )
-from haloguard.models import registry
+from halogaurd.models import registry
 
 app = typer.Typer(
     add_completion=False,
@@ -87,7 +87,7 @@ def check(
 @app.command()
 def version() -> None:
     """Print package version and pinned model identity."""
-    typer.echo(f"haloguard {__version__}")
+    typer.echo(f"halogaurd {__version__}")
     typer.echo(f"source model: {registry.SOURCE_MODEL}")
     typer.echo(f"inference artifact: {registry.INFERENCE_ARTIFACT}")
     if registry.HF_REPO and registry.HF_REVISION:

@@ -75,8 +75,8 @@ def load_model_session(model_dir_path: str | None) -> object:
     """Load FP32-ORT inference session."""
     import onnxruntime as ort
 
-    from haloguard.models import registry
-    from haloguard.models.loader import model_dir as get_model_dir
+    from halogaurd.models import registry
+    from halogaurd.models.loader import model_dir as get_model_dir
 
     if model_dir_path:
         mdir = Path(model_dir_path)
@@ -314,7 +314,7 @@ def main() -> None:
     print("Response:     entry['right_answer'] (label=0, faithful)")
     print("              entry['hallucinated_answer'] (label=1, hallucinated)")
     print("Prompt:       entry['question'] – NOTE: this is NOT passed to the NLI")
-    print("              scorer. haloguard.Firewall.check() takes (prompt, response,")
+    print("              scorer. halogaurd.Firewall.check() takes (prompt, response,")
     print("              context=...) and passes only (context, response) to")
     print("              predict_nli(). The question is IGNORED by the scorer.")
     print()
@@ -342,7 +342,7 @@ def main() -> None:
 
     from tokenizers import Tokenizer
 
-    from haloguard.models.loader import model_dir as get_model_dir
+    from halogaurd.models.loader import model_dir as get_model_dir
 
     mdir = Path(args.model_dir) if args.model_dir else get_model_dir()
     tokenizer_path = mdir / "tokenizer.json"
