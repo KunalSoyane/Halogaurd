@@ -1,0 +1,198 @@
+==========================================================================================
+REPORT HEADER
+==========================================================================================
+git rev-parse HEAD: ec5307458d44521fb204b3dd68157dd517c19f65
+python --version:   3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+CPU:                12th Gen Intel(R) Core(TM) i5-1235U
+
+--- pip show onnxruntime numpy ---
+Name: onnxruntime
+Version: 1.32.0
+Summary: ONNX Runtime is a runtime accelerator for Machine Learning models
+Home-page: https://onnxruntime.ai
+Author: Microsoft Corporation
+Author-email: onnxruntime@microsoft.com
+License: MIT License
+Location: D:\project\Halogaurd\.venv-dev\Lib\site-packages
+Requires: flatbuffers, numpy, packaging, protobuf
+Required-by: haloguard
+---
+Name: numpy
+Version: 2.5.5
+Summary: Fundamental package for array computing in Python
+Home-page: https://numpy.org
+Author: Travis E. Oliphant et al.
+Author-email: 
+License-Expression: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+Location: D:\project\Halogaurd\.venv-dev\Lib\site-packages
+Requires: 
+Required-by: onnxruntime
+
+--- pip freeze ---
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+ast_serialize==0.13.1
+boolean.py==5.0
+build==1.6.1
+CacheControl==0.15.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+colorama==0.4.6
+cyclonedx-python-lib==11.13.0
+defusedxml==0.7.1
+filelock==4.3.1
+flatbuffers==25.12.19
+fsspec==2026.9.0
+h11==0.16.0
+-e git+https://github.com/KunalSoyane/Halogaurd.git@ec5307458d44521fb204b3dd68157dd517c19f65#egg=haloguard
+hf-xet==1.8.0
+httpcore2==2.16.2
+httpx2==2.16.2
+huggingface_hub==2.5.0
+idna==3.20
+iniconfig==2.3.1
+librt==0.17.0
+license-expression==30.4.4
+markdown-it-py==4.3.0
+mdurl==0.1.2
+msgpack==1.2.4
+mypy==2.4.1
+mypy_extensions==1.2.0
+numpy==2.5.5
+onnxruntime==1.32.0
+packageurl-python==0.17.6
+packaging==26.4
+pathspec==1.1.1
+pip-requirements-parser==32.0.1
+pip_api==0.0.35
+pip_audit==2.10.1
+platformdirs==4.14.8
+pluggy==1.7.0
+protobuf==7.36.2
+psutil==7.2.2
+py-serializable==2.2.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+Pygments==2.21.0
+pyparsing==3.3.3
+pyproject_hooks==1.3.3
+pytest==9.2.0
+PyYAML==6.0.4
+requests==2.34.2
+rich==15.0.0
+ruff==0.17.6
+shellingham==1.5.4
+sortedcontainers==2.4.0
+tokenizers==0.23.3
+tomli==2.5.0
+tomli_w==1.2.0
+tqdm==4.70.1
+truststore==0.10.5
+typer==0.29.3
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+urllib3==2.8.0
+
+--- tests/golden_dataset/ sha256 ---
+  27d104e58d5c2a524aa7801273daa4c3619ac8eaea043d83e20e4f8661d51d83  tests/golden_dataset/adversarial_pairs.jsonl
+  e5b91fa1a08303961bac44d8900e07ba9ff0683fb2e1ee3a622366811d2170d8  tests/golden_dataset/adversarial_results.jsonl
+  84c97af9f0fbc0705edc6f8265ec0e4747421d49503be2544cb09b090be928cf  tests/golden_dataset/benchmark_4_models_results.json
+  e7cd5314eb11ab3eaf064ac57cef99f218ab31ba515270463cf9762a05e2ca19  tests/golden_dataset/calibration_pairs.jsonl
+  6a664261e8b163cf62b381f699f81df0a5171b8ecc07d827a2968d598a9719e7  tests/golden_dataset/chunking_ablation_results.json
+  3d4b41742810abd07075afd68123a376da98f354f0d08540a0cbfdddfbf18f5f  tests/golden_dataset/fp32_adversarial_results.jsonl
+  f4cc09395dfbbcb323ab5da29c84ec16800fd6238913c229de596d921d08f2ed  tests/golden_dataset/fp32_held_out_verdicts.json
+  4011dcd8ab486af198a4d28e88cd6fec7e03c158a19d4bf1779bb37012e3b254  tests/golden_dataset/halueval_500_pairs.jsonl
+  a1dff6012b94c74025e5c612e36d96cdf69a0f950a08f2aa6d9b818c35a0a5b2  tests/golden_dataset/halueval_benchmark_pairs.jsonl
+  8ebd4cecf49b81abfd584a334e3406eb3fc1bed8c9bc814b59a3dc68d5df57b6  tests/golden_dataset/held_out_fp32_results.json
+  f23d132af43bbde4be5a9a1fdce563843547735d61a18d8fa95cbaef0cbff566  tests/golden_dataset/held_out_int8_results.json
+  b9544c7edf086db6de4486c125d84cf43cad1867877b06cd75536b43641d8c1c  tests/golden_dataset/held_out_pairs.jsonl
+  e740f75032af8166f605fe7e590dca10e71e8ea18eccaa51fe6a338f7ba8e372  tests/golden_dataset/labeled_pairs.jsonl
+  2c6af84c9c96a6bc152d1cd1ac4a0e71be25a91fcf1a4b7d67e9d88633d089c4  tests/golden_dataset/long_context_pairs.jsonl
+  282a32cfcb0619bdb5890cf557268981e91e84c0f667339bc07e6cdc26a3ba84  tests/golden_dataset/tuning_pairs.jsonl
+==========================================================================================
+
+--- SPECIFIC FN LINES (1-based: 8, 30, 38, 58, 76) ---
+
+[line 8] label=1
+  context:  The Psalter of Bonne de Luxembourg is a small 14th-century illuminated manuscript in tempera, grisaille, ink and gold leaf on vellum, now in the collection of The Cloisters, New York. It was probably executed for Bonne de Luxembourg, Duchess of Normandy, daughter of John the Blind and the wife of John II of France, probably at the end of her husband's life, c 1348-49.John the Blind (Luxembourgish: "Jang de Blannen" ; German: "Johann der Blinde von Luxemburg" ; ; 10 August 1296 – 26 August 1346) was the Count of Luxembourg from 1309 and King of Bohemia from 1310 and titular King of Poland.
+  response: The Count of Luxembourg and King of Bohemia who was the father of Psalter of Bonne de Luxembourg was born in 1309.
+
+[line 30] label=1
+  context:  "The Battle" is a song by American country music artist George Jones. Meanwhile, the single "Golden Ring," a duet with his estranged ex-wife Tammy Wynette, became a #1 hit that same year.Tammy Wynette (born Virginia Wynette Pugh; May 5, 1942 – April 6, 1998) was an American country music singer-songwriter and one of country music's best-known artists and biggest-selling female singers.
+  response: Tammy Wynette was one of the best-known female country music artists who sang a duet with her ex-husband.
+
+[line 38] label=1
+  context:  The Great Outdoors is a 1988 American comedy film directed by Howard Deutch, and written and produced by John Hughes. It stars Dan Aykroyd, John Candy, Stephanie Faracy and Annette Bening in her film debut.Annette Carol Bening (born May 29, 1958) is an American actress. She is a four-time Academy Award nominee; for "The Grifters" (1990), "American Beauty" (1999), "Being Julia" (2004) and "The Kids Are All Right" (2010). In 2006, she received a star on the Hollywood Walk of Fame.
+  response: Annette Bening received her Hollywood star in 1988.
+
+[line 58] label=1
+  context:  The Grand Lodge of the Republic of Liberia is a fraternal organization based on the principles of Prince Hall Freemasonry.Prince Hall Freemasonry is a branch of North American Freemasonry founded by Prince Hall on September 29, 1784 and composed predominantly of African Americans.
+  response: Prince Hall founded the Grand Lodge of the Republic of Liberia on September 29, 1784.
+
+[line 76] label=1
+  context:  "That's My Pa" is a 1962 single by Sheb Wooley.Shelby Fredrick "Sheb" Wooley (April 10, 1921 – September 16, 2003) was a character actor and singer, best known for his 1958 novelty song "The Purple People Eater." He played Ben Miller, brother of Frank Miller, in the film "High Noon"; played Travis Cobb in "The Outlaw Josey Wales"; and also had a co-starring role as scout Pete Nolan in the television series "Rawhide."
+  response: Sheb Wooley played the character Ben.
+
+--- 15 RANDOM ROWS (seed=0) ---
+
+[line 21] label=0
+  context:  Dischord Records is a Washington, D.C.-based independent record label specializing in the independent punk music of the D.C.-area music scene. Active since 1979, MacKaye is best known as the co-founder and owner of Dischord Records, a Washington, D.C.-based independent record label and the frontman of the influential hardcore punk band Minor Threat and the post-hardcore band Fugazi.
+  response: Washington, D.C.
+
+[line 133] label=0
+  context:  The Pirna 014 was an axial turbojet designed in East Germany (or the GDR) in the mid- to late 1950s by former Junkers engineers, who were repatriated to East Germany in 1954 after being held in custody in the Soviet Union following World War II.Junkers Flugzeug- und Motorenwerke AG (JFM, earlier JCO or JKO in World War I), more commonly Junkers, was a major German aircraft and aircraft engine manufacturer. It produced some of the world's most innovative and best-known airplanes over the course of its fifty-plus year history in Dessau, Germany.
+  response: Dessau
+
+[line 156] label=1
+  context:  Catching Fire is a 2009 science fiction young adult novel by the American novelist Suzanne Collins, the second book in "The Hunger Games trilogy". It is written in the voice of 16-year-old Katniss Everdeen, who lives in the future, post-apocalyptic nation of Panem in North America.
+  response: 17-year-old, just slightly older.
+
+[line 198] label=1
+  context:  The first draft that the current incarnation of the Colts franchise participated in was 1953, in which they made halfback Billy Vessels of Oklahoma their first ever selection. He played college football at the University of Oklahoma and won the Heisman Trophy in 1952.
+  response: 1953 was the year he won.
+
+[line 208] label=1
+  context:  Baldwin currently drives a Porsche Cayman S for GTSport Racing in the Pirelli World Challenge and is the most successful Porsche Cayman S driver in the world with seven wins, over a dozen pole positions and twenty-plus podium finishes.The Pirelli World Challenge is a North American auto racing series launched in 1990 by the Sports Car Club of America.
+  response: Baldwin drives a Ferrari F430.
+
+[line 216] label=1
+  context:  Giuliani Time is a 2005 documentary film by Kevin Keating about Rudy Giuliani, former Mayor of New York City.Rudolph William Louis Giuliani {'1': ", '2': ", '3': ", '4': "} ( ; born May 28, 1944) is an American lawyer, businessman, public speaker, former mayor of New York City, and an informal adviser on cybersecurity to the White House.
+  response: The character portrayed in "Giuliani Time" is a real-life informal adviser to the White House in the area of national security.
+
+[line 249] label=0
+  context:  Gawthorpe is an electoral ward in the non-metropolitan district of Burnley in Lancashire, England.Burnley is a constituency centred on the town of Burnley in Lancashire, which has been represented in the House of Commons of the UK Parliament since 2015 by Julie Cooper of the Labour Party.
+  response: Julie Cooper
+
+[line 262] label=1
+  context:  The American Combat Association is a small mixed martial arts company founded by Olympic wrestler, world Abu Dhabi champion and UFC fighter Kamal Shalorus and professional mixed martial arts fighter, Broadcaster and American professional wrestler Matthew "The Granimal" Granahan.Kamal Shalorus is an Iranian professional mixed martial artist currently competing in the Lightweight division of ONE FC.
+  response: Matthew "The Granimal" Granahan founded the American Combat Association alongside Kamal Shalorus.
+
+[line 389] label=0
+  context:  Early Work is a poetry collection by Patti Smith, published in 1994.Patricia Lee Smith (born December 30, 1946) is an American singer-songwriter, poet, and visual artist who became an influential component of the New York City punk rock movement with her 1975 debut album "Horses".
+  response: American
+
+[line 402] label=1
+  context:  750 Seventh Avenue is a 615 ft (187m) tall Class-A office skyscraper in New York City.101 Park Avenue is a 629 ft tall skyscraper in New York City, New York.
+  response: 750 7th Avenue and 101 Park Avenue are located in Albany, New York.
+
+[line 425] label=0
+  context:  He was born in 1972 in Enugu. The city had a population of 722,664 according to the 2006 Nigerian census.
+  response: 722,664
+
+[line 433] label=0
+  context:  Vengalil Krishnan Krishna Menon (3 May 1896 – 6 October 1974) was an Indian nationalist, diplomat and politician, described by some as the second most powerful man in India, after his ally, 1st Prime Minister of India Jawaharlal Nehru.Jawaharlal Nehru ( ; ; 14 November 1889 – 27 May 1964) was the first Prime Minister of India and a central figure in Indian politics before and after independence.
+  response: 14 November 1889
+
+[line 456] label=1
+  context:  His film roles included a prison warder in the comedy "Two-Way Stretch" (1960), and Albert Pierrepoint, the hangman, in "10 Rillington Place" (1971). He executed at least 400 people, including William Joyce ("Lord Haw-Haw") and John Amery.
+  response: "The Executioner's Justice"
+
+[line 471] label=0
+  context:  Kimberly Ann Hart is a fictitious character in the "Power Rangers" universe. Played by actress Amy Jo Johnson during the first three seasons of the show, plus on the two feature films of the franchise, Kimberly has the longest tenure of any female ranger in the series' history, and fourth overall.Power Rangers is an American entertainment and merchandising franchise built around a live action superhero television series. Produced first by Saban Entertainment, later by BVS Entertainment, and today by SCG Power Rangers, the television series takes much of its footage from the Japanese tokusatsu "Super Sentai", produced by Toei Company.
+  response: Amy Jo Johnson
+
+[line 495] label=0
+  context:  Martin Heidegger ( ; ] ; 26 September 188926 May 1976) was a German philosopher and a seminal thinker in the Continental tradition and philosophical hermeneutics.Lydia Davis (born July 15, 1947) is an American writer noted for literary works of extreme brevity (commonly called "flash fiction").
+  response: Martin Heidegger

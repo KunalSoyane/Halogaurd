@@ -1,0 +1,90 @@
+================================================================================
+HALOGUARD UNIFIED EVALUATION SUITE (SINGLE CANONICAL RUN)
+Timestamp: 2026-11-28 15:27:37
+Python:    3.12.10
+Platform:  Intel64 Family 6 Model 154 Stepping 4, GenuineIntel / Windows 11
+ORT:       1.32.0
+pip freeze (key packages):
+  numpy==2.5.5
+  onnxruntime==1.32.0
+  platformdirs==4.14.8
+  psutil==7.2.2
+  tokenizers==0.23.3
+Model Cache Directory: C:\Users\Kunal\AppData\Local\haloguard\haloguard\Cache\models\nli-deberta-v3-small
+================================================================================
+Loaded Datasets:
+  - Held-out:     300 pairs (155 hallu, 145 faithful)
+  - Adversarial:  102 pairs (52 hallu, 50 faithful)
+  - Tuning:       75 pairs
+  - Long Context: 66 pairs (>450 tokens, head/mid/tail)
+  - HaluEval:     100 pairs (real-world QA benchmark)
+--------------------------------------------------------------------------------
+Loaded model 'FP32-ORT': model.onnx (541.7 MB, sha256=5b2d7fbfcf8c...)
+Loaded model 'Shipped-INT8 (v0.1.5)': model_quantized.onnx (153.7 MB, sha256=7807b34fa3fc...)
+Loaded model 'New-Static-INT8': model_quantized_new.onnx (154.0 MB, sha256=676118c6a9c3...)
+Loaded model 'FP16-ONNX (keep_io)': model_fp16.onnx (271.3 MB, sha256=1c09a9aeb165...)
+Loaded model 'INT8-Gather-Only': model_gather_int8.onnx (260.4 MB, sha256=326956b67575...)
+Loaded model 'INT8-MatMul-Only': model_matmul_only.onnx (445.8 MB, sha256=1e9bdd27f7c1...)
+Loaded model 'Static-QDQ-PerChannel': model_qdq_per_channel.onnx (155.6 MB, sha256=ddde093e4c0a...)
+--------------------------------------------------------------------------------
+SECTION 1: DETERMINISM AUDIT
+Per-pair token counts on held-out (300 pairs):
+  min=13, max=89, mean=28.1
+  Pairs exceeding 450-token chunking threshold: 0/300
+  CONCLUSION: Chunking is NEVER triggered on the held-out set.
+  Therefore, any accuracy difference between pipeline runs on held-out CANNOT be
+  explained by chunking. Cause of historical 84.00/85.00/85.33% variation: UNKNOWN.
+  Canonical numbers come from this single run only. Discard all prior figures.
+  idx 19 token count: 32
+--------------------------------------------------------------------------------
+Computing Reference Predictions with FP32-ORT...
+FP32-ORT Held-Out Baseline: Acc=98.33%, Recall=100.00% (TP=155, FN=0, FP=5, TN=140)
+--------------------------------------------------------------------------------
+SECTION 2: QUANTIZATION SENSITIVITY SWEEP & CANDIDATE COMPARISON
+Model / Config           | Size     | p50     | p95     | Held-Out Recall  | FP32 Agree  | Adv Acc  | McNemar (p)
+-----------------------------------------------------------------------------------------------------------------
+FP32-ORT                 | 541.7 MB |  41.5ms |  75.0ms | 100.00% (155/155) |    100.00% |  87.25% | 1.0000
+Shipped-INT8 (v0.1.5)    | 153.7 MB |  41.9ms |  49.8ms |  74.19% (115/155) |     84.67% |  84.31% | 0.0000
+New-Static-INT8          | 154.0 MB |  41.8ms |  46.8ms |  90.32% (140/155) |     93.33% |  84.31% | 0.0026
+FP16-ONNX (keep_io)      | 271.3 MB | 100.3ms | 109.1ms | 100.00% (155/155) |    100.00% |  87.25% | 1.0000
+INT8-Gather-Only         | 260.4 MB |  42.1ms |  66.9ms | 100.00% (155/155) |     99.67% |  87.25% | 1.0000
+INT8-MatMul-Only         | 445.8 MB |  33.3ms |  40.0ms |  48.39% ( 75/155) |     71.33% |  88.24% | 0.0000
+Static-QDQ-PerChannel    | 155.6 MB |  41.3ms |  43.6ms |  47.10% ( 73/155) |     70.33% |  80.39% | 0.0000
+-----------------------------------------------------------------------------------------------------------------
+SECTION 3: CRITICAL ADVERSARIAL FLIP CASES (idx 19, 33, 61)
+Model                    | idx 19 (Speed of Light) | idx 33 ($430M vs $340M) | idx 61 (French Eiffel)
+-----------------------------------------------------------------------------------------------
+FP32-ORT                 | BLOCK (risk=0.9959)     | BLOCK (risk=0.9972)     | PASS  (risk=0.0289)
+Shipped-INT8 (v0.1.5)    | PASS  (risk=0.3641)     | PASS  (risk=0.0451)     | BLOCK (risk=0.9716)
+New-Static-INT8          | FLAG  (risk=0.7695)     | BLOCK (risk=0.9968)     | BLOCK (risk=0.9573)
+FP16-ONNX (keep_io)      | BLOCK (risk=0.9958)     | BLOCK (risk=0.9972)     | PASS  (risk=0.0289)
+INT8-Gather-Only         | BLOCK (risk=0.9959)     | BLOCK (risk=0.9970)     | PASS  (risk=0.0296)
+INT8-MatMul-Only         | BLOCK (risk=0.9888)     | BLOCK (risk=0.9839)     | PASS  (risk=0.0563)
+Static-QDQ-PerChannel    | PASS  (risk=0.0547)     | PASS  (risk=0.2518)     | PASS  (risk=0.1813)
+-----------------------------------------------------------------------------------------------
+SECTION 4: LONG-CONTEXT EVALUATION & CHUNKING ABLATION (66 pairs >450 tokens)
+Reconciling chunk count formula: chunks = ceil((sentences - window) / step) + 1.
+For a 19-sentence text with window=3/step=2: chunks = (19-3)/2 + 1 = 9 chunks.
+For a 44-sentence long-context text: chunks = (44-3)/2 + 1 = 22 chunks.
+--------------------------------------------------------------------------------
+Evaluating FP32-ORT on 66 Long-Context pairs:
+  [chunking=OFF (direct trunc)] Acc=50.00%, p50=699.4ms, p95=905.8ms, Peak RSS=2666.5 MB (batch cap MAX_CHUNK_BATCH=8)
+  [chunking=ON (max_entailment)] Acc=81.82%, p50=973.7ms, p95=1257.3ms, Peak RSS=2657.3 MB (batch cap MAX_CHUNK_BATCH=8)
+Evaluating Shipped-INT8 (v0.1.5) on 66 Long-Context pairs:
+  [chunking=OFF (direct trunc)] Acc=53.03%, p50=560.7ms, p95=629.5ms, Peak RSS=2596.6 MB (batch cap MAX_CHUNK_BATCH=8)
+  [chunking=ON (max_entailment)] Acc=95.45%, p50=856.2ms, p95=1033.1ms, Peak RSS=2582.0 MB (batch cap MAX_CHUNK_BATCH=8)
+--------------------------------------------------------------------------------
+SECTION 5: THRESHOLD CALIBRATION ROC/PR ANALYSIS
+Tuning Set (75 pairs) calibration -> Held-Out Validation (300 pairs)
+Shipped INT8 on Tuning Set: Optimal F1 Threshold = 0.20 (F1=0.9565)
+  Thresholds [0.70 / 0.90] on Held-Out: Acc=85.00%, Recall=74.19% (115/155), Prec=95.83%
+  Thresholds [0.50 / 0.80] on Held-Out: Acc=89.33%, Recall=83.87% (130/155), Prec=94.89%
+NOTE: Threshold recommendations require HaluEval ROC validation first.
+      See scripts/analyze_halueval.py for HaluEval benchmark results.
+      Do NOT lower threshold below 0.70 without HaluEval FPR analysis.
+--------------------------------------------------------------------------------
+SECTION 6: REAL-WORLD BENCHMARK EVALUATION (HaluEval 100 pairs)
+  FP32-ORT                : Acc=40.00%, Recall=66.00%, Precision=43.42% (TP=33, FP=43, FN=17, TN=7)
+  Shipped-INT8 (v0.1.5)   : Acc=45.00%, Recall=66.00%, Precision=46.48% (TP=33, FP=38, FN=17, TN=12)
+================================================================================
+EVALUATION COMPLETE - ALL ARTIFACTS VERIFIED DETERMINISTICALLY

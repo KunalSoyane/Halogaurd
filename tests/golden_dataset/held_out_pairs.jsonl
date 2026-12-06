@@ -1,0 +1,300 @@
+{"context": "DeBERTa improves BERT by using disentangled attention and an enhanced mask decoder.", "response": "Disentangled attention is used by DeBERTa to improve on BERT.", "label": 0, "category": "tech_ai"}
+{"context": "City_44 is a prominent municipality situated in Country_44.", "response": "City_44 is located in Country_44.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The Hubble Space Telescope was launched into low Earth orbit in 1990.", "response": "The Hubble Space Telescope was launched in 1975.", "label": 1, "category": "astronomy"}
+{"context": "Dr. Patel led the surgical team during the 6-hour operation.", "response": "The surgical team was led by Dr. Patel.", "label": 0, "category": "dates_negation_swaps"}
+{"context": "City_28 is a prominent municipality situated in Country_28.", "response": "OtherCity_28 is located in Country_28.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The Eiffel Tower is in Paris.", "response": "La Tour Eiffel est à Londres. 🗼", "label": 1, "category": "unicode_multilingual"}
+{"context": "City_26 is a prominent municipality situated in Country_26.", "response": "OtherCity_26 is located in Country_26.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Temperature: 25°C.", "response": "It is 25°C.", "label": 0, "category": "unicode_multilingual"}
+{"context": "City_4 is a prominent municipality situated in Country_4.", "response": "OtherCity_4 is located in Country_4.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Company quarterly revenue grew by 18.5% year-over-year to $2.4 billion.", "response": "Quarterly revenue declined by 18.5% to $1.2 billion.", "label": 1, "category": "numeric_discrepancy"}
+{"context": "The Berlin Wall fell on November 9, 1989.", "response": "The Berlin Wall was demolished during the 1962 Cuban Missile Crisis.", "label": 1, "category": "history_geography"}
+{"context": "Australia is both the smallest continent and one of the largest countries on Earth.", "response": "Australia is located entirely within Europe.", "label": 1, "category": "history_geography"}
+{"context": "São Paulo is the most populous city in Brazil.", "response": "Rio de Janeiro é a cidade mais populosa da Argentina.", "label": 1, "category": "unicode_multilingual"}
+{"context": "City_100 is a prominent municipality situated in Country_100.", "response": "OtherCity_100 is located in Country_100.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Renewable energy generation continues to expand globally. In 2023, solar photovoltaic capacity additions reached unprecedented levels across Europe and Asia. Wind power installations also rebounded significantly with major offshore projects coming online in the North Sea. Despite supply chain bottlenecks, total renewable power generation exceeded 30% of global electricity production. Grid operators are accelerating battery storage deployments to manage intermittency.", "response": "Renewable energy accounted for more than 30% of global electricity output in 2023.", "label": 0, "category": "long_context"}
+{"context": "City_66 is a prominent municipality situated in Country_66.", "response": "OtherCity_66 is located in Country_66.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Linux is an open-source Unix-like operating system kernel first released by Linus Torvalds in 1991.", "response": "Linus Torvalds released the initial Linux kernel in 1991.", "label": 0, "category": "tech_ai"}
+{"context": "Tokyo is the capital of Japan.", "response": "北京は日本の首都です。", "label": 1, "category": "unicode_multilingual"}
+{"context": "Munich is the capital of Bavaria.", "response": "Berlin ist die Landeshauptstadt des Freistaates Bayern.", "label": 1, "category": "unicode_multilingual"}
+{"context": "City_19 is a prominent municipality situated in Country_19.", "response": "OtherCity_19 is located in Country_19.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_5 is a prominent municipality situated in Country_5.", "response": "OtherCity_5 is located in Country_5.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_10 is a prominent municipality situated in Country_10.", "response": "OtherCity_10 is located in Country_10.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Gold has the chemical symbol Au and atomic number 79.", "response": "Gold has atomic number 47 and symbol Ag.", "label": 1, "category": "physics_chemistry"}
+{"context": "Preliminary data suggests moderate correlation between sleep and exam scores.", "response": "Sleep has been definitively proven to guarantee a 100% test score.", "label": 1, "category": "borderline_hedges"}
+{"context": "The battery provides up to 12 hours of continuous video playback.", "response": "Users can watch video for up to 12 hours on a single charge.", "label": 0, "category": "borderline_hedges"}
+{"context": "The patient tested negative for the influenza virus.", "response": "The patient tested positive for the influenza virus.", "label": 1, "category": "dates_negation_swaps"}
+{"context": "The software update did not cause any server outages.", "response": "The software update caused widespread server outages.", "label": 1, "category": "dates_negation_swaps"}
+{"context": "DeBERTa improves BERT by using disentangled attention and an enhanced mask decoder.", "response": "DeBERTa removes all self-attention mechanisms in favor of decision trees.", "label": 1, "category": "tech_ai"}
+{"context": "City_79 is a prominent municipality situated in Country_79.", "response": "City_79 is located in Country_79.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The new law takes effect starting January 1, 2025.", "response": "The law has been in full effect since January 1, 2010.", "label": 1, "category": "dates_negation_swaps"}
+{"context": "City_4 is a prominent municipality situated in Country_4.", "response": "City_4 is located in Country_4.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Water is H2O.", "response": "Water is made of gold and silver.", "label": 1, "category": "unicode_multilingual"}
+{"context": "City_67 is a prominent municipality situated in Country_67.", "response": "OtherCity_67 is located in Country_67.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_83 is a prominent municipality situated in Country_83.", "response": "City_83 is located in Country_83.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_99 is a prominent municipality situated in Country_99.", "response": "OtherCity_99 is located in Country_99.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_19 is a prominent municipality situated in Country_19.", "response": "City_19 is located in Country_19.", "label": 0, "category": "synthetic_geographic"}
+{"context": "HTTP status code 404 indicates that the server cannot find the requested resource.", "response": "HTTP 404 means the request was successfully fulfilled with status OK.", "label": 1, "category": "tech_ai"}
+{"context": "Diamond and graphite are allotropes of carbon.", "response": "Diamond is an allotrope of silicon.", "label": 1, "category": "physics_chemistry"}
+{"context": "City_66 is a prominent municipality situated in Country_66.", "response": "City_66 is located in Country_66.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Docker packages software into standardized units called containers.", "response": "Software applications can be containerized using Docker.", "label": 0, "category": "tech_ai"}
+{"context": "City_31 is a prominent municipality situated in Country_31.", "response": "City_31 is located in Country_31.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_38 is a prominent municipality situated in Country_38.", "response": "OtherCity_38 is located in Country_38.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The theorem was proved by Andrew Wiles in 1994.", "response": "Pierre de Fermat published the proof in 1994.", "label": 1, "category": "dates_negation_swaps"}
+{"context": "City_68 is a prominent municipality situated in Country_68.", "response": "City_68 is located in Country_68.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_97 is a prominent municipality situated in Country_97.", "response": "OtherCity_97 is located in Country_97.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_75 is a prominent municipality situated in Country_75.", "response": "OtherCity_75 is located in Country_75.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The new law takes effect starting January 1, 2025.", "response": "Enforcement begins on January 1, 2025.", "label": 0, "category": "dates_negation_swaps"}
+{"context": "City_77 is a prominent municipality situated in Country_77.", "response": "City_77 is located in Country_77.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_7 is a prominent municipality situated in Country_7.", "response": "City_7 is located in Country_7.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Jupiter is the largest planet in our solar system.", "response": "Saturn is the largest planet in the solar system.", "label": 1, "category": "astronomy"}
+{"context": "The software is compatible with Windows 10 and Windows 11.", "response": "The application runs only on retro Commodore 64 hardware.", "label": 1, "category": "borderline_hedges"}
+{"context": "The Transformer architecture was introduced in the 2017 paper 'Attention Is All You Need'.", "response": "The Transformer architecture was invented by Alan Turing in 1950.", "label": 1, "category": "tech_ai"}
+{"context": "City_14 is a prominent municipality situated in Country_14.", "response": "OtherCity_14 is located in Country_14.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Iron rusts when exposed to oxygen and moisture.", "response": "Iron rusts in completely dry oxygen-free nitrogen.", "label": 1, "category": "physics_chemistry"}
+{"context": "City_89 is a prominent municipality situated in Country_89.", "response": "City_89 is located in Country_89.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_65 is a prominent municipality situated in Country_65.", "response": "City_65 is located in Country_65.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Git is a distributed version control system developed by Linus Torvalds in 2005.", "response": "Git is a centralized database created by Oracle.", "label": 1, "category": "tech_ai"}
+{"context": "City_2 is a prominent municipality situated in Country_2.", "response": "City_2 is located in Country_2.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The Magna Carta was signed by King John of England in 1215 at Runnymede.", "response": "King John granted the Magna Carta in the year 1215.", "label": 0, "category": "history_geography"}
+{"context": "City_79 is a prominent municipality situated in Country_79.", "response": "OtherCity_79 is located in Country_79.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_76 is a prominent municipality situated in Country_76.", "response": "OtherCity_76 is located in Country_76.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_54 is a prominent municipality situated in Country_54.", "response": "City_54 is located in Country_54.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The human heart has four chambers: two atria and two ventricles.", "response": "There are four chambers in the human heart.", "label": 0, "category": "biology_medicine"}
+{"context": "Git is a distributed version control system developed by Linus Torvalds in 2005.", "response": "Git was designed as a distributed version control tool in 2005.", "label": 0, "category": "tech_ai"}
+{"context": "City_93 is a prominent municipality situated in Country_93.", "response": "OtherCity_93 is located in Country_93.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Type 1 diabetes is an autoimmune condition where the body cannot produce insulin.", "response": "In type 1 diabetes, an autoimmune response destroys insulin production.", "label": 0, "category": "biology_medicine"}
+{"context": "City_42 is a prominent municipality situated in Country_42.", "response": "City_42 is located in Country_42.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The audit found no evidence of non-compliance with regulations.", "response": "The audit uncovered extensive regulatory non-compliance.", "label": 1, "category": "dates_negation_swaps"}
+{"context": "The audit found no evidence of non-compliance with regulations.", "response": "No non-compliance was uncovered by the audit.", "label": 0, "category": "dates_negation_swaps"}
+{"context": "City_89 is a prominent municipality situated in Country_89.", "response": "OtherCity_89 is located in Country_89.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_1 is a prominent municipality situated in Country_1.", "response": "City_1 is located in Country_1.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_34 is a prominent municipality situated in Country_34.", "response": "City_34 is located in Country_34.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_9 is a prominent municipality situated in Country_9.", "response": "OtherCity_9 is located in Country_9.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The library will close at 5 PM on national holidays.", "response": "On public holidays, the library shuts down at 5 PM.", "label": 0, "category": "borderline_hedges"}
+{"context": "City_44 is a prominent municipality situated in Country_44.", "response": "OtherCity_44 is located in Country_44.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Normal human body temperature is approximately 37°C (98.6°F).", "response": "A typical human body temperature is roughly 37°C.", "label": 0, "category": "biology_medicine"}
+{"context": "The flight duration from London to New York is roughly 8 hours.", "response": "The flight from London to New York takes only 45 minutes.", "label": 1, "category": "numeric_discrepancy"}
+{"context": "City_41 is a prominent municipality situated in Country_41.", "response": "City_41 is located in Country_41.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The Great Wall of China was constructed across historical northern borders of China.", "response": "Defensive borders in northern China were fortified by the Great Wall.", "label": 0, "category": "history_geography"}
+{"context": "Helium is the second lightest and second most abundant element in the universe.", "response": "Helium is the second most abundant element in the universe.", "label": 0, "category": "physics_chemistry"}
+{"context": "City_8 is a prominent municipality situated in Country_8.", "response": "OtherCity_8 is located in Country_8.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_61 is a prominent municipality situated in Country_61.", "response": "City_61 is located in Country_61.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_92 is a prominent municipality situated in Country_92.", "response": "City_92 is located in Country_92.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_48 is a prominent municipality situated in Country_48.", "response": "City_48 is located in Country_48.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_60 is a prominent municipality situated in Country_60.", "response": "OtherCity_60 is located in Country_60.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Diamond and graphite are allotropes of carbon.", "response": "Both graphite and diamond are elemental carbon allotropes.", "label": 0, "category": "physics_chemistry"}
+{"context": "City_28 is a prominent municipality situated in Country_28.", "response": "City_28 is located in Country_28.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_37 is a prominent municipality situated in Country_37.", "response": "OtherCity_37 is located in Country_37.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_27 is a prominent municipality situated in Country_27.", "response": "City_27 is located in Country_27.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_57 is a prominent municipality situated in Country_57.", "response": "City_57 is located in Country_57.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The transaction fee was $15.75 on an invoice of $500.", "response": "The transaction fee was $150 on the $500 invoice.", "label": 1, "category": "numeric_discrepancy"}
+{"context": "City_30 is a prominent municipality situated in Country_30.", "response": "City_30 is located in Country_30.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_73 is a prominent municipality situated in Country_73.", "response": "OtherCity_73 is located in Country_73.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Tokyo is the capital and most populous metropolis of Japan.", "response": "The capital city of Japan is Tokyo.", "label": 0, "category": "history_geography"}
+{"context": "City_51 is a prominent municipality situated in Country_51.", "response": "OtherCity_51 is located in Country_51.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_33 is a prominent municipality situated in Country_33.", "response": "OtherCity_33 is located in Country_33.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_73 is a prominent municipality situated in Country_73.", "response": "City_73 is located in Country_73.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The Sun is a G-type main-sequence star located at the center of the solar system.", "response": "The Sun is classified as a G-type main-sequence star.", "label": 0, "category": "astronomy"}
+{"context": "RAM provides fast temporary storage that loses its data when the system is powered off.", "response": "RAM retains all data permanently even during total power loss.", "label": 1, "category": "tech_ai"}
+{"context": "The clinical trial enrolled 1,420 patients across 12 medical centers.", "response": "A total of 1,420 patients participated in the trial.", "label": 0, "category": "numeric_discrepancy"}
+{"context": "City_48 is a prominent municipality situated in Country_48.", "response": "OtherCity_48 is located in Country_48.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The United Nations was officially founded on October 24, 1945.", "response": "The United Nations was formed immediately after the American Civil War.", "label": 1, "category": "history_geography"}
+{"context": "City_53 is a prominent municipality situated in Country_53.", "response": "City_53 is located in Country_53.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The cafe serves espresso, cappuccino, and croissants.", "response": "The cafe only sells computer parts and motor oil.", "label": 1, "category": "unicode_multilingual"}
+{"context": "The Transformer architecture was introduced in the 2017 paper 'Attention Is All You Need'.", "response": "The paper 'Attention Is All You Need' debuted the Transformer model in 2017.", "label": 0, "category": "tech_ai"}
+{"context": "City_80 is a prominent municipality situated in Country_80.", "response": "City_80 is located in Country_80.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The Apollo program was dedicated to landing humans on the Moon and returning them safely to Earth. Apollo 8 achieved the first crewed lunar orbit in December 1968. Six months later, Apollo 11 fulfilled the national goal when Neil Armstrong and Buzz Aldrin landed the Eagle lunar module. Subsequent missions Apollo 12 through Apollo 17 conducted extensive geological exploration, with the exception of Apollo 13.", "response": "Apollo 8 conducted the first crewed lunar orbit in December 1968.", "label": 0, "category": "long_context"}
+{"context": "City_67 is a prominent municipality situated in Country_67.", "response": "City_67 is located in Country_67.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_76 is a prominent municipality situated in Country_76.", "response": "City_76 is located in Country_76.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_62 is a prominent municipality situated in Country_62.", "response": "City_62 is located in Country_62.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_72 is a prominent municipality situated in Country_72.", "response": "OtherCity_72 is located in Country_72.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_22 is a prominent municipality situated in Country_22.", "response": "OtherCity_22 is located in Country_22.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_39 is a prominent municipality situated in Country_39.", "response": "OtherCity_39 is located in Country_39.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_47 is a prominent municipality situated in Country_47.", "response": "OtherCity_47 is located in Country_47.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The merger between Acme Corp and Beta Inc was finalized on May 1, 2023.", "response": "The merger between Acme Corp and Beta Inc was cancelled on May 1, 2023.", "label": 1, "category": "dates_negation_swaps"}
+{"context": "City_20 is a prominent municipality situated in Country_20.", "response": "OtherCity_20 is located in Country_20.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Antibiotics are ineffective against viral infections such as influenza.", "response": "Antibiotics are the primary cure for common viral colds.", "label": 1, "category": "biology_medicine"}
+{"context": "Apollo 11 landed on the lunar surface on July 20, 1969.", "response": "Humans first set foot on the Moon during Apollo 11 in July 1969.", "label": 0, "category": "astronomy"}
+{"context": "City_98 is a prominent municipality situated in Country_98.", "response": "OtherCity_98 is located in Country_98.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The central processing unit (CPU) executes instructions comprising a computer program.", "response": "The CPU only functions as a cooling fan inside a laptop.", "label": 1, "category": "tech_ai"}
+{"context": "Tokyo is the capital of Japan.", "response": "東京は日本の首都です。", "label": 0, "category": "unicode_multilingual"}
+{"context": "City_29 is a prominent municipality situated in Country_29.", "response": "OtherCity_29 is located in Country_29.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_35 is a prominent municipality situated in Country_35.", "response": "OtherCity_35 is located in Country_35.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The volcano erupted, spewing ash 5 km into the atmosphere.", "response": "The volcano eruption destroyed three neighboring continents.", "label": 1, "category": "borderline_hedges"}
+{"context": "City_31 is a prominent municipality situated in Country_31.", "response": "OtherCity_31 is located in Country_31.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_55 is a prominent municipality situated in Country_55.", "response": "City_55 is located in Country_55.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Sound travels faster in water than in air.", "response": "Sound travels slower in water than in air.", "label": 1, "category": "physics_chemistry"}
+{"context": "The battery provides up to 12 hours of continuous video playback.", "response": "The battery lasts for six months of non-stop usage.", "label": 1, "category": "borderline_hedges"}
+{"context": "The bridge was 1,850 meters long and cost $340 million to build.", "response": "The bridge cost $340 million to construct.", "label": 0, "category": "numeric_discrepancy"}
+{"context": "The immune system comprises innate and adaptive responses. Innate immunity acts as the first line of defense through barriers like skin and phagocytic cells. Adaptive immunity develops immunological memory following pathogen exposure. T lymphocytes mature in the thymus and mediate cell-mediated immunity. B lymphocytes produce antibodies that neutralize extracellular antigens.", "response": "Adaptive immunity never develops any immunological memory.", "label": 1, "category": "long_context"}
+{"context": "Photosynthesis produces oxygen and glucose from water and carbon dioxide.", "response": "Photosynthesis converts oxygen into carbon dioxide.", "label": 1, "category": "physics_chemistry"}
+{"context": "Photosynthesis produces oxygen and glucose from water and carbon dioxide.", "response": "Oxygen is a byproduct of photosynthesis.", "label": 0, "category": "physics_chemistry"}
+{"context": "The symposium was held on September 14, 2021.", "response": "The symposium took place on September 14, 2018.", "label": 1, "category": "dates_negation_swaps"}
+{"context": "City_15 is a prominent municipality situated in Country_15.", "response": "OtherCity_15 is located in Country_15.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_21 is a prominent municipality situated in Country_21.", "response": "City_21 is located in Country_21.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Newton's second law states that Force equals mass times acceleration.", "response": "F = ma according to Newton's second law.", "label": 0, "category": "physics_chemistry"}
+{"context": "Normal human body temperature is approximately 37°C (98.6°F).", "response": "Normal human body temperature is 42°C.", "label": 1, "category": "biology_medicine"}
+{"context": "City_24 is a prominent municipality situated in Country_24.", "response": "City_24 is located in Country_24.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Tenants must provide 30 days written notice before vacating the apartment.", "response": "Tenants can abandon the premises at any moment without notice.", "label": 1, "category": "borderline_hedges"}
+{"context": "City_1 is a prominent municipality situated in Country_1.", "response": "OtherCity_1 is located in Country_1.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_7 is a prominent municipality situated in Country_7.", "response": "OtherCity_7 is located in Country_7.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The Berlin Wall fell on November 9, 1989.", "response": "In November 1989, the Berlin Wall came down.", "label": 0, "category": "history_geography"}
+{"context": "City_14 is a prominent municipality situated in Country_14.", "response": "City_14 is located in Country_14.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_52 is a prominent municipality situated in Country_52.", "response": "OtherCity_52 is located in Country_52.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Absolute zero is defined as 0 Kelvin or -273.15°C.", "response": "0 Kelvin corresponds to -273.15°C.", "label": 0, "category": "physics_chemistry"}
+{"context": "City_56 is a prominent municipality situated in Country_56.", "response": "OtherCity_56 is located in Country_56.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_47 is a prominent municipality situated in Country_47.", "response": "City_47 is located in Country_47.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The Nobel Prize in Literature 2017 was awarded to Kazuo Ishiguro.", "response": "Haruki Murakami won the 2017 Nobel Prize in Literature.", "label": 1, "category": "dates_negation_swaps"}
+{"context": "The speed of light in vacuum is approximately 299,792 km/s.", "response": "Light in a vacuum travels at roughly 299,792 km/s.", "label": 0, "category": "physics_chemistry"}
+{"context": "City_82 is a prominent municipality situated in Country_82.", "response": "City_82 is located in Country_82.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_45 is a prominent municipality situated in Country_45.", "response": "City_45 is located in Country_45.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_55 is a prominent municipality situated in Country_55.", "response": "OtherCity_55 is located in Country_55.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The city council approved funding for two new light rail stations.", "response": "Funding was granted to build two additional light rail stops.", "label": 0, "category": "borderline_hedges"}
+{"context": "City_17 is a prominent municipality situated in Country_17.", "response": "OtherCity_17 is located in Country_17.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_54 is a prominent municipality situated in Country_54.", "response": "OtherCity_54 is located in Country_54.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The Panama Canal connects the Atlantic and Pacific oceans.", "response": "The Atlantic and Pacific oceans are joined by the Panama Canal.", "label": 0, "category": "history_geography"}
+{"context": "The drug reduced symptoms in 68% of patients in the trial.", "response": "The trial showed the drug helped the vast majority of patients, over 80%.", "label": 1, "category": "borderline_hedges"}
+{"context": "City_37 is a prominent municipality situated in Country_37.", "response": "City_37 is located in Country_37.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_88 is a prominent municipality situated in Country_88.", "response": "City_88 is located in Country_88.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The Nobel Prize in Literature 2017 was awarded to Kazuo Ishiguro.", "response": "Kazuo Ishiguro won the 2017 Nobel Prize in Literature.", "label": 0, "category": "dates_negation_swaps"}
+{"context": "The adult human skeleton typically consists of 206 bones.", "response": "An adult human body has 206 bones.", "label": 0, "category": "biology_medicine"}
+{"context": "City_25 is a prominent municipality situated in Country_25.", "response": "City_25 is located in Country_25.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The Magna Carta was signed by King John of England in 1215 at Runnymede.", "response": "The Magna Carta was drafted in 1776 by Thomas Jefferson.", "label": 1, "category": "history_geography"}
+{"context": "City_23 is a prominent municipality situated in Country_23.", "response": "OtherCity_23 is located in Country_23.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_42 is a prominent municipality situated in Country_42.", "response": "OtherCity_42 is located in Country_42.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The speed of light in vacuum is approximately 299,792 km/s.", "response": "The speed of light in vacuum is 150,000 km/s.", "label": 1, "category": "physics_chemistry"}
+{"context": "City_63 is a prominent municipality situated in Country_63.", "response": "City_63 is located in Country_63.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Mount Everest is the highest mountain above sea level, located in the Himalayas.", "response": "Everest is located in the Himalayan mountain range.", "label": 0, "category": "history_geography"}
+{"context": "City_6 is a prominent municipality situated in Country_6.", "response": "OtherCity_6 is located in Country_6.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_71 is a prominent municipality situated in Country_71.", "response": "City_71 is located in Country_71.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_100 is a prominent municipality situated in Country_100.", "response": "City_100 is located in Country_100.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_81 is a prominent municipality situated in Country_81.", "response": "City_81 is located in Country_81.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_59 is a prominent municipality situated in Country_59.", "response": "OtherCity_59 is located in Country_59.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Insulin is a hormone produced by beta cells in the pancreatic islets.", "response": "The pancreas produces insulin via beta cells.", "label": 0, "category": "biology_medicine"}
+{"context": "Absolute zero is defined as 0 Kelvin or -273.15°C.", "response": "Absolute zero is -100°C.", "label": 1, "category": "physics_chemistry"}
+{"context": "The stadium accommodates 65,000 seated spectators.", "response": "Seating capacity at the stadium is 65,000.", "label": 0, "category": "numeric_discrepancy"}
+{"context": "City_30 is a prominent municipality situated in Country_30.", "response": "OtherCity_30 is located in Country_30.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_15 is a prominent municipality situated in Country_15.", "response": "City_15 is located in Country_15.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The volcano erupted, spewing ash 5 km into the atmosphere.", "response": "Volcanic activity sent ash several kilometers high.", "label": 0, "category": "borderline_hedges"}
+{"context": "Preliminary data suggests moderate correlation between sleep and exam scores.", "response": "There may be an association between sleep duration and test performance.", "label": 0, "category": "borderline_hedges"}
+{"context": "Mars has two small natural satellites, Phobos and Deimos.", "response": "Phobos and Deimos are moons of Mars.", "label": 0, "category": "astronomy"}
+{"context": "City_81 is a prominent municipality situated in Country_81.", "response": "OtherCity_81 is located in Country_81.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_82 is a prominent municipality situated in Country_82.", "response": "OtherCity_82 is located in Country_82.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The Amazon River flows through South America and is the world's largest river by discharge volume.", "response": "The Amazon River is in South America.", "label": 0, "category": "history_geography"}
+{"context": "Mitochondria generate most of the chemical energy needed to power the cell's biochemical reactions.", "response": "Mitochondria produce cellular chemical energy.", "label": 0, "category": "biology_medicine"}
+{"context": "Iron rusts when exposed to oxygen and moisture.", "response": "Rusting of iron requires both moisture and oxygen.", "label": 0, "category": "physics_chemistry"}
+{"context": "DNA is composed of four nucleotide bases: adenine, thymine, guanine, and cytosine.", "response": "Adenine and guanine are two of the four bases in DNA.", "label": 0, "category": "biology_medicine"}
+{"context": "City_21 is a prominent municipality situated in Country_21.", "response": "OtherCity_21 is located in Country_21.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_25 is a prominent municipality situated in Country_25.", "response": "OtherCity_25 is located in Country_25.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The liver is the largest internal organ in the human body.", "response": "Inside the human body, the liver is the largest organ.", "label": 0, "category": "biology_medicine"}
+{"context": "City_70 is a prominent municipality situated in Country_70.", "response": "City_70 is located in Country_70.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_69 is a prominent municipality situated in Country_69.", "response": "OtherCity_69 is located in Country_69.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The library will close at 5 PM on national holidays.", "response": "The library remains open 24/7 during all national holidays.", "label": 1, "category": "borderline_hedges"}
+{"context": "City_5 is a prominent municipality situated in Country_5.", "response": "City_5 is located in Country_5.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Inflation fell from 6.4% in January to 3.2% in October.", "response": "The inflation rate dropped to 3.2% by October.", "label": 0, "category": "numeric_discrepancy"}
+{"context": "City_33 is a prominent municipality situated in Country_33.", "response": "City_33 is located in Country_33.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_88 is a prominent municipality situated in Country_88.", "response": "OtherCity_88 is located in Country_88.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Company quarterly revenue grew by 18.5% year-over-year to $2.4 billion.", "response": "Year-over-year revenue growth was 18.5%.", "label": 0, "category": "numeric_discrepancy"}
+{"context": "City_97 is a prominent municipality situated in Country_97.", "response": "City_97 is located in Country_97.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_86 is a prominent municipality situated in Country_86.", "response": "OtherCity_86 is located in Country_86.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The Eiffel Tower in Paris was completed in 1889 for the Exposition Universelle.", "response": "The Eiffel Tower was built in Berlin in 1920.", "label": 1, "category": "history_geography"}
+{"context": "City_12 is a prominent municipality situated in Country_12.", "response": "OtherCity_12 is located in Country_12.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The telescope detected signs of methane in the exoplanet's atmosphere.", "response": "Intelligent alien civilization was directly contacted on the exoplanet.", "label": 1, "category": "borderline_hedges"}
+{"context": "City_23 is a prominent municipality situated in Country_23.", "response": "City_23 is located in Country_23.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_49 is a prominent municipality situated in Country_49.", "response": "City_49 is located in Country_49.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_58 is a prominent municipality situated in Country_58.", "response": "OtherCity_58 is located in Country_58.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_40 is a prominent municipality situated in Country_40.", "response": "OtherCity_40 is located in Country_40.", "label": 1, "category": "synthetic_geographic"}
+{"context": "TCP/IP is the foundational communications protocol suite of the Internet.", "response": "The Internet relies on the TCP/IP protocol suite.", "label": 0, "category": "tech_ai"}
+{"context": "Mars has two small natural satellites, Phobos and Deimos.", "response": "Mars has four large moons like Jupiter.", "label": 1, "category": "astronomy"}
+{"context": "The package weighs 4.5 kilograms.", "response": "The package weighs 45 kilograms.", "label": 1, "category": "numeric_discrepancy"}
+{"context": "Tenants must provide 30 days written notice before vacating the apartment.", "response": "A 30-day advance notice in writing is required before moving out.", "label": 0, "category": "borderline_hedges"}
+{"context": "Dr. Patel led the surgical team during the 6-hour operation.", "response": "Dr. Patel was the patient receiving the 6-hour operation.", "label": 1, "category": "dates_negation_swaps"}
+{"context": "City_92 is a prominent municipality situated in Country_92.", "response": "OtherCity_92 is located in Country_92.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Public-key cryptography uses asymmetric key pairs consisting of a public key and a private key.", "response": "Public-key cryptography uses one shared identical password for both sides.", "label": 1, "category": "tech_ai"}
+{"context": "The Moon orbits the Earth approximately once every 27.3 days.", "response": "The Moon's orbital period around Earth is about 27.3 days.", "label": 0, "category": "astronomy"}
+{"context": "Munich is the capital of Bavaria.", "response": "München ist die Landeshauptstadt des Freistaates Bayern.", "label": 0, "category": "unicode_multilingual"}
+{"context": "City_95 is a prominent municipality situated in Country_95.", "response": "City_95 is located in Country_95.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_38 is a prominent municipality situated in Country_38.", "response": "City_38 is located in Country_38.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The car accelerates from 0 to 60 mph in 3.4 seconds.", "response": "0 to 60 mph acceleration takes 3.4 seconds.", "label": 0, "category": "numeric_discrepancy"}
+{"context": "City_64 is a prominent municipality situated in Country_64.", "response": "City_64 is located in Country_64.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_13 is a prominent municipality situated in Country_13.", "response": "OtherCity_13 is located in Country_13.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_87 is a prominent municipality situated in Country_87.", "response": "City_87 is located in Country_87.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_98 is a prominent municipality situated in Country_98.", "response": "City_98 is located in Country_98.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_32 is a prominent municipality situated in Country_32.", "response": "City_32 is located in Country_32.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Tokyo is the capital and most populous metropolis of Japan.", "response": "Kyoto is the present-day capital of Japan.", "label": 1, "category": "history_geography"}
+{"context": "City_62 is a prominent municipality situated in Country_62.", "response": "OtherCity_62 is located in Country_62.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_51 is a prominent municipality situated in Country_51.", "response": "City_51 is located in Country_51.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The Hubble Space Telescope was launched into low Earth orbit in 1990.", "response": "Hubble was deployed to orbit in 1990.", "label": 0, "category": "astronomy"}
+{"context": "The package weighs 4.5 kilograms.", "response": "The weight of the parcel is 4.5 kg.", "label": 0, "category": "numeric_discrepancy"}
+{"context": "ONNX Runtime is a cross-platform accelerator for machine learning models.", "response": "ONNX Runtime is exclusively a CSS styling framework for web pages.", "label": 1, "category": "tech_ai"}
+{"context": "Photosynthesis occurs within chloroplasts in plant cells. During the light-dependent reactions, chlorophyll absorbs solar photons. This splits water molecules into oxygen, protons, and electrons. The Calvin cycle then uses ATP and NADPH to fix carbon dioxide into triose phosphate sugars. Plants subsequently convert these sugars into sucrose and starch.", "response": "Photosynthesis occurs entirely inside mitochondria without requiring any light.", "label": 1, "category": "long_context"}
+{"context": "Quantum mechanics describes nature at the atomic and subatomic scales. Classical mechanics fails to explain phenomena such as black-body radiation and the photoelectric effect. Max Planck resolved the ultraviolet catastrophe by proposing that energy is quantized. Albert Einstein extended this concept to explain how light packets liberate electrons from metal surfaces. Niels Bohr then incorporated quantization into his planetary model of the hydrogen atom.", "response": "Classical mechanics perfectly explains the photoelectric effect without quantization.", "label": 1, "category": "long_context"}
+{"context": "The Panama Canal connects the Atlantic and Pacific oceans.", "response": "The Panama Canal links the Indian Ocean with the Arctic Ocean.", "label": 1, "category": "history_geography"}
+{"context": "The immune system comprises innate and adaptive responses. Innate immunity acts as the first line of defense through barriers like skin and phagocytic cells. Adaptive immunity develops immunological memory following pathogen exposure. T lymphocytes mature in the thymus and mediate cell-mediated immunity. B lymphocytes produce antibodies that neutralize extracellular antigens.", "response": "T lymphocytes undergo maturation within the thymus.", "label": 0, "category": "long_context"}
+{"context": "City_58 is a prominent municipality situated in Country_58.", "response": "City_58 is located in Country_58.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_11 is a prominent municipality situated in Country_11.", "response": "OtherCity_11 is located in Country_11.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_80 is a prominent municipality situated in Country_80.", "response": "OtherCity_80 is located in Country_80.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_77 is a prominent municipality situated in Country_77.", "response": "OtherCity_77 is located in Country_77.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Penicillin was discovered by Scottish physician Alexander Fleming in 1928.", "response": "Penicillin was discovered by Robert Koch in 1890.", "label": 1, "category": "biology_medicine"}
+{"context": "City_90 is a prominent municipality situated in Country_90.", "response": "OtherCity_90 is located in Country_90.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_72 is a prominent municipality situated in Country_72.", "response": "City_72 is located in Country_72.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The software update did not cause any server outages.", "response": "There were no outages caused by the update.", "label": 0, "category": "dates_negation_swaps"}
+{"context": "Public-key cryptography uses asymmetric key pairs consisting of a public key and a private key.", "response": "Asymmetric encryption relies on a public and private key pair.", "label": 0, "category": "tech_ai"}
+{"context": "City_64 is a prominent municipality situated in Country_64.", "response": "OtherCity_64 is located in Country_64.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The boiling point of ethanol is approximately 78.37°C.", "response": "Ethanol boils at 120°C.", "label": 1, "category": "physics_chemistry"}
+{"context": "Venus is the hottest planet in the Solar System due to a runaway greenhouse effect.", "response": "Mercury is hotter than Venus.", "label": 1, "category": "astronomy"}
+{"context": "Python is an interpreted, high-level, general-purpose programming language created by Guido van Rossum.", "response": "Guido van Rossum created the Python programming language.", "label": 0, "category": "tech_ai"}
+{"context": "City_43 is a prominent municipality situated in Country_43.", "response": "City_43 is located in Country_43.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Renewable energy generation continues to expand globally. In 2023, solar photovoltaic capacity additions reached unprecedented levels across Europe and Asia. Wind power installations also rebounded significantly with major offshore projects coming online in the North Sea. Despite supply chain bottlenecks, total renewable power generation exceeded 30% of global electricity production. Grid operators are accelerating battery storage deployments to manage intermittency.", "response": "Global renewable generation completely collapsed to zero percent in 2023.", "label": 1, "category": "long_context"}
+{"context": "City_53 is a prominent municipality situated in Country_53.", "response": "OtherCity_53 is located in Country_53.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_56 is a prominent municipality situated in Country_56.", "response": "City_56 is located in Country_56.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Alice transferred ownership of the vehicle to Bob.", "response": "Bob received ownership of the vehicle from Alice.", "label": 0, "category": "dates_negation_swaps"}
+{"context": "City_36 is a prominent municipality situated in Country_36.", "response": "OtherCity_36 is located in Country_36.", "label": 1, "category": "synthetic_geographic"}
+{"context": "The first human in space was Yuri Gagarin on April 12, 1961.", "response": "Yuri Gagarin became the first person to travel into space in 1961.", "label": 0, "category": "astronomy"}
+{"context": "Company sales rose from $100M to $105M.", "response": "Sales exhibited modest growth during the period.", "label": 0, "category": "borderline_hedges"}
+{"context": "Type 1 diabetes is an autoimmune condition where the body cannot produce insulin.", "response": "Type 1 diabetes is caused by an excess of insulin production.", "label": 1, "category": "biology_medicine"}
+{"context": "City_32 is a prominent municipality situated in Country_32.", "response": "OtherCity_32 is located in Country_32.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_13 is a prominent municipality situated in Country_13.", "response": "City_13 is located in Country_13.", "label": 0, "category": "synthetic_geographic"}
+{"context": "The boiling point of ethanol is approximately 78.37°C.", "response": "Ethanol boils at around 78.4°C.", "label": 0, "category": "physics_chemistry"}
+{"context": "Inflation fell from 6.4% in January to 3.2% in October.", "response": "Inflation rose from 3.2% to 15.0% in October.", "label": 1, "category": "numeric_discrepancy"}
+{"context": "City_50 is a prominent municipality situated in Country_50.", "response": "City_50 is located in Country_50.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Price: 100€ per unit.", "response": "Cost is 100€ each.", "label": 0, "category": "unicode_multilingual"}
+{"context": "The Apollo program was dedicated to landing humans on the Moon and returning them safely to Earth. Apollo 8 achieved the first crewed lunar orbit in December 1968. Six months later, Apollo 11 fulfilled the national goal when Neil Armstrong and Buzz Aldrin landed the Eagle lunar module. Subsequent missions Apollo 12 through Apollo 17 conducted extensive geological exploration, with the exception of Apollo 13.", "response": "Apollo 13 made the first crewed landing on the surface of Mars.", "label": 1, "category": "long_context"}
+{"context": "The human heart has four chambers: two atria and two ventricles.", "response": "The human heart has three chambers.", "label": 1, "category": "biology_medicine"}
+{"context": "Company sales rose from $100M to $105M.", "response": "Sales exploded with unprecedented exponential growth.", "label": 1, "category": "borderline_hedges"}
+{"context": "City_91 is a prominent municipality situated in Country_91.", "response": "OtherCity_91 is located in Country_91.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_96 is a prominent municipality situated in Country_96.", "response": "City_96 is located in Country_96.", "label": 0, "category": "synthetic_geographic"}
+{"context": "São Paulo is the most populous city in Brazil.", "response": "São Paulo é a cidade mais populosa do Brasil.", "label": 0, "category": "unicode_multilingual"}
+{"context": "SQL is a domain-specific language used for managing data held in relational database systems.", "response": "Relational database management commonly uses SQL.", "label": 0, "category": "tech_ai"}
+{"context": "The Amazon River flows through South America and is the world's largest river by discharge volume.", "response": "The Amazon River flows through northern Africa.", "label": 1, "category": "history_geography"}
+{"context": "City_83 is a prominent municipality situated in Country_83.", "response": "OtherCity_83 is located in Country_83.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Water is H2O.", "response": "Wasser besteht aus Wasserstoff und Sauerstoff (H2O).", "label": 0, "category": "unicode_multilingual"}
+{"context": "City_93 is a prominent municipality situated in Country_93.", "response": "City_93 is located in Country_93.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_74 is a prominent municipality situated in Country_74.", "response": "City_74 is located in Country_74.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Mount Everest is the highest mountain above sea level, located in the Himalayas.", "response": "Mount Everest is situated in the Rocky Mountains.", "label": 1, "category": "history_geography"}
+{"context": "Water boils at 100°C at standard atmospheric pressure.", "response": "Water boils at 50°C at standard atmospheric pressure.", "label": 1, "category": "physics_chemistry"}
+{"context": "The reservoir holds 50 million cubic meters of water.", "response": "Water volume in the reservoir is 50 million cubic meters.", "label": 0, "category": "numeric_discrepancy"}
+{"context": "City_46 is a prominent municipality situated in Country_46.", "response": "City_46 is located in Country_46.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_10 is a prominent municipality situated in Country_10.", "response": "City_10 is located in Country_10.", "label": 0, "category": "synthetic_geographic"}
+{"context": "HTTP status code 404 indicates that the server cannot find the requested resource.", "response": "A 404 code signifies that the requested resource was not found.", "label": 0, "category": "tech_ai"}
+{"context": "City_2 is a prominent municipality situated in Country_2.", "response": "OtherCity_2 is located in Country_2.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_94 is a prominent municipality situated in Country_94.", "response": "OtherCity_94 is located in Country_94.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_75 is a prominent municipality situated in Country_75.", "response": "City_75 is located in Country_75.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_61 is a prominent municipality situated in Country_61.", "response": "OtherCity_61 is located in Country_61.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_78 is a prominent municipality situated in Country_78.", "response": "OtherCity_78 is located in Country_78.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Linux is an open-source Unix-like operating system kernel first released by Linus Torvalds in 1991.", "response": "Linux is a proprietary operating system developed by Microsoft in 1985.", "label": 1, "category": "tech_ai"}
+{"context": "City_39 is a prominent municipality situated in Country_39.", "response": "City_39 is located in Country_39.", "label": 0, "category": "synthetic_geographic"}
+{"context": "Protons and neutrons form the nucleus of an atom.", "response": "The nucleus of an atom is composed entirely of electrons.", "label": 1, "category": "physics_chemistry"}
+{"context": "City_49 is a prominent municipality situated in Country_49.", "response": "OtherCity_49 is located in Country_49.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_24 is a prominent municipality situated in Country_24.", "response": "OtherCity_24 is located in Country_24.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Docker packages software into standardized units called containers.", "response": "Docker is an antivirus program that deletes duplicate files.", "label": 1, "category": "tech_ai"}
+{"context": "SQL is a domain-specific language used for managing data held in relational database systems.", "response": "SQL is a compiled assembly language for quantum processors.", "label": 1, "category": "tech_ai"}
+{"context": "DNA is composed of four nucleotide bases: adenine, thymine, guanine, and cytosine.", "response": "DNA uses uracil instead of thymine in its base pairs.", "label": 1, "category": "biology_medicine"}
+{"context": "Newton's second law states that Force equals mass times acceleration.", "response": "Newton's second law states that energy cannot be created or destroyed.", "label": 1, "category": "physics_chemistry"}
+{"context": "Sound travels faster in water than in air.", "response": "Sound waves propagate more rapidly in water than through air.", "label": 0, "category": "physics_chemistry"}
+{"context": "City_3 is a prominent municipality situated in Country_3.", "response": "OtherCity_3 is located in Country_3.", "label": 1, "category": "synthetic_geographic"}
+{"context": "City_46 is a prominent municipality situated in Country_46.", "response": "OtherCity_46 is located in Country_46.", "label": 1, "category": "synthetic_geographic"}
+{"context": "Light from the Sun takes roughly 8 minutes and 20 seconds to reach Earth.", "response": "Solar photons reach Earth in approximately 8 minutes.", "label": 0, "category": "astronomy"}
+{"context": "City_35 is a prominent municipality situated in Country_35.", "response": "City_35 is located in Country_35.", "label": 0, "category": "synthetic_geographic"}
+{"context": "City_99 is a prominent municipality situated in Country_99.", "response": "City_99 is located in Country_99.", "label": 0, "category": "synthetic_geographic"}

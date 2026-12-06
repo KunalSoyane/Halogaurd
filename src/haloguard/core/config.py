@@ -23,6 +23,9 @@ class Config(BaseModel):
     timeout_s: float = Field(default=5.0, gt=0, description="Inference timeout in seconds")
     strict_mode: bool = Field(default=False, description="Fail closed instead of returning UNKNOWN")
     max_input_chars: int = Field(default=100_000, gt=0, description="Input size cap in characters")
+    strict_context: bool = Field(
+        default=False, description="Raise ConfigError on empty context instead of falling back"
+    )
 
     @model_validator(mode="after")
     def _check_thresholds(self) -> Config:

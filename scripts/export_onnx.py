@@ -28,7 +28,10 @@ def default_out_dir() -> Path:
 
 
 def default_calibration_data() -> Path:
-    return Path(__file__).parent.parent / "tests" / "golden_dataset" / "calibration_pairs.jsonl"
+    calib = Path(__file__).parent.parent / "tests" / "golden_dataset" / "calibration_pairs.jsonl"
+    if calib.exists():
+        return calib
+    return Path(__file__).parent.parent / "tests" / "golden_dataset" / "labeled_pairs.jsonl"
 
 
 def sha256_of(path: Path) -> str:
@@ -42,6 +45,17 @@ def sha256_of(path: Path) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", default=str(default_out_dir()), help="output directory")
+    parser.add_argument(
+        "--fp32", action="store_true", help="export FP32 ONNX model only (skip quantization)"
+    )
+    parser.add_argument(
+        "--gather-int8",
+        action="store_true",
+        help=(
+            "export Gather/embedding-only INT8 (quantize only Gather op nodes; "
+            "all other ops remain FP32). Writes model_quantized.onnx + manifest.json."
+        ),
+    )
     parser.add_argument(
         "--calibration-data",
         default=str(default_calibration_data()),
@@ -69,6 +83,39 @@ def main() -> None:
         if len(candidates) != 1:
             raise SystemExit(f"unexpected export layout in {out}: {candidates}")
         candidates[0].rename(fp32)
+
+    if args.fp32:
+        import shutil
+
+        shutil.copyfile(fp32, out / "model_quantized.onnx")
+        manifest = {name: sha256_of(out / name) for name in ARTIFACTS}
+        (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+        print(f"done. FP32 artifacts in {out}")
+        return
+
+    if args.gather_int8:
+        # Gather/embedding-only INT8 quantization.
+        # Only Gather nodes (embedding lookups) are quantized to QUInt8;
+        # all other operators (MatMul, attention projections, etc.) remain FP32.
+        # This avoids the accuracy loss of full dynamic INT8 while still reducing
+        # the model's size for the embedding-heavy portions (~260 MB vs 542 MB FP32).
+        # Deterministic: quantize_dynamic is deterministic given the same FP32 input.
+        from onnxruntime.quantization import QuantType, quantize_dynamic
+
+        quantize_dynamic(
+            str(fp32),
+            str(out / "model_quantized.onnx"),
+            weight_type=QuantType.QUInt8,
+            op_types_to_quantize=["Gather"],
+        )
+        manifest = {name: sha256_of(out / name) for name in ARTIFACTS}
+        (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+        sha = sha256_of(out / "model_quantized.onnx")
+        size_mb = (out / "model_quantized.onnx").stat().st_size / 1e6
+        print(f"Gather-INT8 artifact: {size_mb:.1f} MB, sha256={sha}")
+        print(json.dumps(manifest, indent=2))
+        print(f"done. Gather-INT8 artifacts in {out}")
+        return
 
     prepped = out / "model_prepped.onnx"
     quant_pre_process(str(fp32), str(prepped), skip_symbolic_shape_infer=True, auto_merge=True)
@@ -104,6 +151,8 @@ def main() -> None:
         Reader(),
         activation_type=QuantType.QUInt8,
         weight_type=QuantType.QUInt8,
+        per_channel=True,
+        nodes_to_exclude=["/classifier/Gemm"],
     )
     prepped.unlink()
 

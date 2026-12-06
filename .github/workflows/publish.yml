@@ -71,7 +71,7 @@ jobs:
           from pathlib import Path
           text = Path("CHANGELOG.md").read_text(encoding="utf-8")
           version = "${{ github.ref_name }}".lstrip("v")
-          pattern = rf"## \[{re.escape(version)}\]\n(.*?)(?=\n## \[|\Z)"
+          pattern = rf"## \[{re.escape(version)}\].*?\n(.*?)(?=\n## \[|\Z)"
           match = re.search(pattern, text, flags=re.DOTALL)
           body = match.group(1).strip() if match else "See CHANGELOG.md"
           Path("release_notes.md").write_text(body + "\n", encoding="utf-8")

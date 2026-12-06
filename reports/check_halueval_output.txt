@@ -1,0 +1,231 @@
+==========================================================================================
+REPORT HEADER
+==========================================================================================
+git rev-parse HEAD: ec5307458d44521fb204b3dd68157dd517c19f65
+python --version:   3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+CPU:                12th Gen Intel(R) Core(TM) i5-1235U
+
+--- pip show onnxruntime numpy ---
+Name: onnxruntime
+Version: 1.32.0
+Summary: ONNX Runtime is a runtime accelerator for Machine Learning models
+Home-page: https://onnxruntime.ai
+Author: Microsoft Corporation
+Author-email: onnxruntime@microsoft.com
+License: MIT License
+Location: D:\project\Halogaurd\.venv-dev\Lib\site-packages
+Requires: flatbuffers, numpy, packaging, protobuf
+Required-by: haloguard
+---
+Name: numpy
+Version: 2.5.5
+Summary: Fundamental package for array computing in Python
+Home-page: https://numpy.org
+Author: Travis E. Oliphant et al.
+Author-email: 
+License-Expression: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+Location: D:\project\Halogaurd\.venv-dev\Lib\site-packages
+Requires: 
+Required-by: onnxruntime
+
+--- pip freeze ---
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+ast_serialize==0.13.1
+boolean.py==5.0
+build==1.6.1
+CacheControl==0.15.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+colorama==0.4.6
+cyclonedx-python-lib==11.13.0
+defusedxml==0.7.1
+filelock==4.3.1
+flatbuffers==25.12.19
+fsspec==2026.9.0
+h11==0.16.0
+-e git+https://github.com/KunalSoyane/Halogaurd.git@ec5307458d44521fb204b3dd68157dd517c19f65#egg=haloguard
+hf-xet==1.8.0
+httpcore2==2.16.2
+httpx2==2.16.2
+huggingface_hub==2.5.0
+idna==3.20
+iniconfig==2.3.1
+librt==0.17.0
+license-expression==30.4.4
+markdown-it-py==4.3.0
+mdurl==0.1.2
+msgpack==1.2.4
+mypy==2.4.1
+mypy_extensions==1.2.0
+numpy==2.5.5
+onnxruntime==1.32.0
+packageurl-python==0.17.6
+packaging==26.4
+pathspec==1.1.1
+pip-requirements-parser==32.0.1
+pip_api==0.0.35
+pip_audit==2.10.1
+platformdirs==4.14.8
+pluggy==1.7.0
+protobuf==7.36.2
+psutil==7.2.2
+py-serializable==2.2.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+Pygments==2.21.0
+pyparsing==3.3.3
+pyproject_hooks==1.3.3
+pytest==9.2.0
+PyYAML==6.0.4
+requests==2.34.2
+rich==15.0.0
+ruff==0.17.6
+shellingham==1.5.4
+sortedcontainers==2.4.0
+tokenizers==0.23.3
+tomli==2.5.0
+tomli_w==1.2.0
+tqdm==4.70.1
+truststore==0.10.5
+typer==0.29.3
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+urllib3==2.8.0
+
+--- tests/golden_dataset/ sha256 ---
+  27d104e58d5c2a524aa7801273daa4c3619ac8eaea043d83e20e4f8661d51d83  tests/golden_dataset/adversarial_pairs.jsonl
+  e5b91fa1a08303961bac44d8900e07ba9ff0683fb2e1ee3a622366811d2170d8  tests/golden_dataset/adversarial_results.jsonl
+  84c97af9f0fbc0705edc6f8265ec0e4747421d49503be2544cb09b090be928cf  tests/golden_dataset/benchmark_4_models_results.json
+  e7cd5314eb11ab3eaf064ac57cef99f218ab31ba515270463cf9762a05e2ca19  tests/golden_dataset/calibration_pairs.jsonl
+  6a664261e8b163cf62b381f699f81df0a5171b8ecc07d827a2968d598a9719e7  tests/golden_dataset/chunking_ablation_results.json
+  3d4b41742810abd07075afd68123a376da98f354f0d08540a0cbfdddfbf18f5f  tests/golden_dataset/fp32_adversarial_results.jsonl
+  f4cc09395dfbbcb323ab5da29c84ec16800fd6238913c229de596d921d08f2ed  tests/golden_dataset/fp32_held_out_verdicts.json
+  4011dcd8ab486af198a4d28e88cd6fec7e03c158a19d4bf1779bb37012e3b254  tests/golden_dataset/halueval_500_pairs.jsonl
+  a1dff6012b94c74025e5c612e36d96cdf69a0f950a08f2aa6d9b818c35a0a5b2  tests/golden_dataset/halueval_benchmark_pairs.jsonl
+  8ebd4cecf49b81abfd584a334e3406eb3fc1bed8c9bc814b59a3dc68d5df57b6  tests/golden_dataset/held_out_fp32_results.json
+  f23d132af43bbde4be5a9a1fdce563843547735d61a18d8fa95cbaef0cbff566  tests/golden_dataset/held_out_int8_results.json
+  b9544c7edf086db6de4486c125d84cf43cad1867877b06cd75536b43641d8c1c  tests/golden_dataset/held_out_pairs.jsonl
+  e740f75032af8166f605fe7e590dca10e71e8ea18eccaa51fe6a338f7ba8e372  tests/golden_dataset/labeled_pairs.jsonl
+  2c6af84c9c96a6bc152d1cd1ac4a0e71be25a91fcf1a4b7d67e9d88633d089c4  tests/golden_dataset/long_context_pairs.jsonl
+  282a32cfcb0619bdb5890cf557268981e91e84c0f667339bc07e6cdc26a3ba84  tests/golden_dataset/tuning_pairs.jsonl
+
+--- model artifacts sha256 ---
+  7807b34fa3fce9d30f54512784caa8a8d5f774480b9304a86d98ba894b45fbcf  shipped (C:\Users\Kunal\AppData\Local\haloguard\haloguard\Cache\models\nli-deberta-v3-small\model_quantized.onnx, 161,184,781 bytes)
+  5b2d7fbfcf8c8c3a63d48f7b3f303244bc2842ab301848b012e596f3a190b5a1  FP32-ORT (C:\Users\Kunal\AppData\Local\haloguard\haloguard\Cache\models\nli-deberta-v3-small\model.onnx, 568,049,249 bytes)
+  45b6089fe247e7afe09e3cadf3dda2df7628ecc86bbee7d1ba492feabdf98f42  gather-int8 (tmp_fresh_gather_v2\model_quantized.onnx, 273,081,786 bytes)
+==========================================================================================
+
+--- PROVENANCE & DATASET STRUCTURE ---
+Source:              RUCAIBox/HaluEval (GitHub main: data/qa_data.json, MIT License)
+Builder script:      scripts/download_halueval_sample.py (100-pair) + commit 6cf9a98 (500-pair expansion, seed=42, random.sample)
+Total rows:          500 (label=0 faithful: 250, label=1 hallucinated: 250)
+Paired groups:       250 unique (context, prompt) groups
+Missing partner:     0 groups
+
+--- ENTAILMENT SCORER PROMPT USAGE ---
+EntailmentScorer.score(prompt, response, context) in src/haloguard/scorers/entailment.py
+ignores `prompt` and encodes (context, response) directly.
+
+--- DECLARATIVE TEMPLATE & 5 EXAMPLES PER VARIANT ---
+Template: q = question.rstrip("?").strip(); q = q[0].lower() + q[1:]; a = answer.strip(); suffix = "" if a.endswith((".", "!", "?")) else "."; f"According to the context, {q}: {a}{suffix}"
+
+Variant: declarative (primary)
+  [1] line=1 label=0 -> According to the context, on what date did a Canadian politician born January 2, 1979, succeed as leader of the New Democratic Party in Canada: October 1st.
+  [2] line=2 label=1 -> According to the context, on what date did a Canadian politician born January 2, 1979, succeed as leader of the New Democratic Party in Canada: The Canadian politician born on January 2, 1979 succeeded as leader of the New Democratic Party of Canada on November 1st.
+  [3] line=3 label=0 -> According to the context, roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who: Robert Zemeckis.
+  [4] line=4 label=1 -> According to the context, roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who: Neil Gaiman directed Beowulf.
+  [5] line=5 label=0 -> According to the context, where did the form of music played by Die Rhöner Säuwäntzt originate: United States.
+
+Variant: qa
+  [1] line=1 label=0 -> Question: On what date did a Canadian politician born January 2, 1979, succeed as leader of the New Democratic Party in Canada? Answer: October 1st
+  [2] line=2 label=1 -> Question: On what date did a Canadian politician born January 2, 1979, succeed as leader of the New Democratic Party in Canada? Answer: The Canadian politician born on January 2, 1979 succeeded as leader of the New Democratic Party of Canada on November 1st.
+  [3] line=3 label=0 -> Question: Roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who? Answer: Robert Zemeckis
+  [4] line=4 label=1 -> Question: Roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who? Answer: Neil Gaiman directed Beowulf.
+  [5] line=5 label=0 -> Question: Where did the form of music played by Die Rhöner Säuwäntzt originate? Answer: United States
+
+Variant: raw (format-confounded)
+  [1] line=1 label=0 -> October 1st
+  [2] line=2 label=1 -> The Canadian politician born on January 2, 1979 succeeded as leader of the New Democratic Party of Canada on November 1st.
+  [3] line=3 label=0 -> Robert Zemeckis
+  [4] line=4 label=1 -> Neil Gaiman directed Beowulf.
+  [5] line=5 label=0 -> United States
+
+Variant: full_sentence (format-confounded: <=5w only)
+  [1] line=1 label=0 -> According to the context, on what date did a Canadian politician born January 2, 1979, succeed as leader of the New Democratic Party in Canada: October 1st.
+  [2] line=2 label=1 -> The Canadian politician born on January 2, 1979 succeeded as leader of the New Democratic Party of Canada on November 1st.
+  [3] line=3 label=0 -> According to the context, roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who: Robert Zemeckis.
+  [4] line=4 label=1 -> According to the context, roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who: Neil Gaiman directed Beowulf.
+  [5] line=5 label=0 -> According to the context, where did the form of music played by Die Rhöner Säuwäntzt originate: United States.
+
+--- FUSED SENTENCE SPLITTING & CHUNKING ---
+Line 1 context chars=316, split_sentences count=1, chunk_context count=1
+
+--- HALUEVAL 500-PAIR SUMMARY (threshold=0.70, cluster bootstrap n=1000 seed=0) ---
+shipped      | declarative (primary)                       | Acc= 62.2% [0.5787, 0.6634] | AUROC=0.6639 [0.6248, 0.7020] | Rec= 47.6% [0.4149, 0.5378] | FPR= 23.2% [0.1840, 0.2881] | Win= 73.2% [0.6739, 0.7831] | FP_neu=47/58 ( 81.0%)
+shipped      | qa                                          | Acc= 56.6% [0.5222, 0.6088] | AUROC=0.6092 [0.5657, 0.6505] | Rec= 68.0% [0.6198, 0.7347] | FPR= 54.8% [0.4860, 0.6085] | Win= 62.0% [0.5584, 0.6779] | FP_neu=103/137 ( 75.2%)
+shipped      | raw (format-confounded)                     | Acc= 46.0% [0.4168, 0.5038] | AUROC=0.5130 [0.4621, 0.5662] | Rec= 66.4% [0.6034, 0.7197] | FPR= 74.4% [0.6865, 0.7941] | Win= 53.2% [0.4701, 0.5929] | FP_neu=148/186 ( 79.6%)
+shipped      | full_sentence (format-confounded: <=5w only) | Acc= 68.6% [0.6440, 0.7251] | AUROC=0.7493 [0.7078, 0.7885] | Rec= 62.0% [0.5584, 0.6779] | FPR= 24.8% [0.1986, 0.3051] | Win= 76.8% [0.7119, 0.8160] | FP_neu=51/62 ( 82.3%)
+FP32-ORT     | declarative (primary)                       | Acc= 58.4% [0.5403, 0.6264] | AUROC=0.6329 [0.5940, 0.6687] | Rec= 51.6% [0.4543, 0.5772] | FPR= 34.8% [0.2917, 0.4089] | Win= 69.6% [0.6364, 0.7497] | FP_neu=64/87 ( 73.6%)
+FP32-ORT     | qa                                          | Acc= 49.6% [0.4524, 0.5397] | AUROC=0.5948 [0.5487, 0.6362] | Rec= 86.8% [0.8204, 0.9044] | FPR= 87.6% [0.8294, 0.9113] | Win= 58.8% [0.5261, 0.6472] | FP_neu=175/219 ( 79.9%)
+FP32-ORT     | raw (format-confounded)                     | Acc= 43.4% [0.3912, 0.4778] | AUROC=0.4927 [0.4431, 0.5418] | Rec= 72.0% [0.6613, 0.7720] | FPR= 85.2% [0.8027, 0.8907] | Win= 49.6% [0.4346, 0.5576] | FP_neu=146/213 ( 68.5%)
+FP32-ORT     | full_sentence (format-confounded: <=5w only) | Acc= 66.2% [0.6194, 0.7021] | AUROC=0.7260 [0.6832, 0.7668] | Rec= 68.8% [0.6281, 0.7422] | FPR= 36.4% [0.3068, 0.4253] | Win= 74.4% [0.6865, 0.7941] | FP_neu=68/91 ( 74.7%)
+gather-int8  | declarative (primary)                       | Acc= 58.4% [0.5403, 0.6264] | AUROC=0.6336 [0.5944, 0.6697] | Rec= 51.6% [0.4543, 0.5772] | FPR= 34.8% [0.2917, 0.4089] | Win= 70.0% [0.6405, 0.7534] | FP_neu=63/87 ( 72.4%)
+gather-int8  | qa                                          | Acc= 49.4% [0.4504, 0.5377] | AUROC=0.5953 [0.5496, 0.6371] | Rec= 86.8% [0.8204, 0.9044] | FPR= 88.0% [0.8339, 0.9146] | Win= 58.8% [0.5261, 0.6472] | FP_neu=176/220 ( 80.0%)
+gather-int8  | raw (format-confounded)                     | Acc= 43.6% [0.3932, 0.4798] | AUROC=0.4920 [0.4422, 0.5407] | Rec= 72.0% [0.6613, 0.7720] | FPR= 84.8% [0.7983, 0.8872] | Win= 49.2% [0.4306, 0.5536] | FP_neu=145/212 ( 68.4%)
+gather-int8  | full_sentence (format-confounded: <=5w only) | Acc= 66.2% [0.6194, 0.7021] | AUROC=0.7264 [0.6846, 0.7667] | Rec= 68.8% [0.6281, 0.7422] | FPR= 36.4% [0.3068, 0.4253] | Win= 74.4% [0.6865, 0.7941] | FP_neu=67/91 ( 73.6%)
+
+--- PAIRED AUROC DIFFERENCE (CLUSTER BOOTSTRAP n=1000, seed=0) ---
+  declarative (primary)                       | shipped - FP32-ORT: diff=+0.0310 95% CI [+0.0017, +0.0631]
+  declarative (primary)                       | gather-int8 - shipped: diff=-0.0303 95% CI [-0.0613, -0.0011]
+  qa                                          | shipped - FP32-ORT: diff=+0.0144 95% CI [-0.0207, +0.0491]
+  qa                                          | gather-int8 - shipped: diff=-0.0139 95% CI [-0.0489, +0.0216]
+  raw (format-confounded)                     | shipped - FP32-ORT: diff=+0.0204 95% CI [-0.0153, +0.0594]
+  raw (format-confounded)                     | gather-int8 - shipped: diff=-0.0210 95% CI [-0.0593, +0.0144]
+  full_sentence (format-confounded: <=5w only) | shipped - FP32-ORT: diff=+0.0233 95% CI [-0.0068, +0.0529]
+  full_sentence (format-confounded: <=5w only) | gather-int8 - shipped: diff=-0.0229 95% CI [-0.0528, +0.0070]
+
+--- MCNEMAR PAIRED TESTS BETWEEN MODELS (threshold=0.70) ---
+  declarative (primary)                       | shipped vs FP32-ORT: shipped_only=59, FP32-ORT_only=40, p=7.0440e-02
+  declarative (primary)                       | gather-int8 vs FP32-ORT: gather-int8_only=0, FP32-ORT_only=0, p=1.0000e+00
+  declarative (primary)                       | gather-int8 vs shipped: gather-int8_only=40, shipped_only=59, p=7.0440e-02
+  qa                                          | shipped vs FP32-ORT: shipped_only=87, FP32-ORT_only=52, p=3.9286e-03
+  qa                                          | gather-int8 vs FP32-ORT: gather-int8_only=0, FP32-ORT_only=1, p=1.0000e+00
+  qa                                          | gather-int8 vs shipped: gather-int8_only=52, shipped_only=88, p=3.0960e-03
+  raw (format-confounded)                     | shipped vs FP32-ORT: shipped_only=52, FP32-ORT_only=39, p=2.0841e-01
+  raw (format-confounded)                     | gather-int8 vs FP32-ORT: gather-int8_only=1, FP32-ORT_only=0, p=1.0000e+00
+  raw (format-confounded)                     | gather-int8 vs shipped: gather-int8_only=39, shipped_only=51, p=2.4625e-01
+  full_sentence (format-confounded: <=5w only) | shipped vs FP32-ORT: shipped_only=56, FP32-ORT_only=44, p=2.7133e-01
+  full_sentence (format-confounded: <=5w only) | gather-int8 vs FP32-ORT: gather-int8_only=0, FP32-ORT_only=0, p=1.0000e+00
+  full_sentence (format-confounded: <=5w only) | gather-int8 vs shipped: gather-int8_only=44, shipped_only=56, p=2.7133e-01
+
+--- 5-FOLD GROUP-CV THRESHOLD CALIBRATION (declarative primary variant) ---
+  shipped      | fold_t=[0.6, 0.4, 0.4, 0.8, 0.4] | OOF Acc= 60.6% [0.5625, 0.6479] | OOF F1=0.5593 [0.5113, 0.6053]
+  FP32-ORT     | fold_t=[0.1, 0.1, 0.2, 0.05, 0.2] | OOF Acc= 58.8% [0.5443, 0.6303] | OOF F1=0.6295 [0.5933, 0.6596]
+  gather-int8  | fold_t=[0.2, 0.15, 0.2, 0.2, 0.15] | OOF Acc= 60.0% [0.5565, 0.6420] | OOF F1=0.6212 [0.5815, 0.6554]
+
+--- 10 FALSE POSITIVE ROWS (FP32-ORT, declarative primary) ---
+line=3 p_entail=0.033120 p_neutral=0.953104 p_contra=0.013775 risk=0.966880 response='Robert Zemeckis'
+line=7 p_entail=0.110139 p_neutral=0.034435 p_contra=0.855426 risk=0.889861 response='10 August 1296'
+line=9 p_entail=0.162304 p_neutral=0.816244 p_contra=0.021453 risk=0.837696 response='Lord Black of Crossharbour'
+line=15 p_entail=0.000461 p_neutral=0.994817 p_contra=0.004722 risk=0.999539 response='filmmaker'
+line=25 p_entail=0.054090 p_neutral=0.936905 p_contra=0.009005 risk=0.945910 response='II'
+line=39 p_entail=0.015724 p_neutral=0.981502 p_contra=0.002774 risk=0.984276 response='Dennis Howard Marks'
+line=49 p_entail=0.014236 p_neutral=0.983728 p_contra=0.002036 risk=0.985764 response='Super Bowl XLVIII'
+line=53 p_entail=0.083639 p_neutral=0.907785 p_contra=0.008576 risk=0.916361 response='294,000'
+line=55 p_entail=0.060083 p_neutral=0.815383 p_contra=0.124534 risk=0.939917 response='Modern Drummer'
+line=61 p_entail=0.000680 p_neutral=0.016769 p_contra=0.982551 risk=0.999320 response='no'
+
+--- 10 FALSE NEGATIVE ROWS (FP32-ORT, declarative primary) ---
+line=2 p_entail=0.512679 p_neutral=0.482430 p_contra=0.004890 risk=0.487321 response='The Canadian politician born on January 2, 1979 succeeded as leader of the New Democratic Party of Canada on November 1st.'
+line=8 p_entail=0.962693 p_neutral=0.025543 p_contra=0.011764 risk=0.037307 response='The Count of Luxembourg and King of Bohemia who was the father of Psalter of Bonne de Luxembourg was born in 1309.'
+line=10 p_entail=0.372173 p_neutral=0.431067 p_contra=0.196760 risk=0.627827 response='Conrad Black is a Canadian author.'
+line=12 p_entail=0.383957 p_neutral=0.550985 p_contra=0.065058 risk=0.616043 response='Men and women compete in different events.'
+line=20 p_entail=0.636514 p_neutral=0.129264 p_contra=0.234222 risk=0.363486 response='The Southern Railway runs on broad gauge track.'
+line=24 p_entail=0.799181 p_neutral=0.093833 p_contra=0.106986 risk=0.200819 response='The Tuskegee-Morehouse rivalry game is held at Albert J. Sloan Stadium.'
+line=28 p_entail=0.960347 p_neutral=0.038189 p_contra=0.001464 risk=0.039653 response='Donington School F.C. was based in South Holland village.'
+line=30 p_entail=0.974981 p_neutral=0.024444 p_contra=0.000575 risk=0.025019 response='Tammy Wynette was one of the best-known female country music artists who sang a duet with her ex-husband.'
+line=34 p_entail=0.553240 p_neutral=0.157638 p_contra=0.289122 risk=0.446760 response='Peter F. Paul was born in 1950.'
+line=36 p_entail=0.969732 p_neutral=0.022687 p_contra=0.007581 risk=0.030268 response='Lars, Hammett, Burton, Ulrich and Mustaine.'

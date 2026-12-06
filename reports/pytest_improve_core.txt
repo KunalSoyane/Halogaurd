@@ -1,0 +1,56 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\project\Halogaurd\.venv-dev\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\project\Halogaurd
+configfile: pyproject.toml
+plugins: anyio-4.16.0, platformdirs-4.14.8
+collecting ... collected 46 items
+
+tests/integration/test_batch_async.py::test_check_batch PASSED           [  2%]
+tests/integration/test_batch_async.py::test_acheck PASSED                [  4%]
+tests/integration/test_cli.py::test_check_pass_exit_0 PASSED             [  6%]
+tests/integration/test_cli.py::test_check_block_exit_4 PASSED            [  8%]
+tests/integration/test_cli.py::test_check_consistency_mode_no_context PASSED [ 10%]
+tests/integration/test_cli.py::test_version_exit_0 PASSED                [ 13%]
+tests/integration/test_cli.py::test_check_empty_context_file_fails PASSED [ 15%]
+tests/integration/test_consistency.py::test_self_contradiction_is_detected PASSED [ 17%]
+tests/integration/test_consistency.py::test_consistent_response_passes PASSED [ 19%]
+tests/integration/test_consistency.py::test_single_claim_passes PASSED   [ 21%]
+tests/integration/test_consistency.py::test_auto_mode_selects_by_context PASSED [ 23%]
+tests/integration/test_entailment_golden.py::test_verdicts_match_hand_labels PASSED [ 26%]
+tests/integration/test_entailment_golden.py::test_long_context_chunking_handles_tail_facts PASSED [ 28%]
+tests/integration/test_entailment_golden.py::test_claim_spanning_two_chunks XFAIL [ 30%]
+tests/integration/test_quantization_regression.py::test_quantization_flip_cases_preserve_fp32_verdicts XFAIL [ 32%]
+tests/integration/test_quantization_regression.py::test_gated_held_out_recall_and_agreement XFAIL [ 34%]
+tests/integration/test_quantization_regression.py::test_pinned_registry_artifact_manifest_and_pin PASSED [ 36%]
+tests/unit/test_aggregator.py::test_pass PASSED                          [ 39%]
+tests/unit/test_aggregator.py::test_flag_band PASSED                     [ 41%]
+tests/unit/test_aggregator.py::test_block PASSED                         [ 43%]
+tests/unit/test_aggregator.py::test_boundaries PASSED                    [ 45%]
+tests/unit/test_aggregator.py::test_worst_subscore_wins PASSED           [ 47%]
+tests/unit/test_aggregator.py::test_empty_raises PASSED                  [ 50%]
+tests/unit/test_config.py::test_defaults PASSED                          [ 52%]
+tests/unit/test_config.py::test_invalid_threshold PASSED                 [ 54%]
+tests/unit/test_config.py::test_block_threshold_below_threshold PASSED   [ 56%]
+tests/unit/test_config.py::test_invalid_mode PASSED                      [ 58%]
+tests/unit/test_config.py::test_invalid_timeout PASSED                   [ 60%]
+tests/unit/test_dataset_overlap.py::test_disjoint_dataset_splits_zero_overlap PASSED [ 63%]
+tests/unit/test_firewall.py::test_input_too_large PASSED                 [ 65%]
+tests/unit/test_firewall.py::test_non_string_input PASSED                [ 67%]
+tests/unit/test_firewall.py::test_empty_string_context_fallback_and_strict_context PASSED [ 69%]
+tests/unit/test_firewall.py::test_entailment_mode_empty_context_always_raises PASSED [ 71%]
+tests/unit/test_integrations.py::test_langchain_handler_records_and_blocks SKIPPED [ 73%]
+tests/unit/test_integrations.py::test_llamaindex_hook_scores_against_source_nodes PASSED [ 76%]
+tests/unit/test_integrations.py::test_guard_query_engine PASSED          [ 78%]
+tests/unit/test_integrations.py::test_guarded_call_blocks PASSED         [ 80%]
+tests/unit/test_loader.py::test_model_dir_env_override PASSED            [ 82%]
+tests/unit/test_loader.py::test_missing_artifacts_raise PASSED           [ 84%]
+tests/unit/test_loader.py::test_checksum_mismatch_raises PASSED          [ 86%]
+tests/unit/test_loader.py::test_no_env_bypass_for_checksum PASSED        [ 89%]
+tests/unit/test_loader.py::test_local_manifest_valid PASSED              [ 91%]
+tests/unit/test_loader.py::test_local_manifest_tampered_file_raises PASSED [ 93%]
+tests/unit/test_sentence_splitting.py::test_split_basic PASSED           [ 95%]
+tests/unit/test_sentence_splitting.py::test_split_ignores_blank PASSED   [ 97%]
+tests/unit/test_sentence_splitting.py::test_single_claim PASSED          [100%]
+
+================== 42 passed, 1 skipped, 3 xfailed in 18.75s ==================

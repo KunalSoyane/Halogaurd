@@ -1,0 +1,23 @@
+{
+  "fp32": {
+    "model": "FP32 PyTorch Reference",
+    "n": 300,
+    "correct": 295,
+    "accuracy": 0.9833,
+    "ci_95": [
+      0.9616,
+      0.9929
+    ],
+    "precision": 0.9688,
+    "recall": 1.0,
+    "f1": 0.9841,
+    "p50_ms": 65.7,
+    "p95_ms": 97.7,
+    "confusion_matrix": {
+      "tp": 155,
+      "fp": 5,
+      "fn": 0,
+      "tn": 140
+    }
+  }
+}

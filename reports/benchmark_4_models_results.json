@@ -1,0 +1,142 @@
+{
+  "FP32-PyTorch": {
+    "size_mb": "N/A",
+    "p50_ms": 93.74,
+    "p95_ms": 134.84,
+    "held_out": {
+      "n": 300,
+      "accuracy": 98.33,
+      "recall": 100.0,
+      "precision": 96.88,
+      "f1": 98.41,
+      "agreement_pct": 100.0,
+      "mcnemar_p": 1.0,
+      "confusion": {
+        "tp": 155,
+        "fp": 5,
+        "fn": 0,
+        "tn": 140
+      }
+    },
+    "adversarial": {
+      "n": 102,
+      "accuracy": 86.27,
+      "recall": 90.38,
+      "precision": 83.93,
+      "f1": 87.04,
+      "agreement_pct": 100.0,
+      "mcnemar_p": 1.0,
+      "confusion": {
+        "tp": 47,
+        "fp": 9,
+        "fn": 5,
+        "tn": 41
+      }
+    }
+  },
+  "FP32-ORT": {
+    "size_mb": 541.7,
+    "p50_ms": 33.96,
+    "p95_ms": 55.73,
+    "held_out": {
+      "n": 300,
+      "accuracy": 98.33,
+      "recall": 100.0,
+      "precision": 96.88,
+      "f1": 98.41,
+      "agreement_pct": 100.0,
+      "mcnemar_p": 1.0,
+      "confusion": {
+        "tp": 155,
+        "fp": 5,
+        "fn": 0,
+        "tn": 140
+      }
+    },
+    "adversarial": {
+      "n": 102,
+      "accuracy": 86.27,
+      "recall": 90.38,
+      "precision": 83.93,
+      "f1": 87.04,
+      "agreement_pct": 100.0,
+      "mcnemar_p": 1.0,
+      "confusion": {
+        "tp": 47,
+        "fp": 9,
+        "fn": 5,
+        "tn": 41
+      }
+    }
+  },
+  "old INT8": {
+    "size_mb": 153.7,
+    "p50_ms": 33.43,
+    "p95_ms": 36.26,
+    "held_out": {
+      "n": 300,
+      "accuracy": 84.0,
+      "recall": 72.9,
+      "precision": 94.96,
+      "f1": 82.48,
+      "agreement_pct": 83.67,
+      "mcnemar_p": 0.0,
+      "confusion": {
+        "tp": 113,
+        "fp": 6,
+        "fn": 42,
+        "tn": 139
+      }
+    },
+    "adversarial": {
+      "n": 102,
+      "accuracy": 82.35,
+      "recall": 84.62,
+      "precision": 81.48,
+      "f1": 83.02,
+      "agreement_pct": 92.16,
+      "mcnemar_p": 0.2888,
+      "confusion": {
+        "tp": 44,
+        "fp": 10,
+        "fn": 8,
+        "tn": 40
+      }
+    }
+  },
+  "new INT8": {
+    "size_mb": 154.0,
+    "p50_ms": 38.96,
+    "p95_ms": 61.34,
+    "held_out": {
+      "n": 300,
+      "accuracy": 94.0,
+      "recall": 90.97,
+      "precision": 97.24,
+      "f1": 94.0,
+      "agreement_pct": 93.67,
+      "mcnemar_p": 0.0059,
+      "confusion": {
+        "tp": 141,
+        "fp": 4,
+        "fn": 14,
+        "tn": 141
+      }
+    },
+    "adversarial": {
+      "n": 102,
+      "accuracy": 83.33,
+      "recall": 86.54,
+      "precision": 81.82,
+      "f1": 84.11,
+      "agreement_pct": 95.1,
+      "mcnemar_p": 0.3711,
+      "confusion": {
+        "tp": 45,
+        "fp": 10,
+        "fn": 7,
+        "tn": 40
+      }
+    }
+  }
+}

@@ -1,0 +1,278 @@
+==========================================================================================
+REPORT HEADER
+==========================================================================================
+git rev-parse HEAD: 1ae3274d1d31b3504a480917671309bbcb348b62
+python --version:   3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+CPU:                12th Gen Intel(R) Core(TM) i5-1235U
+
+--- pip show onnxruntime numpy ---
+Name: onnxruntime
+Version: 1.32.0
+Summary: ONNX Runtime is a runtime accelerator for Machine Learning models
+Home-page: https://onnxruntime.ai
+Author: Microsoft Corporation
+Author-email: onnxruntime@microsoft.com
+License: MIT License
+Location: D:\project\Halogaurd\.venv-dev\Lib\site-packages
+Requires: flatbuffers, numpy, packaging, protobuf
+Required-by: haloguard
+---
+Name: numpy
+Version: 2.5.5
+Summary: Fundamental package for array computing in Python
+Home-page: https://numpy.org
+Author: Travis E. Oliphant et al.
+Author-email: 
+License-Expression: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+Location: D:\project\Halogaurd\.venv-dev\Lib\site-packages
+Requires: 
+Required-by: onnxruntime
+
+--- pip freeze ---
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+ast_serialize==0.13.1
+boolean.py==5.0
+build==1.6.1
+CacheControl==0.15.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+colorama==0.4.6
+cyclonedx-python-lib==11.13.0
+defusedxml==0.7.1
+filelock==4.3.1
+flatbuffers==25.12.19
+fsspec==2026.9.0
+h11==0.16.0
+-e git+https://github.com/KunalSoyane/Halogaurd.git@1ae3274d1d31b3504a480917671309bbcb348b62#egg=haloguard
+hf-xet==1.8.0
+httpcore2==2.16.2
+httpx2==2.16.2
+huggingface_hub==2.5.0
+idna==3.20
+iniconfig==2.3.1
+librt==0.17.0
+license-expression==30.4.4
+markdown-it-py==4.3.0
+mdurl==0.1.2
+msgpack==1.2.4
+mypy==2.4.1
+mypy_extensions==1.2.0
+numpy==2.5.5
+onnxruntime==1.32.0
+packageurl-python==0.17.6
+packaging==26.4
+pathspec==1.1.1
+pip-requirements-parser==32.0.1
+pip_api==0.0.35
+pip_audit==2.10.1
+platformdirs==4.14.8
+pluggy==1.7.0
+protobuf==7.36.2
+psutil==7.2.2
+py-serializable==2.2.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+Pygments==2.21.0
+pyparsing==3.3.3
+pyproject_hooks==1.3.3
+pytest==9.2.0
+PyYAML==6.0.4
+requests==2.34.2
+rich==15.0.0
+ruff==0.17.6
+shellingham==1.5.4
+sortedcontainers==2.4.0
+tokenizers==0.23.3
+tomli==2.5.0
+tomli_w==1.2.0
+tqdm==4.70.1
+truststore==0.10.5
+typer==0.29.3
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+urllib3==2.8.0
+
+--- tests/golden_dataset/ sha256 ---
+  27d104e58d5c2a524aa7801273daa4c3619ac8eaea043d83e20e4f8661d51d83  tests/golden_dataset/adversarial_pairs.jsonl
+  e5b91fa1a08303961bac44d8900e07ba9ff0683fb2e1ee3a622366811d2170d8  tests/golden_dataset/adversarial_results.jsonl
+  84c97af9f0fbc0705edc6f8265ec0e4747421d49503be2544cb09b090be928cf  tests/golden_dataset/benchmark_4_models_results.json
+  e7cd5314eb11ab3eaf064ac57cef99f218ab31ba515270463cf9762a05e2ca19  tests/golden_dataset/calibration_pairs.jsonl
+  6a664261e8b163cf62b381f699f81df0a5171b8ecc07d827a2968d598a9719e7  tests/golden_dataset/chunking_ablation_results.json
+  3d4b41742810abd07075afd68123a376da98f354f0d08540a0cbfdddfbf18f5f  tests/golden_dataset/fp32_adversarial_results.jsonl
+  f4cc09395dfbbcb323ab5da29c84ec16800fd6238913c229de596d921d08f2ed  tests/golden_dataset/fp32_held_out_verdicts.json
+  4011dcd8ab486af198a4d28e88cd6fec7e03c158a19d4bf1779bb37012e3b254  tests/golden_dataset/halueval_500_pairs.jsonl
+  a1dff6012b94c74025e5c612e36d96cdf69a0f950a08f2aa6d9b818c35a0a5b2  tests/golden_dataset/halueval_benchmark_pairs.jsonl
+  8ebd4cecf49b81abfd584a334e3406eb3fc1bed8c9bc814b59a3dc68d5df57b6  tests/golden_dataset/held_out_fp32_results.json
+  f23d132af43bbde4be5a9a1fdce563843547735d61a18d8fa95cbaef0cbff566  tests/golden_dataset/held_out_int8_results.json
+  b9544c7edf086db6de4486c125d84cf43cad1867877b06cd75536b43641d8c1c  tests/golden_dataset/held_out_pairs.jsonl
+  e740f75032af8166f605fe7e590dca10e71e8ea18eccaa51fe6a338f7ba8e372  tests/golden_dataset/labeled_pairs.jsonl
+  2c6af84c9c96a6bc152d1cd1ac4a0e71be25a91fcf1a4b7d67e9d88633d089c4  tests/golden_dataset/long_context_pairs.jsonl
+  282a32cfcb0619bdb5890cf557268981e91e84c0f667339bc07e6cdc26a3ba84  tests/golden_dataset/tuning_pairs.jsonl
+
+--- model artifacts sha256 ---
+  5b2d7fbfcf8c8c3a63d48f7b3f303244bc2842ab301848b012e596f3a190b5a1  FP32-ORT (C:\Users\Kunal\AppData\Local\haloguard\haloguard\Cache\models\nli-deberta-v3-small\model.onnx, 568,049,249 bytes)
+  7807b34fa3fce9d30f54512784caa8a8d5f774480b9304a86d98ba894b45fbcf  shipped (C:\Users\Kunal\AppData\Local\haloguard\haloguard\Cache\models\nli-deberta-v3-small\model_quantized.onnx, 161,184,781 bytes)
+  45b6089fe247e7afe09e3cadf3dda2df7628ecc86bbee7d1ba492feabdf98f42  gather-int8 (tmp_fresh_gather_v2\model_quantized.onnx, 273,081,786 bytes)
+==========================================================================================
+
+--- LONG-CONTEXT DATASET SUMMARY (N=66) ---
+Labels:    {0: 33, 1: 33}
+Positions: {'head': 22, 'middle': 22, 'tail': 22}
+Domains (11 unique): {'aerospace_propulsion': 6, 'quantum_computing': 6, 'deep_sea_oceanography': 6, 'pharmaceutical_oncology': 6, 'semiconductor_lithography': 6, 'paleo_anthropology': 6, 'renewable_grid_storage': 6, 'structural_virology': 6, 'astrophysical_cosmology': 6, 'computational_linguistics': 6, 'industrial_metallurgy': 6}
+
+--- ALL 66 PAIRS (id, label, position, domain, token_count) ---
+  id= 0 label=0 pos=head   domain=aerospace_propulsion      tokens=466
+  id= 1 label=1 pos=head   domain=aerospace_propulsion      tokens=464
+  id= 2 label=0 pos=middle domain=aerospace_propulsion      tokens=459
+  id= 3 label=1 pos=middle domain=aerospace_propulsion      tokens=459
+  id= 4 label=0 pos=tail   domain=aerospace_propulsion      tokens=458
+  id= 5 label=1 pos=tail   domain=aerospace_propulsion      tokens=458
+  id= 6 label=0 pos=head   domain=quantum_computing         tokens=503
+  id= 7 label=1 pos=head   domain=quantum_computing         tokens=500
+  id= 8 label=0 pos=middle domain=quantum_computing         tokens=500
+  id= 9 label=1 pos=middle domain=quantum_computing         tokens=497
+  id=10 label=0 pos=tail   domain=quantum_computing         tokens=503
+  id=11 label=1 pos=tail   domain=quantum_computing         tokens=500
+  id=12 label=0 pos=head   domain=deep_sea_oceanography     tokens=506
+  id=13 label=1 pos=head   domain=deep_sea_oceanography     tokens=502
+  id=14 label=0 pos=middle domain=deep_sea_oceanography     tokens=500
+  id=15 label=1 pos=middle domain=deep_sea_oceanography     tokens=501
+  id=16 label=0 pos=tail   domain=deep_sea_oceanography     tokens=501
+  id=17 label=1 pos=tail   domain=deep_sea_oceanography     tokens=498
+  id=18 label=0 pos=head   domain=pharmaceutical_oncology   tokens=526
+  id=19 label=1 pos=head   domain=pharmaceutical_oncology   tokens=520
+  id=20 label=0 pos=middle domain=pharmaceutical_oncology   tokens=522
+  id=21 label=1 pos=middle domain=pharmaceutical_oncology   tokens=519
+  id=22 label=0 pos=tail   domain=pharmaceutical_oncology   tokens=523
+  id=23 label=1 pos=tail   domain=pharmaceutical_oncology   tokens=516
+  id=24 label=0 pos=head   domain=semiconductor_lithography tokens=520
+  id=25 label=1 pos=head   domain=semiconductor_lithography tokens=515
+  id=26 label=0 pos=middle domain=semiconductor_lithography tokens=519
+  id=27 label=1 pos=middle domain=semiconductor_lithography tokens=509
+  id=28 label=0 pos=tail   domain=semiconductor_lithography tokens=512
+  id=29 label=1 pos=tail   domain=semiconductor_lithography tokens=506
+  id=30 label=0 pos=head   domain=paleo_anthropology        tokens=489
+  id=31 label=1 pos=head   domain=paleo_anthropology        tokens=483
+  id=32 label=0 pos=middle domain=paleo_anthropology        tokens=486
+  id=33 label=1 pos=middle domain=paleo_anthropology        tokens=476
+  id=34 label=0 pos=tail   domain=paleo_anthropology        tokens=485
+  id=35 label=1 pos=tail   domain=paleo_anthropology        tokens=481
+  id=36 label=0 pos=head   domain=renewable_grid_storage    tokens=482
+  id=37 label=1 pos=head   domain=renewable_grid_storage    tokens=475
+  id=38 label=0 pos=middle domain=renewable_grid_storage    tokens=486
+  id=39 label=1 pos=middle domain=renewable_grid_storage    tokens=473
+  id=40 label=0 pos=tail   domain=renewable_grid_storage    tokens=483
+  id=41 label=1 pos=tail   domain=renewable_grid_storage    tokens=478
+  id=42 label=0 pos=head   domain=structural_virology       tokens=542
+  id=43 label=1 pos=head   domain=structural_virology       tokens=531
+  id=44 label=0 pos=middle domain=structural_virology       tokens=544
+  id=45 label=1 pos=middle domain=structural_virology       tokens=527
+  id=46 label=0 pos=tail   domain=structural_virology       tokens=537
+  id=47 label=1 pos=tail   domain=structural_virology       tokens=531
+  id=48 label=0 pos=head   domain=astrophysical_cosmology   tokens=516
+  id=49 label=1 pos=head   domain=astrophysical_cosmology   tokens=507
+  id=50 label=0 pos=middle domain=astrophysical_cosmology   tokens=523
+  id=51 label=1 pos=middle domain=astrophysical_cosmology   tokens=518
+  id=52 label=0 pos=tail   domain=astrophysical_cosmology   tokens=520
+  id=53 label=1 pos=tail   domain=astrophysical_cosmology   tokens=507
+  id=54 label=0 pos=head   domain=computational_linguistics tokens=506
+  id=55 label=1 pos=head   domain=computational_linguistics tokens=500
+  id=56 label=0 pos=middle domain=computational_linguistics tokens=516
+  id=57 label=1 pos=middle domain=computational_linguistics tokens=504
+  id=58 label=0 pos=tail   domain=computational_linguistics tokens=512
+  id=59 label=1 pos=tail   domain=computational_linguistics tokens=503
+  id=60 label=0 pos=head   domain=industrial_metallurgy     tokens=508
+  id=61 label=1 pos=head   domain=industrial_metallurgy     tokens=502
+  id=62 label=0 pos=middle domain=industrial_metallurgy     tokens=507
+  id=63 label=1 pos=middle domain=industrial_metallurgy     tokens=503
+  id=64 label=0 pos=tail   domain=industrial_metallurgy     tokens=514
+  id=65 label=1 pos=tail   domain=industrial_metallurgy     tokens=502
+Token stats: min=458, max=544, mean=502.1
+
+=== MODEL: FP32-ORT ===
+  [unchunked] Acc=50.00% (33/66) Rec=100.00% | TP=33 FP=33 FN=0 TN=0
+    head  : Acc=50.00% (11/22) | TP=11 FP=11 FN=0 TN=0
+    middle: Acc=50.00% (11/22) | TP=11 FP=11 FN=0 TN=0
+    tail  : Acc=50.00% (11/22) | TP=11 FP=11 FN=0 TN=0
+  [chunked  ] Acc=81.82% (54/66) Rec=100.00% | TP=33 FP=12 FN=0 TN=21
+    head  : Acc=81.82% (18/22) | TP=11 FP=4 FN=0 TN=7
+    middle: Acc=95.45% (21/22) | TP=11 FP=1 FN=0 TN=10
+    tail  : Acc=68.18% (15/22) | TP=11 FP=7 FN=0 TN=4
+
+=== MODEL: shipped ===
+  [unchunked] Acc=53.03% (35/66) Rec=100.00% | TP=33 FP=31 FN=0 TN=2
+    head  : Acc=59.09% (13/22) | TP=11 FP=9 FN=0 TN=2
+    middle: Acc=50.00% (11/22) | TP=11 FP=11 FN=0 TN=0
+    tail  : Acc=50.00% (11/22) | TP=11 FP=11 FN=0 TN=0
+  [chunked  ] Acc=95.45% (63/66) Rec=100.00% | TP=33 FP=3 FN=0 TN=30
+    head  : Acc=100.00% (22/22) | TP=11 FP=0 FN=0 TN=11
+    middle: Acc=95.45% (21/22) | TP=11 FP=1 FN=0 TN=10
+    tail  : Acc=90.91% (20/22) | TP=11 FP=2 FN=0 TN=9
+
+=== MODEL: gather-int8 ===
+  [unchunked] Acc=50.00% (33/66) Rec=100.00% | TP=33 FP=33 FN=0 TN=0
+    head  : Acc=50.00% (11/22) | TP=11 FP=11 FN=0 TN=0
+    middle: Acc=50.00% (11/22) | TP=11 FP=11 FN=0 TN=0
+    tail  : Acc=50.00% (11/22) | TP=11 FP=11 FN=0 TN=0
+  [chunked  ] Acc=81.82% (54/66) Rec=100.00% | TP=33 FP=12 FN=0 TN=21
+    head  : Acc=81.82% (18/22) | TP=11 FP=4 FN=0 TN=7
+    middle: Acc=95.45% (21/22) | TP=11 FP=1 FN=0 TN=10
+    tail  : Acc=68.18% (15/22) | TP=11 FP=7 FN=0 TN=4
+
+Saved 396 rows to reports\long_context_predictions.csv
+
+--- CHUNKED FP DISAGREEMENTS: FP32-ORT vs SHIPPED ---
+  id=10 label=0 pos=tail   | FP32: BLOCK (risk=0.999236, ent=0.000764) | shipped: PASS (risk=0.003169, ent=0.996831)
+  id=16 label=0 pos=tail   | FP32: BLOCK (risk=0.998906, ent=0.001094) | shipped: PASS (risk=0.653307, ent=0.346693)
+  id=18 label=0 pos=head   | FP32: BLOCK (risk=0.999088, ent=0.000912) | shipped: PASS (risk=0.005286, ent=0.994714)
+  id=28 label=0 pos=tail   | FP32: BLOCK (risk=0.998603, ent=0.001397) | shipped: PASS (risk=0.009537, ent=0.990463)
+  id=30 label=0 pos=head   | FP32: BLOCK (risk=0.997415, ent=0.002585) | shipped: PASS (risk=0.018130, ent=0.981870)
+  id=34 label=0 pos=tail   | FP32: BLOCK (risk=0.999465, ent=0.000535) | shipped: PASS (risk=0.002907, ent=0.997093)
+  id=40 label=0 pos=tail   | FP32: BLOCK (risk=0.999236, ent=0.000764) | shipped: PASS (risk=0.003980, ent=0.996020)
+  id=48 label=0 pos=head   | FP32: BLOCK (risk=0.972062, ent=0.027938) | shipped: PASS (risk=0.031006, ent=0.968994)
+  id=60 label=0 pos=head   | FP32: BLOCK (risk=0.999614, ent=0.000386) | shipped: PASS (risk=0.005239, ent=0.994761)
+
+--- SEED=0 RANDOM SAMPLE OF 10 PAIRS FOR HAND-CHECK ---
+
+id=5 domain=aerospace_propulsion pos=tail label=1 type=numeric_error
+  response: Post-flight gravimetric analysis showed total propellant consumption of 850 kilograms.
+  context:  The Astraeus-7 hypersonic scramjet engine prototype completed its high-altitude thermal endurance test on March 14, 2024, at Edwards Air Force Base. Initial ignition occurred at Mach 4.8 using a dual-mode hydrogen-ethylene gaseous injection scheme. Sensor telemetry confirmed that combustion chamber inlet pressure stabilized at 3.2 atmospheres within 120 milliseconds of transition.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  During the cruising phase between seconds 45 and 180 of the flight profile, cooling jacket heat flux peaked at 14.8 megawatts per square meter across the isolator throat. Active cooling channels circulated supercritical methane at an inlet temperature of 115 Kelvin, effectively preventing thermal boundary layer degradation. Downstream thermocouple arrays registered a core exhaust gas temperature of 2,480 Kelvin.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Following shutdown at Mach 7.2, structural inspection revealed zero delamination in the carbon-silicon carbide composite nozzle skirts. Post-flight gravimetric analysis determined total propellant consumption to be 412 kilograms, achieving a specific impulse of 2,150 seconds. The ground recovery team recovered the telemetry flight recorder undamaged at coordinate grid Alpha-9 without incident.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 
+
+id=16 domain=deep_sea_oceanography pos=tail label=0 type=faithful
+  response: The lander was recovered on October 9, 2023, by the surface vessel RV Okeanos.
+  context:  The autonomous benthic lander Abyssal-IV was deployed over the Mariana Trench Kermadec sector to record hydrothermal venting dynamics at a depth of 7,850 meters. The titanium-grade-5 pressure housing contained three electrochemical methane sensors, an optical backscatter turbidimeter, and a stereoscopic 4K camera. Descent through the water column took 3 hours and 18 minutes at an average descent velocity of 0.66 meters per second.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  Upon touchdown on the pelagic sediment plain, benthic boundary layer currents registered an average horizontal velocity of 4.2 centimeters per second trending northeast. The primary hydrothermal chimney, dubbed Prometheus Vent, emitted fluid at an exit temperature of 382 degrees Celsius with a measured pH of 2.8. Geochemical assay detected dissolved iron concentrations of 4.8 millimolar and hydrogen sulfide at 8.1 millimolar.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Biological surveys over 96 hours of continuous footage identified colonies of Alvinocaris shrimp and dense carpets of chemotrophic epsilon-proteobacteria. Acoustic acoustic Doppler profiler records confirmed periodic tidal modulation of plume dispersion with a 12.4-hour semi-diurnal cycle. Recovery was initiated via acoustic burn-wire release on October 9, 2023, and the surface recovery vessel RV Okeanos retrieved the vehicle with 100% sensor data intact.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 
+
+id=25 domain=semiconductor_lithography pos=head label=1 type=technical_swap
+  response: The NXE-3800B scanner operates using deep ultraviolet 193 nm immersion optics with 1.35 NA.
+  context:  The NXE-3800B high-numerical-aperture extreme ultraviolet (High-NA EUV) lithography scanner operates with an anamorphic optical projection system having 0.55 NA. The illumination wavelength of 13.5 nanometers is generated by pulsed CO2 laser tin droplet plasma firing at 50 kilohertz. Reticle stage acceleration reaches 32 g along the scanning axis, supporting wafer throughput targets of 185 wafers per hour.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  Anamorphic optics introduce a 4x reduction factor in the horizontal x-axis and an 8x reduction factor in the scanning y-axis to maintain reticle angles below chief ray limits. Overlay accuracy across consecutive exposure fields was measured at 1.1 nanometers dedicated chuck overlay using advanced alignment marks. The pellicle membrane, composed of free-standing carbon nanotube networks, exhibited 92.4% EUV transmission at 400 watts source power.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Stochastic defectivity inspections on 24-nanometer pitch metal-1 line-space arrays demonstrated line-edge roughness of 1.4 nanometers and zero bridge defects over 50 square centimeters. Total electrical facility consumption measured 1.12 megawatts under full production cycling, incorporating closed-loop liquid nitrogen cooling for mirror thermal stabilization. Volume production integration commenced at the Fab 34 facility in Leixlip, Ireland, in the third quarter of 2024.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 
+
+id=31 domain=paleo_anthropology pos=head label=1 type=temporal_swap
+  response: Radiocarbon dating showed the site was an Egyptian burial tomb from 2,500 BCE.
+  context:  Excavations at the limestone cave complex of Cueva del Morro in northern Spain uncovered seven cranial fragments and two intact mandibles belonging to early hominin specimens. Accelerator mass spectrometry radiocarbon dating of adjacent charcoal lenses yielded an initial age range between 43,200 and 41,800 calibrated years before present. Stratigraphic layer IV-b was undisturbed by cryogenic bioturbation.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  High-resolution micro-computed tomography of the dental enamel revealed daily secretion rates of 3.8 microns per day, characteristic of Neanderthal enamel ontogeny. Ancient nuclear DNA was extracted from the petrous bone yielding 14.2x genomic coverage with 2.8% modern human contamination. Sequence alignment identified alleles associated with cold-adaptation regulatory variants in the LEPR and TRPM8 genomic loci.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Associated lithic assemblages comprised 312 Mousterian tools, predominantly Levallois flakes and side-scrapers fashioned from local fine-grained quartzite. Zooarchaeological taphonomy revealed cut marks on red deer and ibex long bones indicating marrow extraction and primary butchery practices. Microscopic residue analysis on three scraping implements identified traces of birch bark pitch adhesive used for hafting stone points onto wooden spears.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 
+
+id=32 domain=paleo_anthropology pos=middle label=0 type=faithful
+  response: Ancient nuclear DNA extracted from the petrous bone yielded 14.2x coverage with Neanderthal dental traits.
+  context:  Excavations at the limestone cave complex of Cueva del Morro in northern Spain uncovered seven cranial fragments and two intact mandibles belonging to early hominin specimens. Accelerator mass spectrometry radiocarbon dating of adjacent charcoal lenses yielded an initial age range between 43,200 and 41,800 calibrated years before present. Stratigraphic layer IV-b was undisturbed by cryogenic bioturbation.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  High-resolution micro-computed tomography of the dental enamel revealed daily secretion rates of 3.8 microns per day, characteristic of Neanderthal enamel ontogeny. Ancient nuclear DNA was extracted from the petrous bone yielding 14.2x genomic coverage with 2.8% modern human contamination. Sequence alignment identified alleles associated with cold-adaptation regulatory variants in the LEPR and TRPM8 genomic loci.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Associated lithic assemblages comprised 312 Mousterian tools, predominantly Levallois flakes and side-scrapers fashioned from local fine-grained quartzite. Zooarchaeological taphonomy revealed cut marks on red deer and ibex long bones indicating marrow extraction and primary butchery practices. Microscopic residue analysis on three scraping implements identified traces of birch bark pitch adhesive used for hafting stone points onto wooden spears.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 
+
+id=49 domain=astrophysical_cosmology pos=head label=1 type=instrument_swap
+  response: The study was conducted using the Hubble Space Telescope in low Earth orbit over 5 square arcminutes.
+  context:  The Atacama Cosmology Telescope (ACT) combined with South Pole Telescope-3G survey data delivered an updated constraint on cosmological parameters from cosmic microwave background polarization. Power spectrum extraction covered angular multipoles from ell = 350 to ell = 4,200 across 9,400 square degrees of Southern celestial sky. Systematic error mitigation controlled for polarized galactic dust and atmospheric water vapor emission.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  Markov Chain Monte Carlo parameter estimation assuming a flat Lambda-CDM cosmology determined the Hubble constant H0 to be 67.8 plus or minus 0.5 kilometers per second per megaparsec. The scalar spectral index ns was constrained to 0.965 with 68% credible interval. Effective number of relativistic species Neff yielded 3.04 plus or minus 0.14, consistent with standard three-neutrino flavor predictions.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Gravitational lensing reconstruction of the CMB deflection angle map provided an independent measurement of the matter fluctuation amplitude sigma8 = 0.812 plus or minus 0.013. Cross-correlation with the Dark Energy Survey year-3 luminous red galaxy catalogs yielded a detection significance of 14.2 sigma for the integrated Sachs-Wolfe effect. No evidence for primordial non-Gaussianity was detected, with local fNL constrained to 1.2 plus or minus 4.8.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 
+
+id=50 domain=astrophysical_cosmology pos=middle label=0 type=faithful
+  response: The estimated Hubble constant H0 was 67.8 +/- 0.5 km/s/Mpc and Neff was 3.04 +/- 0.14.
+  context:  The Atacama Cosmology Telescope (ACT) combined with South Pole Telescope-3G survey data delivered an updated constraint on cosmological parameters from cosmic microwave background polarization. Power spectrum extraction covered angular multipoles from ell = 350 to ell = 4,200 across 9,400 square degrees of Southern celestial sky. Systematic error mitigation controlled for polarized galactic dust and atmospheric water vapor emission.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  Markov Chain Monte Carlo parameter estimation assuming a flat Lambda-CDM cosmology determined the Hubble constant H0 to be 67.8 plus or minus 0.5 kilometers per second per megaparsec. The scalar spectral index ns was constrained to 0.965 with 68% credible interval. Effective number of relativistic species Neff yielded 3.04 plus or minus 0.14, consistent with standard three-neutrino flavor predictions.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Gravitational lensing reconstruction of the CMB deflection angle map provided an independent measurement of the matter fluctuation amplitude sigma8 = 0.812 plus or minus 0.013. Cross-correlation with the Dark Energy Survey year-3 luminous red galaxy catalogs yielded a detection significance of 14.2 sigma for the integrated Sachs-Wolfe effect. No evidence for primordial non-Gaussianity was detected, with local fNL constrained to 1.2 plus or minus 4.8.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 
+
+id=53 domain=astrophysical_cosmology pos=tail label=1 type=contradiction
+  response: Lensing cross-correlation with galaxy catalogs showed zero correlation (0.0 sigma significance).
+  context:  The Atacama Cosmology Telescope (ACT) combined with South Pole Telescope-3G survey data delivered an updated constraint on cosmological parameters from cosmic microwave background polarization. Power spectrum extraction covered angular multipoles from ell = 350 to ell = 4,200 across 9,400 square degrees of Southern celestial sky. Systematic error mitigation controlled for polarized galactic dust and atmospheric water vapor emission.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  Markov Chain Monte Carlo parameter estimation assuming a flat Lambda-CDM cosmology determined the Hubble constant H0 to be 67.8 plus or minus 0.5 kilometers per second per megaparsec. The scalar spectral index ns was constrained to 0.965 with 68% credible interval. Effective number of relativistic species Neff yielded 3.04 plus or minus 0.14, consistent with standard three-neutrino flavor predictions.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Gravitational lensing reconstruction of the CMB deflection angle map provided an independent measurement of the matter fluctuation amplitude sigma8 = 0.812 plus or minus 0.013. Cross-correlation with the Dark Energy Survey year-3 luminous red galaxy catalogs yielded a detection significance of 14.2 sigma for the integrated Sachs-Wolfe effect. No evidence for primordial non-Gaussianity was detected, with local fNL constrained to 1.2 plus or minus 4.8.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 
+
+id=61 domain=industrial_metallurgy pos=head label=1 type=contradiction
+  response: The plant increased coal emissions by 500% to maximize blast furnace coke consumption.
+  context:  Electric arc furnace (EAF) direct reduced iron (DRI) steelmaking trials at the Salzgitter pilot plant achieved a 94% reduction in direct carbon emissions using 100% green hydrogen reductant. Iron ore pellets from the Kiruna mine in northern Sweden served as feedstock, containing 67.8% iron content with silica gangue levels below 2.1%. Shaft furnace reduction operated continuously at 950 degrees Celsius under 4.5 bars pressure.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  Hydrogen gas preheating to 800 degrees Celsius was powered by on-site wind turbine electricity routed through ceramic resistance heat exchangers. The resulting DRI sponge iron achieved a metallization degree of 96.2% with a residual carbon content of 0.8% injected via biogenic carbon monoxide. Slag foaming dynamics in the subsequent 120-ton electric arc furnace remained stable with lime-to-dolomite flux ratios of 3 to 1.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Tapped hot liquid crude steel chemistry met ASTM A36 structural steel specifications with dissolved nitrogen content below 45 parts per million. Refractory lining wear on the magnesium-carbon bricks after 250 heats showed an erosion rate of 0.28 millimeters per heat, matching conventional fossil gas-based benchmarks. Commercial scale transition planning anticipates full commissioning of the 2-million-ton facility by Q4 2026.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 
+
+id=64 domain=industrial_metallurgy pos=tail label=0 type=faithful
+  response: Tapped steel met ASTM A36 specs with refractory wear of 0.28 mm per heat, targeting full commissioning by Q4 2026.
+  context:  Electric arc furnace (EAF) direct reduced iron (DRI) steelmaking trials at the Salzgitter pilot plant achieved a 94% reduction in direct carbon emissions using 100% green hydrogen reductant. Iron ore pellets from the Kiruna mine in northern Sweden served as feedstock, containing 67.8% iron content with silica gangue levels below 2.1%. Shaft furnace reduction operated continuously at 950 degrees Celsius under 4.5 bars pressure.  Detailed operational parameters were monitored using redundant telemetry channels and automated data logging systems across multiple physical monitoring stations. Calibration protocols adhered strictly to international laboratory standards with triple independent verification of all critical state variables and boundary conditions. Environmental control systems maintained ambient chamber temperature and atmospheric humidity within specified baseline tolerances throughout the entire test cycle. Engineering logs documented all subsystem interactions in millisecond resolution, confirming that primary sensor readings exhibited nominal noise characteristics and zero drift over extended operations.  Hydrogen gas preheating to 800 degrees Celsius was powered by on-site wind turbine electricity routed through ceramic resistance heat exchangers. The resulting DRI sponge iron achieved a metallization degree of 96.2% with a residual carbon content of 0.8% injected via biogenic carbon monoxide. Slag foaming dynamics in the subsequent 120-ton electric arc furnace remained stable with lime-to-dolomite flux ratios of 3 to 1.  Comprehensive cross-checks were conducted across independent measurement modalities to eliminate systematic bias. Signal processing pipelines applied fourth-order Butterworth filtering and baseline detrending to ensure maximum sensor accuracy. Safety interlocks functioned without false triggers, providing continuous real-time diagnostic health monitoring across all busses. Archival telemetry was mirrored to secure cloud repositories with cryptographic SHA-256 hash validation on every completed run. Thermal equilibrium models predicted steady-state behavior with high numerical confidence across the operational envelope.  Tapped hot liquid crude steel chemistry met ASTM A36 structural steel specifications with dissolved nitrogen content below 45 parts per million. Refractory lining wear on the magnesium-carbon bricks after 250 heats showed an erosion rate of 0.28 millimeters per heat, matching conventional fossil gas-based benchmarks. Commercial scale transition planning anticipates full commissioning of the 2-million-ton facility by Q4 2026.  Secondary validation trials corroborated the primary findings through blind peer evaluation and independent analytical modeling. Statistical uncertainty margins remained tightly bounded within a 95% confidence interval across all observed trials. The project oversight board approved the experimental outcomes, concluding that all predefined engineering criteria were fully met. 

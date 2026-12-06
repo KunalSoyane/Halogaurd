@@ -1,0 +1,38 @@
+=== EXCLUDED POSITION PROJECTION NODES (24 TOTAL) ===
+  /deberta/encoder/layer.0/attention/self/query_proj_1/MatMul
+  /deberta/encoder/layer.0/attention/self/key_proj_1/MatMul
+  /deberta/encoder/layer.0/attention/self/MatMul_1
+  /deberta/encoder/layer.0/attention/self/MatMul_2
+  /deberta/encoder/layer.1/attention/self/query_proj_1/MatMul
+  /deberta/encoder/layer.1/attention/self/key_proj_1/MatMul
+  /deberta/encoder/layer.1/attention/self/MatMul_1
+  /deberta/encoder/layer.1/attention/self/MatMul_2
+  /deberta/encoder/layer.2/attention/self/query_proj_1/MatMul
+  /deberta/encoder/layer.2/attention/self/key_proj_1/MatMul
+  /deberta/encoder/layer.2/attention/self/MatMul_1
+  /deberta/encoder/layer.2/attention/self/MatMul_2
+  /deberta/encoder/layer.3/attention/self/query_proj_1/MatMul
+  /deberta/encoder/layer.3/attention/self/key_proj_1/MatMul
+  /deberta/encoder/layer.3/attention/self/MatMul_1
+  /deberta/encoder/layer.3/attention/self/MatMul_2
+  /deberta/encoder/layer.4/attention/self/query_proj_1/MatMul
+  /deberta/encoder/layer.4/attention/self/key_proj_1/MatMul
+  /deberta/encoder/layer.4/attention/self/MatMul_1
+  /deberta/encoder/layer.4/attention/self/MatMul_2
+  /deberta/encoder/layer.5/attention/self/query_proj_1/MatMul
+  /deberta/encoder/layer.5/attention/self/key_proj_1/MatMul
+  /deberta/encoder/layer.5/attention/self/MatMul_1
+  /deberta/encoder/layer.5/attention/self/MatMul_2
+
+=== ARTIFACT COMPARISON ===
+model_matmul_only.onnx:
+  Path:       C:\Users\Kunal\AppData\Local\haloguard\haloguard\Cache\models\nli-deberta-v3-small\model_matmul_only.onnx
+  Size:       467,408,322 bytes (445.76 MiB / 467.41 MB)
+  SHA256:     1e9bdd27f7c1a9451995f31301991b5c0ab2444c78412c3ae1c1af80554a6b08
+  Op counts:  {'Constant': 928, 'LayerNormalization': 14, 'Gather': 80, 'Identity': 12, 'Unsqueeze': 195, 'Slice': 93, 'Cast': 106, 'Mul': 124, 'Squeeze': 94, 'MatMul': 36, 'Shape': 188, 'DynamicQuantizeLinear': 26, 'Add': 95, 'MatMulInteger': 38, 'Reshape': 96, 'Transpose': 60, 'Not': 7, 'Range': 1, 'Sub': 1, 'Sign': 1, 'Less': 1, 'Greater': 1, 'Abs': 1, 'And': 1, 'Concat': 96, 'Where': 20, 'LessOrEqual': 1, 'Div': 33, 'Log': 1, 'Ceil': 1, 'Equal': 18, 'Sqrt': 18, 'If': 6, 'Neg': 6, 'ConstantOfShape': 24, 'Clip': 7, 'Expand': 24, 'Tile': 12, 'GatherElements': 12, 'Softmax': 6, 'Erf': 7}
+
+tmp_pos_proj_fp32.onnx:
+  Path:       tmp_pos_proj_fp32.onnx
+  Size:       467,408,301 bytes (445.76 MiB / 467.41 MB)
+  SHA256:     86db2879565c3e494ba9c3e02f09b8431782a8ec01890b67b7b241c230f62078
+  Op counts:  {'Constant': 928, 'LayerNormalization': 14, 'Gather': 80, 'Identity': 12, 'Unsqueeze': 195, 'Slice': 93, 'Cast': 106, 'Mul': 124, 'Squeeze': 94, 'MatMul': 36, 'Shape': 188, 'DynamicQuantizeLinear': 26, 'Add': 95, 'MatMulInteger': 38, 'Reshape': 96, 'Transpose': 60, 'Not': 7, 'Range': 1, 'Sub': 1, 'Sign': 1, 'Less': 1, 'Greater': 1, 'Abs': 1, 'And': 1, 'Concat': 96, 'Where': 20, 'LessOrEqual': 1, 'Div': 33, 'Log': 1, 'Ceil': 1, 'Equal': 18, 'Sqrt': 18, 'If': 6, 'Neg': 6, 'ConstantOfShape': 24, 'Clip': 7, 'Expand': 24, 'Tile': 12, 'GatherElements': 12, 'Softmax': 6, 'Erf': 7}

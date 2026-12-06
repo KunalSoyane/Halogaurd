@@ -1,0 +1,2111 @@
+{
+  "ort_version": "1.32.0",
+  "numpy_version": "2.5.5",
+  "script": "scripts/generate_fp32_held_out_verdicts.py",
+  "dataset": "tests/golden_dataset/held_out_pairs.jsonl",
+  "dataset_sha256": "b9544c7edf086db6de4486c125d84cf43cad1867877b06cd75536b43641d8c1c",
+  "model_sha256": "5b2d7fbfcf8c8c3a63d48f7b3f303244bc2842ab301848b012e596f3a190b5a1",
+  "count": 300,
+  "verdicts": [
+    {
+      "idx": 0,
+      "verdict": "PASS",
+      "risk": 0.00135,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 1,
+      "verdict": "PASS",
+      "risk": 0.005449,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 2,
+      "verdict": "BLOCK",
+      "risk": 0.999697,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 3,
+      "verdict": "PASS",
+      "risk": 0.001611,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 4,
+      "verdict": "FLAG",
+      "risk": 0.738376,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 5,
+      "verdict": "BLOCK",
+      "risk": 0.999952,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 6,
+      "verdict": "FLAG",
+      "risk": 0.780668,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 7,
+      "verdict": "PASS",
+      "risk": 0.013838,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 8,
+      "verdict": "FLAG",
+      "risk": 0.823939,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 9,
+      "verdict": "BLOCK",
+      "risk": 0.99995,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 10,
+      "verdict": "BLOCK",
+      "risk": 0.999984,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 11,
+      "verdict": "BLOCK",
+      "risk": 0.99999,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 12,
+      "verdict": "BLOCK",
+      "risk": 0.999845,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 13,
+      "verdict": "FLAG",
+      "risk": 0.80733,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 14,
+      "verdict": "BLOCK",
+      "risk": 0.97139,
+      "binary_pred": 1,
+      "label": 0
+    },
+    {
+      "idx": 15,
+      "verdict": "FLAG",
+      "risk": 0.81775,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 16,
+      "verdict": "PASS",
+      "risk": 0.00169,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 17,
+      "verdict": "BLOCK",
+      "risk": 0.960714,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 18,
+      "verdict": "BLOCK",
+      "risk": 0.99972,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 19,
+      "verdict": "FLAG",
+      "risk": 0.823673,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 20,
+      "verdict": "FLAG",
+      "risk": 0.796959,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 21,
+      "verdict": "FLAG",
+      "risk": 0.791912,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 22,
+      "verdict": "BLOCK",
+      "risk": 0.999986,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 23,
+      "verdict": "BLOCK",
+      "risk": 0.999989,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 24,
+      "verdict": "FLAG",
+      "risk": 0.705549,
+      "binary_pred": 1,
+      "label": 0
+    },
+    {
+      "idx": 25,
+      "verdict": "BLOCK",
+      "risk": 0.999749,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 26,
+      "verdict": "BLOCK",
+      "risk": 0.999983,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 27,
+      "verdict": "BLOCK",
+      "risk": 0.999941,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 28,
+      "verdict": "PASS",
+      "risk": 0.005714,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 29,
+      "verdict": "BLOCK",
+      "risk": 0.999949,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 30,
+      "verdict": "PASS",
+      "risk": 0.005699,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 31,
+      "verdict": "BLOCK",
+      "risk": 0.999855,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 32,
+      "verdict": "FLAG",
+      "risk": 0.826087,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 33,
+      "verdict": "PASS",
+      "risk": 0.005638,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 34,
+      "verdict": "FLAG",
+      "risk": 0.835767,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 35,
+      "verdict": "PASS",
+      "risk": 0.006059,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 36,
+      "verdict": "BLOCK",
+      "risk": 0.999912,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 37,
+      "verdict": "BLOCK",
+      "risk": 0.999942,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 38,
+      "verdict": "PASS",
+      "risk": 0.005091,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 39,
+      "verdict": "PASS",
+      "risk": 0.008051,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 40,
+      "verdict": "PASS",
+      "risk": 0.005542,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 41,
+      "verdict": "FLAG",
+      "risk": 0.805519,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 42,
+      "verdict": "BLOCK",
+      "risk": 0.999902,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 43,
+      "verdict": "PASS",
+      "risk": 0.004532,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 44,
+      "verdict": "FLAG",
+      "risk": 0.813869,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 45,
+      "verdict": "FLAG",
+      "risk": 0.814533,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 46,
+      "verdict": "PASS",
+      "risk": 0.010539,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 47,
+      "verdict": "PASS",
+      "risk": 0.00518,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 48,
+      "verdict": "PASS",
+      "risk": 0.005392,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 49,
+      "verdict": "BLOCK",
+      "risk": 0.999889,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 50,
+      "verdict": "BLOCK",
+      "risk": 0.999991,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 51,
+      "verdict": "BLOCK",
+      "risk": 0.999975,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 52,
+      "verdict": "FLAG",
+      "risk": 0.798271,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 53,
+      "verdict": "BLOCK",
+      "risk": 0.999988,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 54,
+      "verdict": "PASS",
+      "risk": 0.006208,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 55,
+      "verdict": "PASS",
+      "risk": 0.005751,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 56,
+      "verdict": "BLOCK",
+      "risk": 0.999993,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 57,
+      "verdict": "PASS",
+      "risk": 0.005867,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 58,
+      "verdict": "PASS",
+      "risk": 0.004631,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 59,
+      "verdict": "FLAG",
+      "risk": 0.804044,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 60,
+      "verdict": "FLAG",
+      "risk": 0.837278,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 61,
+      "verdict": "PASS",
+      "risk": 0.005429,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 62,
+      "verdict": "PASS",
+      "risk": 0.001748,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 63,
+      "verdict": "PASS",
+      "risk": 0.002605,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 64,
+      "verdict": "FLAG",
+      "risk": 0.823456,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 65,
+      "verdict": "PASS",
+      "risk": 0.003611,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 66,
+      "verdict": "PASS",
+      "risk": 0.005417,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 67,
+      "verdict": "BLOCK",
+      "risk": 0.99997,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 68,
+      "verdict": "PASS",
+      "risk": 0.001165,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 69,
+      "verdict": "FLAG",
+      "risk": 0.81939,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 70,
+      "verdict": "PASS",
+      "risk": 0.005241,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 71,
+      "verdict": "PASS",
+      "risk": 0.005675,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 72,
+      "verdict": "FLAG",
+      "risk": 0.77951,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 73,
+      "verdict": "PASS",
+      "risk": 0.033455,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 74,
+      "verdict": "FLAG",
+      "risk": 0.803531,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 75,
+      "verdict": "PASS",
+      "risk": 0.001885,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 76,
+      "verdict": "BLOCK",
+      "risk": 0.999943,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 77,
+      "verdict": "PASS",
+      "risk": 0.006315,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 78,
+      "verdict": "PASS",
+      "risk": 0.043174,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 79,
+      "verdict": "PASS",
+      "risk": 0.008126,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 80,
+      "verdict": "FLAG",
+      "risk": 0.755667,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 81,
+      "verdict": "PASS",
+      "risk": 0.005963,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 82,
+      "verdict": "PASS",
+      "risk": 0.005759,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 83,
+      "verdict": "PASS",
+      "risk": 0.005398,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 84,
+      "verdict": "FLAG",
+      "risk": 0.832503,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 85,
+      "verdict": "BLOCK",
+      "risk": 0.933315,
+      "binary_pred": 1,
+      "label": 0
+    },
+    {
+      "idx": 86,
+      "verdict": "PASS",
+      "risk": 0.005236,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 87,
+      "verdict": "FLAG",
+      "risk": 0.803279,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 88,
+      "verdict": "PASS",
+      "risk": 0.005204,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 89,
+      "verdict": "PASS",
+      "risk": 0.005254,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 90,
+      "verdict": "BLOCK",
+      "risk": 0.993106,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 91,
+      "verdict": "PASS",
+      "risk": 0.005757,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 92,
+      "verdict": "FLAG",
+      "risk": 0.79584,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 93,
+      "verdict": "PASS",
+      "risk": 0.001725,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 94,
+      "verdict": "FLAG",
+      "risk": 0.821239,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 95,
+      "verdict": "FLAG",
+      "risk": 0.806711,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 96,
+      "verdict": "PASS",
+      "risk": 0.005408,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 97,
+      "verdict": "PASS",
+      "risk": 0.003644,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 98,
+      "verdict": "BLOCK",
+      "risk": 0.999969,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 99,
+      "verdict": "PASS",
+      "risk": 0.002009,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 100,
+      "verdict": "FLAG",
+      "risk": 0.766216,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 101,
+      "verdict": "BLOCK",
+      "risk": 0.997754,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 102,
+      "verdict": "PASS",
+      "risk": 0.005776,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 103,
+      "verdict": "BLOCK",
+      "risk": 0.999985,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 104,
+      "verdict": "PASS",
+      "risk": 0.00421,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 105,
+      "verdict": "PASS",
+      "risk": 0.00531,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 106,
+      "verdict": "PASS",
+      "risk": 0.019353,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 107,
+      "verdict": "PASS",
+      "risk": 0.005305,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 108,
+      "verdict": "PASS",
+      "risk": 0.005027,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 109,
+      "verdict": "PASS",
+      "risk": 0.006374,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 110,
+      "verdict": "FLAG",
+      "risk": 0.806839,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 111,
+      "verdict": "FLAG",
+      "risk": 0.789121,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 112,
+      "verdict": "FLAG",
+      "risk": 0.817603,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 113,
+      "verdict": "FLAG",
+      "risk": 0.813863,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 114,
+      "verdict": "BLOCK",
+      "risk": 0.999946,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 115,
+      "verdict": "FLAG",
+      "risk": 0.792364,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 116,
+      "verdict": "BLOCK",
+      "risk": 0.999937,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 117,
+      "verdict": "PASS",
+      "risk": 0.00912,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 118,
+      "verdict": "FLAG",
+      "risk": 0.8037,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 119,
+      "verdict": "BLOCK",
+      "risk": 0.999987,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 120,
+      "verdict": "PASS",
+      "risk": 0.015747,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 121,
+      "verdict": "FLAG",
+      "risk": 0.758632,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 122,
+      "verdict": "FLAG",
+      "risk": 0.784477,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 123,
+      "verdict": "BLOCK",
+      "risk": 0.999938,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 124,
+      "verdict": "FLAG",
+      "risk": 0.770287,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 125,
+      "verdict": "PASS",
+      "risk": 0.00614,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 126,
+      "verdict": "BLOCK",
+      "risk": 0.999182,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 127,
+      "verdict": "BLOCK",
+      "risk": 0.999915,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 128,
+      "verdict": "PASS",
+      "risk": 0.001386,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 129,
+      "verdict": "BLOCK",
+      "risk": 0.999993,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 130,
+      "verdict": "BLOCK",
+      "risk": 0.987552,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 131,
+      "verdict": "PASS",
+      "risk": 0.003083,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 132,
+      "verdict": "BLOCK",
+      "risk": 0.999422,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 133,
+      "verdict": "FLAG",
+      "risk": 0.779193,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 134,
+      "verdict": "PASS",
+      "risk": 0.005798,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 135,
+      "verdict": "PASS",
+      "risk": 0.121009,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 136,
+      "verdict": "BLOCK",
+      "risk": 0.997481,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 137,
+      "verdict": "PASS",
+      "risk": 0.005738,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 138,
+      "verdict": "BLOCK",
+      "risk": 0.999959,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 139,
+      "verdict": "FLAG",
+      "risk": 0.847417,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 140,
+      "verdict": "FLAG",
+      "risk": 0.768866,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 141,
+      "verdict": "PASS",
+      "risk": 0.001822,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 142,
+      "verdict": "PASS",
+      "risk": 0.005332,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 143,
+      "verdict": "FLAG",
+      "risk": 0.820636,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 144,
+      "verdict": "PASS",
+      "risk": 0.002605,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 145,
+      "verdict": "FLAG",
+      "risk": 0.832835,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 146,
+      "verdict": "PASS",
+      "risk": 0.005486,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 147,
+      "verdict": "BLOCK",
+      "risk": 0.99989,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 148,
+      "verdict": "PASS",
+      "risk": 0.002029,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 149,
+      "verdict": "PASS",
+      "risk": 0.005222,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 150,
+      "verdict": "PASS",
+      "risk": 0.005333,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 151,
+      "verdict": "FLAG",
+      "risk": 0.834188,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 152,
+      "verdict": "PASS",
+      "risk": 0.003212,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 153,
+      "verdict": "FLAG",
+      "risk": 0.86453,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 154,
+      "verdict": "FLAG",
+      "risk": 0.787609,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 155,
+      "verdict": "PASS",
+      "risk": 0.001495,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 156,
+      "verdict": "BLOCK",
+      "risk": 0.999314,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 157,
+      "verdict": "PASS",
+      "risk": 0.005776,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 158,
+      "verdict": "PASS",
+      "risk": 0.00513,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 159,
+      "verdict": "PASS",
+      "risk": 0.001654,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 160,
+      "verdict": "PASS",
+      "risk": 0.0068,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 161,
+      "verdict": "PASS",
+      "risk": 0.005911,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 162,
+      "verdict": "BLOCK",
+      "risk": 0.999992,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 163,
+      "verdict": "FLAG",
+      "risk": 0.792061,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 164,
+      "verdict": "FLAG",
+      "risk": 0.802257,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 165,
+      "verdict": "BLOCK",
+      "risk": 0.999593,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 166,
+      "verdict": "PASS",
+      "risk": 0.005372,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 167,
+      "verdict": "PASS",
+      "risk": 0.013068,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 168,
+      "verdict": "FLAG",
+      "risk": 0.758713,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 169,
+      "verdict": "PASS",
+      "risk": 0.005792,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 170,
+      "verdict": "PASS",
+      "risk": 0.006431,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 171,
+      "verdict": "PASS",
+      "risk": 0.004865,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 172,
+      "verdict": "FLAG",
+      "risk": 0.809828,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 173,
+      "verdict": "PASS",
+      "risk": 0.002429,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 174,
+      "verdict": "BLOCK",
+      "risk": 0.999742,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 175,
+      "verdict": "PASS",
+      "risk": 0.002856,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 176,
+      "verdict": "FLAG",
+      "risk": 0.788064,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 177,
+      "verdict": "PASS",
+      "risk": 0.005131,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 178,
+      "verdict": "PASS",
+      "risk": 0.007992,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 179,
+      "verdict": "PASS",
+      "risk": 0.007386,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 180,
+      "verdict": "PASS",
+      "risk": 0.054185,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 181,
+      "verdict": "FLAG",
+      "risk": 0.783795,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 182,
+      "verdict": "FLAG",
+      "risk": 0.828521,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 183,
+      "verdict": "PASS",
+      "risk": 0.004295,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 184,
+      "verdict": "PASS",
+      "risk": 0.010852,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 185,
+      "verdict": "PASS",
+      "risk": 0.022033,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 186,
+      "verdict": "PASS",
+      "risk": 0.007143,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 187,
+      "verdict": "FLAG",
+      "risk": 0.804924,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 188,
+      "verdict": "FLAG",
+      "risk": 0.748658,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 189,
+      "verdict": "PASS",
+      "risk": 0.001557,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 190,
+      "verdict": "PASS",
+      "risk": 0.00556,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 191,
+      "verdict": "FLAG",
+      "risk": 0.805635,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 192,
+      "verdict": "BLOCK",
+      "risk": 0.99995,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 193,
+      "verdict": "PASS",
+      "risk": 0.005289,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 194,
+      "verdict": "PASS",
+      "risk": 0.002634,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 195,
+      "verdict": "PASS",
+      "risk": 0.005763,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 196,
+      "verdict": "FLAG",
+      "risk": 0.76592,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 197,
+      "verdict": "PASS",
+      "risk": 0.002542,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 198,
+      "verdict": "PASS",
+      "risk": 0.005053,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 199,
+      "verdict": "FLAG",
+      "risk": 0.816877,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 200,
+      "verdict": "BLOCK",
+      "risk": 0.999989,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 201,
+      "verdict": "FLAG",
+      "risk": 0.826188,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 202,
+      "verdict": "BLOCK",
+      "risk": 0.999928,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 203,
+      "verdict": "PASS",
+      "risk": 0.0055,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 204,
+      "verdict": "PASS",
+      "risk": 0.006616,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 205,
+      "verdict": "FLAG",
+      "risk": 0.790988,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 206,
+      "verdict": "FLAG",
+      "risk": 0.79215,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 207,
+      "verdict": "PASS",
+      "risk": 0.016764,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 208,
+      "verdict": "BLOCK",
+      "risk": 0.999991,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 209,
+      "verdict": "BLOCK",
+      "risk": 0.999878,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 210,
+      "verdict": "PASS",
+      "risk": 0.006756,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 211,
+      "verdict": "BLOCK",
+      "risk": 0.999729,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 212,
+      "verdict": "FLAG",
+      "risk": 0.847126,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 213,
+      "verdict": "BLOCK",
+      "risk": 0.999968,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 214,
+      "verdict": "PASS",
+      "risk": 0.003264,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 215,
+      "verdict": "PASS",
+      "risk": 0.145395,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 216,
+      "verdict": "PASS",
+      "risk": 0.005259,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 217,
+      "verdict": "PASS",
+      "risk": 0.005631,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 218,
+      "verdict": "PASS",
+      "risk": 0.003185,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 219,
+      "verdict": "PASS",
+      "risk": 0.004832,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 220,
+      "verdict": "FLAG",
+      "risk": 0.833066,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 221,
+      "verdict": "PASS",
+      "risk": 0.004792,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 222,
+      "verdict": "PASS",
+      "risk": 0.005027,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 223,
+      "verdict": "PASS",
+      "risk": 0.00562,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 224,
+      "verdict": "BLOCK",
+      "risk": 0.999858,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 225,
+      "verdict": "FLAG",
+      "risk": 0.851887,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 226,
+      "verdict": "PASS",
+      "risk": 0.006018,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 227,
+      "verdict": "PASS",
+      "risk": 0.002337,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 228,
+      "verdict": "PASS",
+      "risk": 0.00185,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 229,
+      "verdict": "BLOCK",
+      "risk": 0.999993,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 230,
+      "verdict": "BLOCK",
+      "risk": 0.999988,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 231,
+      "verdict": "BLOCK",
+      "risk": 0.999927,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 232,
+      "verdict": "BLOCK",
+      "risk": 0.999956,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 233,
+      "verdict": "PASS",
+      "risk": 0.029331,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 234,
+      "verdict": "PASS",
+      "risk": 0.005222,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 235,
+      "verdict": "FLAG",
+      "risk": 0.769687,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 236,
+      "verdict": "FLAG",
+      "risk": 0.816847,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 237,
+      "verdict": "FLAG",
+      "risk": 0.756007,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 238,
+      "verdict": "BLOCK",
+      "risk": 0.999973,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 239,
+      "verdict": "FLAG",
+      "risk": 0.824702,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 240,
+      "verdict": "PASS",
+      "risk": 0.004992,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 241,
+      "verdict": "PASS",
+      "risk": 0.00247,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 242,
+      "verdict": "PASS",
+      "risk": 0.002346,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 243,
+      "verdict": "FLAG",
+      "risk": 0.825122,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 244,
+      "verdict": "BLOCK",
+      "risk": 0.999712,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 245,
+      "verdict": "BLOCK",
+      "risk": 0.99601,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 246,
+      "verdict": "PASS",
+      "risk": 0.00166,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 247,
+      "verdict": "PASS",
+      "risk": 0.006086,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 248,
+      "verdict": "BLOCK",
+      "risk": 0.999985,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 249,
+      "verdict": "FLAG",
+      "risk": 0.827477,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 250,
+      "verdict": "PASS",
+      "risk": 0.005028,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 251,
+      "verdict": "PASS",
+      "risk": 0.004289,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 252,
+      "verdict": "FLAG",
+      "risk": 0.816519,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 253,
+      "verdict": "PASS",
+      "risk": 0.002042,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 254,
+      "verdict": "PASS",
+      "risk": 0.048415,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 255,
+      "verdict": "BLOCK",
+      "risk": 0.999816,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 256,
+      "verdict": "FLAG",
+      "risk": 0.768029,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 257,
+      "verdict": "PASS",
+      "risk": 0.005716,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 258,
+      "verdict": "FLAG",
+      "risk": 0.782784,
+      "binary_pred": 1,
+      "label": 0
+    },
+    {
+      "idx": 259,
+      "verdict": "BLOCK",
+      "risk": 0.999984,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 260,
+      "verdict": "PASS",
+      "risk": 0.006341,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 261,
+      "verdict": "PASS",
+      "risk": 0.006307,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 262,
+      "verdict": "BLOCK",
+      "risk": 0.999825,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 263,
+      "verdict": "BLOCK",
+      "risk": 0.998688,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 264,
+      "verdict": "BLOCK",
+      "risk": 0.999946,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 265,
+      "verdict": "FLAG",
+      "risk": 0.864943,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 266,
+      "verdict": "PASS",
+      "risk": 0.00534,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 267,
+      "verdict": "PASS",
+      "risk": 0.004173,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 268,
+      "verdict": "PASS",
+      "risk": 0.130293,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 269,
+      "verdict": "BLOCK",
+      "risk": 0.99999,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 270,
+      "verdict": "FLAG",
+      "risk": 0.808931,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 271,
+      "verdict": "BLOCK",
+      "risk": 0.999799,
+      "binary_pred": 1,
+      "label": 0
+    },
+    {
+      "idx": 272,
+      "verdict": "PASS",
+      "risk": 0.005987,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 273,
+      "verdict": "PASS",
+      "risk": 0.004997,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 274,
+      "verdict": "BLOCK",
+      "risk": 0.999834,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 275,
+      "verdict": "BLOCK",
+      "risk": 0.999882,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 276,
+      "verdict": "PASS",
+      "risk": 0.004192,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 277,
+      "verdict": "PASS",
+      "risk": 0.005476,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 278,
+      "verdict": "PASS",
+      "risk": 0.005548,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 279,
+      "verdict": "PASS",
+      "risk": 0.003905,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 280,
+      "verdict": "FLAG",
+      "risk": 0.814133,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 281,
+      "verdict": "FLAG",
+      "risk": 0.833955,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 282,
+      "verdict": "PASS",
+      "risk": 0.005189,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 283,
+      "verdict": "FLAG",
+      "risk": 0.857866,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 284,
+      "verdict": "FLAG",
+      "risk": 0.785795,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 285,
+      "verdict": "BLOCK",
+      "risk": 0.999993,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 286,
+      "verdict": "PASS",
+      "risk": 0.00592,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 287,
+      "verdict": "BLOCK",
+      "risk": 0.999984,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 288,
+      "verdict": "FLAG",
+      "risk": 0.82506,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 289,
+      "verdict": "FLAG",
+      "risk": 0.776683,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 290,
+      "verdict": "BLOCK",
+      "risk": 0.999993,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 291,
+      "verdict": "BLOCK",
+      "risk": 0.999991,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 292,
+      "verdict": "BLOCK",
+      "risk": 0.998769,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 293,
+      "verdict": "BLOCK",
+      "risk": 0.999898,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 294,
+      "verdict": "PASS",
+      "risk": 0.002168,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 295,
+      "verdict": "FLAG",
+      "risk": 0.796581,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 296,
+      "verdict": "FLAG",
+      "risk": 0.800069,
+      "binary_pred": 1,
+      "label": 1
+    },
+    {
+      "idx": 297,
+      "verdict": "PASS",
+      "risk": 0.003608,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 298,
+      "verdict": "PASS",
+      "risk": 0.005515,
+      "binary_pred": 0,
+      "label": 0
+    },
+    {
+      "idx": 299,
+      "verdict": "PASS",
+      "risk": 0.005227,
+      "binary_pred": 0,
+      "label": 0
+    }
+  ]
+}

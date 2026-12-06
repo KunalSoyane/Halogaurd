@@ -2,6 +2,7 @@
 faithful responses from hallucinated ones on hand-written pairs?"""
 
 import json
+from typing import cast
 
 from sentence_transformers import CrossEncoder
 
@@ -110,8 +111,8 @@ def main() -> None:
             }
         )
 
-    faithful = sorted(r["risk"] for r in rows if r["label"] == 0)
-    halluc = sorted(r["risk"] for r in rows if r["label"] == 1)
+    faithful: list[float] = sorted(cast(float, r["risk"]) for r in rows if r["label"] == 0)
+    halluc: list[float] = sorted(cast(float, r["risk"]) for r in rows if r["label"] == 1)
     print("\nidx  label  risk    contra   entail   neutral")
     for i, r in enumerate(rows):
         tag = "faithful" if r["label"] == 0 else "HALLUC"

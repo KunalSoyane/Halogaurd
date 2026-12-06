@@ -4,7 +4,9 @@ __pycache__/
 build/
 dist/
 .venv/
+.venv*/
 venv/
+scratch/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -14,3 +16,6 @@ venv/
 HaloGuard_System_Architecture.docx
 *.data
 dist/
+tmp_fresh_gather/
+tmp_*/
+uv.lock

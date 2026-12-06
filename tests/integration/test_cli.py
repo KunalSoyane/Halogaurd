@@ -77,3 +77,22 @@ def test_version_exit_0() -> None:
     proc = run_cli("version")
     assert proc.returncode == 0, proc.stderr
     assert "haloguard" in proc.stdout
+
+
+@pytest.mark.integration
+def test_check_empty_context_file_fails(tmp_path) -> None:
+    empty_file = tmp_path / "empty_context.txt"
+    empty_file.write_text("   \n", encoding="utf-8")
+    proc = run_cli(
+        "check",
+        "--prompt",
+        "Where is the Eiffel Tower?",
+        "--response",
+        "The Eiffel Tower is in Paris.",
+        "--context",
+        str(empty_file),
+        "--json",
+    )
+    assert proc.returncode == 3, proc.stderr
+    payload = json.loads(proc.stdout)
+    assert "empty" in payload["error"].lower()

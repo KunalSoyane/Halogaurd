@@ -52,6 +52,15 @@ def check(
     if context:
         with open(context, encoding="utf-8") as f:
             context_data = f.read()
+        if not context_data.strip():
+            err_msg = (
+                f"context file '{context}' is empty; entailment mode requires non-empty context"
+            )
+            if json_output:
+                typer.echo(json.dumps({"error": err_msg}))
+            else:
+                typer.echo(f"error: {err_msg}", err=True)
+            raise typer.Exit(3)
 
     try:
         firewall = Firewall(

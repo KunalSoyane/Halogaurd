@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "haloguard"
-version = "0.1.5"
+version = "0.2.0"
 description = "Local-first hallucination firewall for LLM applications"
 readme = "README.md"
 license = "MIT"
@@ -16,14 +16,12 @@ classifiers = [
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
-    "onnxruntime>=1.17",
+    "onnxruntime>=1.20",
     "tokenizers>=0.19",
     "platformdirs>=4.0",
     "pydantic>=2.7",
@@ -55,14 +53,28 @@ Changelog = "https://github.com/KunalSoyane/Halogaurd/blob/main/CHANGELOG.md"
 [tool.hatch.build.targets.wheel]
 packages = ["src/haloguard"]
 
+[tool.hatch.build.targets.sdist]
+exclude = [
+    "*.data",
+    "*.onnx",
+    "*.docx",
+    ".venv*",
+    "scratch",
+    "reports",
+    "tmp_*",
+    "uv.lock",
+    "tests/golden_dataset/halueval_*.jsonl",
+]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 markers = [
     "integration: tests that run real model inference against the golden dataset",
+    "needs_model_update: gated tests that are red until the updated model artifact is hosted on HuggingFace",
 ]
 
 [tool.ruff]
-src = ["src", "tests"]
+src = ["src", "tests", "scripts"]
 line-length = 100
 
 [tool.ruff.lint]
@@ -72,7 +84,8 @@ select = ["E", "F", "I", "UP", "B"]
 extend-immutable-calls = ["typer.Option", "typer.Argument"]
 
 [tool.ruff.lint.per-file-ignores]
-"scripts/*" = ["E501"]
+"scripts/*" = ["E501", "B905", "E741", "E402", "E701"]
+"tests/*" = ["E501"]
 
 [tool.mypy]
 python_version = "3.12"

@@ -1,0 +1,9 @@
+Third-Party Data Notice
+=======================
+
+tests/golden_dataset/halueval_500_pairs.jsonl and
+tests/golden_dataset/halueval_benchmark_pairs.jsonl are derived from
+RUCAIBox/HaluEval (https://github.com/RUCAIBox/HaluEval, MIT License).
+The underlying Wikipedia passages in HaluEval QA originate from HotpotQA
+(https://hotpotqa.github.io/, CC BY-SA 4.0). These files are excluded from
+the source distribution (sdist) and wheel.

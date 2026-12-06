@@ -1,0 +1,138 @@
+==========================================================================================
+REPORT HEADER
+==========================================================================================
+git rev-parse HEAD: 1ae3274d1d31b3504a480917671309bbcb348b62
+python --version:   3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+CPU:                12th Gen Intel(R) Core(TM) i5-1235U
+
+--- pip show onnxruntime numpy ---
+Name: onnxruntime
+Version: 1.32.0
+Summary: ONNX Runtime is a runtime accelerator for Machine Learning models
+Home-page: https://onnxruntime.ai
+Author: Microsoft Corporation
+Author-email: onnxruntime@microsoft.com
+License: MIT License
+Location: D:\project\Halogaurd\.venv-dev\Lib\site-packages
+Requires: flatbuffers, numpy, packaging, protobuf
+Required-by: haloguard
+---
+Name: numpy
+Version: 2.5.5
+Summary: Fundamental package for array computing in Python
+Home-page: https://numpy.org
+Author: Travis E. Oliphant et al.
+Author-email: 
+License-Expression: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+Location: D:\project\Halogaurd\.venv-dev\Lib\site-packages
+Requires: 
+Required-by: onnxruntime
+
+--- pip freeze ---
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+ast_serialize==0.13.1
+boolean.py==5.0
+build==1.6.1
+CacheControl==0.15.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+colorama==0.4.6
+cyclonedx-python-lib==11.13.0
+defusedxml==0.7.1
+filelock==4.3.1
+flatbuffers==25.12.19
+fsspec==2026.9.0
+h11==0.16.0
+-e git+https://github.com/KunalSoyane/Halogaurd.git@1ae3274d1d31b3504a480917671309bbcb348b62#egg=haloguard
+hf-xet==1.8.0
+httpcore2==2.16.2
+httpx2==2.16.2
+huggingface_hub==2.5.0
+idna==3.20
+iniconfig==2.3.1
+librt==0.17.0
+license-expression==30.4.4
+markdown-it-py==4.3.0
+mdurl==0.1.2
+msgpack==1.2.4
+mypy==2.4.1
+mypy_extensions==1.2.0
+numpy==2.5.5
+onnxruntime==1.32.0
+packageurl-python==0.17.6
+packaging==26.4
+pathspec==1.1.1
+pip-requirements-parser==32.0.1
+pip_api==0.0.35
+pip_audit==2.10.1
+platformdirs==4.14.8
+pluggy==1.7.0
+protobuf==7.36.2
+psutil==7.2.2
+py-serializable==2.2.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+Pygments==2.21.0
+pyparsing==3.3.3
+pyproject_hooks==1.3.3
+pytest==9.2.0
+PyYAML==6.0.4
+requests==2.34.2
+rich==15.0.0
+ruff==0.17.6
+shellingham==1.5.4
+sortedcontainers==2.4.0
+tokenizers==0.23.3
+tomli==2.5.0
+tomli_w==1.2.0
+tqdm==4.70.1
+truststore==0.10.5
+typer==0.29.3
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+urllib3==2.8.0
+
+--- tests/golden_dataset/ sha256 ---
+  27d104e58d5c2a524aa7801273daa4c3619ac8eaea043d83e20e4f8661d51d83  tests/golden_dataset/adversarial_pairs.jsonl
+  e5b91fa1a08303961bac44d8900e07ba9ff0683fb2e1ee3a622366811d2170d8  tests/golden_dataset/adversarial_results.jsonl
+  84c97af9f0fbc0705edc6f8265ec0e4747421d49503be2544cb09b090be928cf  tests/golden_dataset/benchmark_4_models_results.json
+  e7cd5314eb11ab3eaf064ac57cef99f218ab31ba515270463cf9762a05e2ca19  tests/golden_dataset/calibration_pairs.jsonl
+  6a664261e8b163cf62b381f699f81df0a5171b8ecc07d827a2968d598a9719e7  tests/golden_dataset/chunking_ablation_results.json
+  3d4b41742810abd07075afd68123a376da98f354f0d08540a0cbfdddfbf18f5f  tests/golden_dataset/fp32_adversarial_results.jsonl
+  f4cc09395dfbbcb323ab5da29c84ec16800fd6238913c229de596d921d08f2ed  tests/golden_dataset/fp32_held_out_verdicts.json
+  4011dcd8ab486af198a4d28e88cd6fec7e03c158a19d4bf1779bb37012e3b254  tests/golden_dataset/halueval_500_pairs.jsonl
+  a1dff6012b94c74025e5c612e36d96cdf69a0f950a08f2aa6d9b818c35a0a5b2  tests/golden_dataset/halueval_benchmark_pairs.jsonl
+  8ebd4cecf49b81abfd584a334e3406eb3fc1bed8c9bc814b59a3dc68d5df57b6  tests/golden_dataset/held_out_fp32_results.json
+  f23d132af43bbde4be5a9a1fdce563843547735d61a18d8fa95cbaef0cbff566  tests/golden_dataset/held_out_int8_results.json
+  b9544c7edf086db6de4486c125d84cf43cad1867877b06cd75536b43641d8c1c  tests/golden_dataset/held_out_pairs.jsonl
+  e740f75032af8166f605fe7e590dca10e71e8ea18eccaa51fe6a338f7ba8e372  tests/golden_dataset/labeled_pairs.jsonl
+  2c6af84c9c96a6bc152d1cd1ac4a0e71be25a91fcf1a4b7d67e9d88633d089c4  tests/golden_dataset/long_context_pairs.jsonl
+  282a32cfcb0619bdb5890cf557268981e91e84c0f667339bc07e6cdc26a3ba84  tests/golden_dataset/tuning_pairs.jsonl
+
+--- model artifacts sha256 ---
+  5b2d7fbfcf8c8c3a63d48f7b3f303244bc2842ab301848b012e596f3a190b5a1  FP32-ORT (C:\Users\Kunal\AppData\Local\haloguard\haloguard\Cache\models\nli-deberta-v3-small\model.onnx, 568,049,249 bytes)
+  7807b34fa3fce9d30f54512784caa8a8d5f774480b9304a86d98ba894b45fbcf  shipped (C:\Users\Kunal\AppData\Local\haloguard\haloguard\Cache\models\nli-deberta-v3-small\model_quantized.onnx, 161,184,781 bytes)
+  45b6089fe247e7afe09e3cadf3dda2df7628ecc86bbee7d1ba492feabdf98f42  gather-int8 (tmp_fresh_gather_v2\model_quantized.onnx, 273,081,786 bytes)
+==========================================================================================
+
+--- ISOLATED SUBPROCESS RSS (psutil peak_wset, MiB) ---
+  FP32-ORT     | short_input            | win= 1 | load= 716.9 MiB | after= 723.4 MiB | peak_wset=1073.6 MiB
+  FP32-ORT     | long_22win_batch8      | win=22 | load= 716.9 MiB | after= 782.2 MiB | peak_wset=1073.4 MiB
+  FP32-ORT     | long_22win_unbatched   | win=22 | load= 717.4 MiB | after= 812.7 MiB | peak_wset=1073.8 MiB
+  FP32-ORT     | long_59win_batch8      | win=59 | load= 717.1 MiB | after= 782.4 MiB | peak_wset=1073.5 MiB
+  FP32-ORT     | long_59win_unbatched   | win=59 | load= 717.4 MiB | after=1006.5 MiB | peak_wset=1074.0 MiB
+  shipped      | short_input            | win= 1 | load= 320.2 MiB | after= 331.0 MiB | peak_wset= 407.0 MiB
+  shipped      | long_22win_batch8      | win=22 | load= 322.9 MiB | after= 437.3 MiB | peak_wset= 437.3 MiB
+  shipped      | long_22win_unbatched   | win=22 | load= 324.8 MiB | after= 505.8 MiB | peak_wset= 505.8 MiB
+  shipped      | long_59win_batch8      | win=59 | load= 320.3 MiB | after= 433.2 MiB | peak_wset= 433.2 MiB
+  shipped      | long_59win_unbatched   | win=59 | load= 321.9 MiB | after= 800.8 MiB | peak_wset= 800.8 MiB
+  gather-int8  | short_input            | win= 1 | load= 436.8 MiB | after= 443.7 MiB | peak_wset= 533.5 MiB
+  gather-int8  | long_22win_batch8      | win=22 | load= 437.1 MiB | after= 496.9 MiB | peak_wset= 533.7 MiB
+  gather-int8  | long_22win_unbatched   | win=22 | load= 437.0 MiB | after= 527.6 MiB | peak_wset= 533.4 MiB
+  gather-int8  | long_59win_batch8      | win=59 | load= 437.2 MiB | after= 497.1 MiB | peak_wset= 533.9 MiB
+  gather-int8  | long_59win_unbatched   | win=59 | load= 437.2 MiB | after= 687.9 MiB | peak_wset= 687.9 MiB
+
+Saved 15 rows to reports\rss_isolated.csv

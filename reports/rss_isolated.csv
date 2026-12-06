@@ -1,0 +1,16 @@
+model,size_mib,config,windows,batch_cap,rss_load_mib,rss_after_mib,peak_wset_mib
+FP32-ORT,541.73,short_input,1,1,716.88,723.41,1073.56
+FP32-ORT,541.73,long_22win_batch8,22,8,716.89,782.18,1073.38
+FP32-ORT,541.73,long_22win_unbatched,22,0,717.37,812.68,1073.82
+FP32-ORT,541.73,long_59win_batch8,59,8,717.09,782.37,1073.50
+FP32-ORT,541.73,long_59win_unbatched,59,0,717.43,1006.47,1074.02
+shipped,153.72,short_input,1,1,320.17,330.99,406.96
+shipped,153.72,long_22win_batch8,22,8,322.85,437.30,437.30
+shipped,153.72,long_22win_unbatched,22,0,324.82,505.75,505.75
+shipped,153.72,long_59win_batch8,59,8,320.33,433.16,433.16
+shipped,153.72,long_59win_unbatched,59,0,321.90,800.84,800.84
+gather-int8,260.43,short_input,1,1,436.80,443.69,533.54
+gather-int8,260.43,long_22win_batch8,22,8,437.12,496.94,533.66
+gather-int8,260.43,long_22win_unbatched,22,0,436.99,527.61,533.42
+gather-int8,260.43,long_59win_batch8,59,8,437.18,497.15,533.92
+gather-int8,260.43,long_59win_unbatched,59,0,437.22,687.88,687.88
